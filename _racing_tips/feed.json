@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": "2026-11-09.1",
+  "version": "2026-11-29.1",
   "categories": [
     {
       "id": "driving_technique",
@@ -31,7 +31,7 @@
       "title": {
         "en": "RULES & PENALTIES",
         "fr": "RÈGLES ET PÉNALITÉS",
-        "es": "REGLAS Y PENALIZACIONES"
+        "es": "REGLAS Y SANCIONES"
       }
     }
   ],
@@ -70,31 +70,31 @@
         "fr": [
           {
             "type": "paragraph",
-            "text": "Le freinage dégressif consiste à maintenir une légère pression sur les freins au moment d'amorcer la trajectoire. Cela transfère le poids sur les pneus avant, améliore la rotation et vous permet d'ajuster la vitesse et la trajectoire en milieu de virage. Relâchez complètement le frein à l'apex."
+            "text": "Le freinage dégressif consiste à garder une légère pression sur le frein au moment de braquer. Cela transfère le poids sur les pneus avant, améliore la rotation et vous permet d'ajuster la vitesse et la trajectoire en milieu de virage. Il est surtout efficace dans les virages moyens et rapides, où la rotation est le facteur limitant. Relâchez complètement le frein au point de corde."
           },
           {
             "type": "image",
             "src": "images/trail_braking.png",
-            "caption": "Rouge : pression de freinage. Cyan : braquage. Freinage maximal dès le repère rouge, puis relâchez progressivement le frein entre le point de braquage (jaune) et la corde (vert) pendant que vous ajoutez du braquage. La bande orange est le trail braking, là où frein et braquage se chevauchent."
+            "caption": "Rouge : pression de freinage. Cyan : braquage. Freinage maximal dès le repère rouge, puis relâchez progressivement le frein entre le point de braquage (jaune) et la corde (vert) pendant que vous ajoutez du braquage. La bande orange est la phase de freinage dégressif, où frein et braquage se chevauchent."
           },
           {
             "type": "exercise",
-            "text": "Dans votre prochaine session, choisissez un virage lent. Entrez avec 30 % de frein en début de rotation. Relâchez complètement à l'apex. Comparez la rotation et la vitesse en sortie."
+            "text": "Dans votre prochaine session, choisissez un virage lent. Entrez avec 30 % de frein au moment de braquer. Relâchez complètement au point de corde. Comparez la rotation et la vitesse en sortie avec votre technique habituelle."
           }
         ],
         "es": [
           {
             "type": "paragraph",
-            "text": "La frenada degresiva consiste en mantener una leve presión en el freno al inicio del giro. Esto transfiere el peso a los neumáticos delanteros, mejora la rotación y permite ajustar velocidad y trazada a mitad de curva. Suelta el freno completamente en el vértice."
+            "text": "La frenada degresiva consiste en mantener una leve presión en el freno al iniciar el giro. Esto transfiere el peso a los neumáticos delanteros, mejora la rotación y te permite ajustar la velocidad y la trazada a mitad de curva. Es más eficaz en curvas de velocidad media y alta, donde la rotación es el factor limitante. Suelta el freno por completo al llegar al vértice."
           },
           {
             "type": "image",
             "src": "images/trail_braking.png",
-            "caption": "Rojo: presión de freno. Cian: giro del volante. Frenada a fondo desde la marca roja; después suelta el freno poco a poco entre el punto de giro (amarillo) y el vértice (verde) mientras añades giro. La franja ámbar es el trail braking, donde freno y volante se solapan."
+            "caption": "Rojo: presión de freno. Cian: giro del volante. Frenada a fondo desde la marca roja; después suelta el freno poco a poco entre el punto de giro (amarillo) y el vértice (verde) mientras añades giro. La franja ámbar es la frenada degresiva, donde freno y volante se solapan."
           },
           {
             "type": "exercise",
-            "text": "En tu próxima sesión, elige una curva lenta. Entra con un 30 % de freno al comenzar a girar. Suelta completamente en el vértice. Compara la rotación y la velocidad de salida."
+            "text": "En tu próxima sesión, elige una curva lenta. Entra con un 30 % de freno al empezar a girar. Suelta por completo en el vértice. Compara la rotación y la velocidad de salida con tu técnica habitual."
           }
         ]
       }
@@ -118,7 +118,7 @@
         "en": [
           {
             "type": "paragraph",
-            "text": "The racing line is the path through a corner that allows the highest average speed. Enter from the outside edge, clip a late apex, and track out to the exit kerb. A late apex gives a better exit angle and lets you apply throttle earlier. On low-grip surfaces, the dry-weather line often has less rubber and more grip."
+            "text": "The racing line is the path through a corner that allows the highest average speed. Enter from the outside edge, clip a late apex, and track out to the exit kerb. A late apex gives a better exit angle and lets you apply throttle earlier. In the wet, the rubbered-in dry line is often the slipperiest part of the track, so a line off it can have more grip."
           },
           {
             "type": "image",
@@ -133,7 +133,7 @@
         "fr": [
           {
             "type": "paragraph",
-            "text": "La trajectoire de course est le chemin à travers un virage qui permet la vitesse moyenne la plus élevée. Entrez depuis l'extérieur, visez un apex tardif et sortez vers le bord extérieur. Un apex tardif donne un meilleur angle de sortie et permet d'accélérer plus tôt."
+            "text": "La trajectoire idéale est celle qui permet de passer un virage à la vitesse moyenne la plus élevée. Entrez par l'extérieur, visez un point de corde tardif et laissez la voiture s'élargir jusqu'au vibreur de sortie. Un point de corde tardif donne un meilleur angle de sortie et permet de remettre les gaz plus tôt. Sous la pluie, la trajectoire du sec, couverte de gomme, est souvent la partie la plus glissante de la piste : une trajectoire décalée peut offrir plus d'adhérence."
           },
           {
             "type": "image",
@@ -142,13 +142,13 @@
           },
           {
             "type": "exercise",
-            "text": "Sur un épingle ou virage lent, visez un apex plus tardif que d'habitude. Concentrez-vous sur une sortie propre et une accélération précoce. Analysez votre tracé dans les données."
+            "text": "Sur une épingle ou un virage lent de votre circuit, visez un point de corde tardif : braquez plus tard que ce qui vous semble naturel. Concentrez-vous sur une sortie propre et une remise des gaz précoce. Comparez ensuite les trajectoires en superposant vos données."
           }
         ],
         "es": [
           {
             "type": "paragraph",
-            "text": "La trazada de carrera es el camino a través de una curva que permite la velocidad media más alta. Entra desde el exterior, toca un vértice tardío y traza hacia el borde exterior de salida. Un vértice tardío da un mejor ángulo de salida y permite acelerar antes."
+            "text": "La trazada de carrera es la línea que permite tomar una curva a la mayor velocidad media. Entra desde el exterior, busca un vértice tardío y abre hasta el piano de salida. Un vértice tardío da un mejor ángulo de salida y permite acelerar antes. En mojado, la trazada de seco, cubierta de goma, suele ser la parte más resbaladiza de la pista, así que una línea fuera de ella puede tener más agarre."
           },
           {
             "type": "image",
@@ -157,7 +157,7 @@
           },
           {
             "type": "exercise",
-            "text": "En una horquilla o curva lenta de tu circuito, apunta a un vértice más tardío de lo habitual. Concéntrate en una salida limpia y una aceleración temprana. Revisa tus datos de trazada."
+            "text": "En una horquilla o curva lenta de tu circuito, busca un vértice tardío: gira más tarde de lo que te parece natural. Concéntrate en una salida limpia y en acelerar pronto. Después, superpone tus datos para comparar la trazada."
           }
         ]
       }
@@ -174,7 +174,7 @@
       },
       "summary": {
         "en": "Apply throttle early and smoothly for maximum drive.",
-        "fr": "Accélérez tôt et en douceur pour maximiser la propulsion.",
+        "fr": "Remettez les gaz tôt et en douceur pour une motricité maximale.",
         "es": "Aplica el acelerador pronto y suavemente para maximizar la tracción."
       },
       "body": {
@@ -196,7 +196,7 @@
         "fr": [
           {
             "type": "paragraph",
-            "text": "La sortie de virage est là où le rythme de course se joue. Appliquez les gaz le plus tôt possible sans perdre l'adhérence. La voiture doit être droite avant l'accélération complète. Une bonne sortie se cumule sur une longue ligne droite."
+            "text": "C'est en sortie de virage que se gagne ou se perd le rythme de course. Remettez les gaz le plus tôt possible sans perdre la motricité. La voiture doit être droite, ou presque, avant que vous n'accélériez à fond. L'avantage d'une bonne sortie se prolonge sur toute une longue ligne droite. Hésiter au point de corde coûte plus de temps qu'une entrée lente."
           },
           {
             "type": "image",
@@ -205,13 +205,13 @@
           },
           {
             "type": "exercise",
-            "text": "Après votre prochaine course, analysez votre trace d'accélération sur la ligne droite principale. Si vous hésitez avant la ligne droite, vous perdez du temps en sortie de virage. Travaillez sur une accélération fluide à l'apex."
+            "text": "Après votre prochaine course, analysez votre courbe d'accélérateur sur la ligne droite principale. Si vous voyez une hésitation ou un accélérateur partiel avant la ligne droite, vous perdez du temps en sortie de virage. Travaillez une remise des gaz fluide et franche au point de corde."
           }
         ],
         "es": [
           {
             "type": "paragraph",
-            "text": "La salida de curva es donde se gana o pierde el ritmo de carrera. Aplica el acelerador lo antes posible sin perder tracción. El coche debe estar recto — o casi recto — antes del acelerador a fondo. Una buena salida se acumula a lo largo de una recta larga."
+            "text": "La salida de curva es donde se gana o se pierde el ritmo de carrera. Aplica el acelerador lo antes posible sin perder tracción. El coche debe ir recto, o casi recto, antes de acelerar a fondo. La ventaja de una buena salida se multiplica a lo largo de una recta larga. Dudar en el vértice cuesta más tiempo que una entrada lenta."
           },
           {
             "type": "image",
@@ -220,7 +220,7 @@
           },
           {
             "type": "exercise",
-            "text": "Tras tu próxima carrera, revisa tu traza de aceleración en la recta principal. Si hay una vacilación antes de la recta, estás perdiendo tiempo en la salida de curva. Trabaja en una aceleración fluida y decidida en el vértice."
+            "text": "Tras tu próxima carrera, revisa tu traza de acelerador en la recta principal. Si ves una duda o el acelerador a medias antes de la recta, estás perdiendo tiempo en la salida de curva. Trabaja una aceleración fluida y decidida en el vértice."
           }
         ]
       }
@@ -237,8 +237,8 @@
       },
       "summary": {
         "en": "Adapt inputs and line for low-grip conditions.",
-        "fr": "Adaptez vos entrées et votre trajectoire par faible adhérence.",
-        "es": "Adapta tus entradas y trazada para condiciones de baja adherencia."
+        "fr": "Adaptez votre pilotage et votre trajectoire à la faible adhérence.",
+        "es": "Adapta tu pilotaje y tu trazada a la baja adherencia."
       },
       "body": {
         "en": [
@@ -254,21 +254,21 @@
         "fr": [
           {
             "type": "paragraph",
-            "text": "Sur piste mouillée, l'adhérence est imprévisible et un freinage tardif est dangereux. Freinez plus tôt, guidez la direction doucement et dosez le freinage progressif avec précaution. Évitez les lignes peintes, bordures et flaques. La trajectoire est souvent différente sous la pluie."
+            "text": "Sur piste mouillée, l'adhérence est imprévisible et un freinage tardif est dangereux. Freinez plus tôt, braquez en douceur et restez léger sur le freinage dégressif. Évitez les lignes peintes, les vibreurs et les flaques. La trajectoire est souvent différente sous la pluie : privilégiez l'adhérence plutôt que le chemin le plus court. Braquez progressivement : un geste brusque fait perdre l'adhérence sans prévenir."
           },
           {
             "type": "exercise",
-            "text": "Lors de votre prochaine session mouillée, ajoutez 20 % à vos points de freinage. Éliminez complètement l'utilisation des bordures. Concentrez-vous sur des entrées fluides tout au long du tour."
+            "text": "Lors de votre prochaine session sur le mouillé, ajoutez 20 % à vos distances de freinage habituelles dans chaque virage. N'utilisez aucun vibreur. Gardez des gestes fluides tout au long du tour et observez comment l'adhérence change d'une partie de la piste à l'autre."
           }
         ],
         "es": [
           {
             "type": "paragraph",
-            "text": "En condiciones de lluvia, la adherencia es impredecible y frenar tarde es peligroso. Usa puntos de frenada más anticipados, giros de volante más suaves y dosifica el freno con cuidado. Evita las líneas pintadas, bordillos y charcos. La trazada suele ser diferente bajo la lluvia."
+            "text": "En mojado, la adherencia es impredecible y frenar tarde es peligroso. Adelanta tus puntos de frenada, gira el volante con más suavidad y sé suave con la frenada degresiva. Evita las líneas pintadas, los pianos y los charcos. La trazada suele ser diferente bajo la lluvia: prioriza el agarre sobre el camino más corto. Gira de forma progresiva; un movimiento brusco rompe la tracción sin avisar."
           },
           {
             "type": "exercise",
-            "text": "En tu próxima sesión en mojado, añade un 20 % a tus puntos de frenada normales. Elimina por completo el uso de bordillos. Concéntrate en entradas suaves durante toda la vuelta."
+            "text": "En tu próxima sesión en mojado, añade un 20 % a tus puntos de frenada habituales en cada curva. No pises ningún piano. Mantén movimientos suaves durante toda la vuelta y observa cómo cambia el agarre en las distintas partes de la pista."
           }
         ]
       }
@@ -292,7 +292,7 @@
         "en": [
           {
             "type": "paragraph",
-            "text": "Effective defending is about positioning, not aggression. Make one clear move to defend before the braking zone, then hold your line. Braking slightly later than normal can help. Be aware of your opponent — late or dangerous moves are penalised. A well-placed car is harder to pass than a desperate one. Tire condition matters: defending on worn tyres costs more time than a managed pace."
+            "text": "Effective defending is about positioning, not aggression. Make one clear move to defend before the braking zone, then hold your line. Braking slightly later than normal can help. Be aware of your opponent — late or dangerous moves are penalised. A well-placed car is harder to pass than a desperate one. Tyre condition matters: defending on worn tyres costs more time than a managed pace."
           },
           {
             "type": "image",
@@ -307,7 +307,7 @@
         "fr": [
           {
             "type": "paragraph",
-            "text": "Défendre efficacement, c'est se positionner intelligemment, pas agressivement. Effectuez un déplacement clair avant la zone de freinage, puis tenez votre trajectoire. Un déplacement tardif ou dangereux est pénalisé. Une voiture bien placée est plus difficile à dépasser qu'une défense désespérée."
+            "text": "Défendre efficacement, c'est bien se placer, pas être agressif. Faites un seul déplacement clair avant la zone de freinage, puis tenez votre trajectoire. Freiner un peu plus tard que d'habitude peut aider. Surveillez votre adversaire : un déplacement tardif ou dangereux est pénalisé. Une voiture bien placée est plus difficile à dépasser qu'une défense désespérée. L'état des pneus compte : défendre sur des pneus usés coûte plus de temps qu'un rythme maîtrisé."
           },
           {
             "type": "image",
@@ -316,13 +316,13 @@
           },
           {
             "type": "exercise",
-            "text": "Dans votre prochaine course, faites un déplacement défensif clair avant la zone de freinage et engagez-vous. Évaluez si vous avez tenu la position sans pénalité."
+            "text": "Dans votre prochaine course, quand vous défendez, faites un seul déplacement défensif clair avant la zone de freinage et tenez-vous-y. Après la course, vérifiez si vous avez conservé la position sans pénalité."
           }
         ],
         "es": [
           {
             "type": "paragraph",
-            "text": "Defender bien es cuestión de posicionamiento, no de agresividad. Haz un movimiento claro antes de la zona de frenada y mantén tu trazada. Las maniobras tardías o peligrosas se penalizan. Un coche bien colocado es más difícil de adelantar que una defensa desesperada."
+            "text": "Defender bien es cuestión de colocación, no de agresividad. Haz un solo movimiento claro antes de la zona de frenada y mantén tu trazada. Frenar un poco más tarde de lo normal puede ayudar. Vigila a tu rival: las maniobras tardías o peligrosas se sancionan. Un coche bien colocado es más difícil de adelantar que una defensa desesperada. El estado de los neumáticos importa: defender con neumáticos gastados cuesta más tiempo que un ritmo controlado."
           },
           {
             "type": "image",
@@ -331,7 +331,7 @@
           },
           {
             "type": "exercise",
-            "text": "En tu próxima carrera, al defender, haz un movimiento defensivo claro antes de la zona de frenada y comprométete con él. Evalúa si mantuviste la posición sin penalización."
+            "text": "En tu próxima carrera, al defender, haz un solo movimiento defensivo claro antes de la zona de frenada y mantenlo. Después de la carrera, comprueba si conservaste la posición sin sanción."
           }
         ]
       }
@@ -365,7 +365,7 @@
         "fr": [
           {
             "type": "paragraph",
-            "text": "L'ERS stocke l'énergie cinétique au freinage et la restitue sous forme de puissance supplémentaire. Le mode Dépassement offre une poussée maximale sur une courte durée — utile sur une longue ligne droite ou dans une zone DRS. Déployez sur les lignes droites et rechargez dans les sections lentes."
+            "text": "L'ERS stocke l'énergie cinétique au freinage et la restitue à la demande sous forme de puissance supplémentaire. Dans F1 24/25, gérez votre mode de déploiement tour par tour. Le mode dépassement offre une puissance maximale sur une courte durée — utile sur une longue ligne droite ou à l'approche d'une zone DRS. Déployez dans les lignes droites et rechargez dans les sections lentes. Évitez de déployer dans les virages, où vous ne pouvez pas exploiter la puissance supplémentaire."
           },
           {
             "type": "exercise",
@@ -375,11 +375,11 @@
         "es": [
           {
             "type": "paragraph",
-            "text": "El ERS almacena energía cinética bajo frenada y la despliega como potencia adicional. El modo de adelantamiento ofrece máxima potencia durante un breve periodo — útil en rectas largas o zonas DRS. Despliega en las rectas y recarga en las secciones lentas."
+            "text": "El ERS almacena energía cinética en la frenada y la despliega como potencia adicional cuando la pides. En F1 24/25, gestiona tu modo de despliegue vuelta a vuelta. El modo adelantamiento da la máxima potencia durante un periodo breve — útil en una recta larga o al llegar a una zona de DRS. Despliega en las rectas y recarga en las secciones lentas. Evita desplegar en las curvas, donde no puedes aprovechar la potencia adicional."
           },
           {
             "type": "exercise",
-            "text": "Identifica una recta por vuelta donde pierdes tiempo. Cambia al modo de adelantamiento una vuelta antes de tu ataque previsto. Compara la velocidad en recta y la velocidad de salida."
+            "text": "Identifica una recta por vuelta donde pierdes tiempo. Cambia al modo adelantamiento una vuelta antes de tu ataque previsto. Compara la velocidad en recta y la velocidad de salida con las vueltas anteriores."
           }
         ]
       }
@@ -413,21 +413,21 @@
         "fr": [
           {
             "type": "paragraph",
-            "text": "Le DRS ouvre le volet de l'aileron arrière dans une zone DRS lorsque vous êtes à moins d'une seconde de la voiture devant au point de détection, réduisant la traînée de 10–15 km/h. Planifiez votre tour pour maximiser votre fenêtre DRS — évitez de perdre le delta dans le dernier secteur avant le point de détection."
+            "text": "Le DRS ouvre le volet de l'aileron arrière lorsque vous êtes à moins d'une seconde de la voiture devant au point de détection, ce qui réduit la traînée et augmente la vitesse de pointe de 10 à 15 km/h. Planifiez votre tour pour rester à portée de DRS — évitez de perdre de l'écart dans le dernier secteur avant le point de détection. Combinez le DRS avec un déploiement complet de l'ERS dans la même ligne droite pour un maximum de potentiel d'attaque."
           },
           {
             "type": "exercise",
-            "text": "Analysez votre télémétrie après une course. Vérifiez quand vous étiez dans la fenêtre DRS. Identifiez si vous avez perdu le delta dans le dernier secteur avant le point de détection."
+            "text": "Analysez votre télémétrie après une course. Vérifiez quand vous étiez à portée de DRS. Voyez si vous avez perdu de l'écart dans le dernier secteur avant le point de détection, et travaillez ce secteur lors de votre prochaine session."
           }
         ],
         "es": [
           {
             "type": "paragraph",
-            "text": "El DRS abre el alerón trasero en una zona DRS cuando estás a menos de un segundo del coche de delante en el punto de detección, reduciendo la resistencia aerodinámica en 10–15 km/h. Planifica tu vuelta para maximizar tu ventana DRS — evita perder el delta en el último sector antes del punto de detección."
+            "text": "El DRS abre la aleta del alerón trasero cuando estás a menos de un segundo del coche de delante en el punto de detección, lo que reduce la resistencia aerodinámica y aumenta la velocidad punta en 10–15 km/h. Planifica tu vuelta para seguir en rango de DRS — evita perder diferencia en el último sector antes del punto de detección. Combina el DRS con un despliegue completo del ERS en la misma recta para atacar con el máximo potencial."
           },
           {
             "type": "exercise",
-            "text": "Revisa tu telemetría tras una carrera. Comprueba cuándo estabas en la ventana DRS. Identifica si perdiste el delta en el último sector antes del punto de detección y trabaja ese sector."
+            "text": "Revisa tu telemetría tras una carrera. Comprueba cuándo estabas en rango de DRS. Mira si perdiste diferencia en el último sector antes del punto de detección y trabaja ese sector en tu próxima sesión."
           }
         ]
       }
@@ -444,7 +444,7 @@
       },
       "summary": {
         "en": "Understand the new 2026 hybrid power unit.",
-        "fr": "Comprendre le nouveau groupe motopropulseur hybride 2026.",
+        "fr": "Comprenez la nouvelle unité de puissance hybride 2026.",
         "es": "Entiende la nueva unidad de potencia híbrida de 2026."
       },
       "body": {
@@ -461,21 +461,21 @@
         "fr": [
           {
             "type": "paragraph",
-            "text": "La F1 2026 introduit une répartition 50/50 entre puissance thermique et électrique. Le MGU-H est supprimé ; le MGU-K est plus puissant et permet un déploiement plus continu. La recharge est plus rapide. L'onglet POWER du Pit Wall affiche votre mode actuel, le niveau de batterie et une recommandation."
+            "text": "La F1 2026 introduit une répartition 50/50 entre puissance thermique et électrique. Le MGU-H est supprimé ; le MGU-K est plus puissant et permet un déploiement plus continu. La recharge est plus rapide, ce qui rend la stratégie plus souple. L'onglet POWER du mur des stands affiche votre mode actuel, le niveau de batterie et une recommandation selon votre écart avec la voiture devant et la voiture derrière."
           },
           {
             "type": "exercise",
-            "text": "Dans vos sessions F1 26, surveillez l'onglet POWER du Pit Wall. Observez le mode recommandé et le niveau de batterie. Concentrez-vous sur un déploiement complet dans les situations d'attaque."
+            "text": "Dans vos sessions F1 26, surveillez l'onglet POWER du mur des stands. Observez le mode recommandé et le niveau de batterie. Déployez à fond dans les situations d'attaque et économisez quand l'écart est stable."
           }
         ],
         "es": [
           {
             "type": "paragraph",
-            "text": "La F1 2026 introduce una división 50/50 entre potencia térmica y eléctrica. Se elimina el MGU-H; el MGU-K es más potente y permite un despliegue continuo. La recarga es más rápida. La pestaña de POTENCIA en el Pit Wall muestra tu modo actual, nivel de batería y una recomendación de gestión."
+            "text": "La F1 2026 introduce un reparto 50/50 entre potencia térmica y eléctrica. Se elimina el MGU-H; el MGU-K es más potente y permite un despliegue más continuo. La recarga es más rápida, lo que da una estrategia más flexible. La pestaña POWER del muro de boxes muestra tu modo actual, el nivel de batería y una recomendación según tu diferencia con el coche de delante y el de detrás."
           },
           {
             "type": "exercise",
-            "text": "En sesiones de F1 26, supervisa la pestaña POTENCIA del Pit Wall. Observa el modo recomendado y el nivel de batería. Concéntrate en desplegar completamente en situaciones de ataque."
+            "text": "En las sesiones de F1 26, vigila la pestaña POWER del muro de boxes. Observa el modo recomendado y el nivel de batería. Despliega a fondo en situaciones de ataque y ahorra cuando la diferencia sea estable."
           }
         ]
       }
@@ -493,7 +493,7 @@
       "summary": {
         "en": "Use the minimum fuel needed without costing lap time.",
         "fr": "Utilisez le minimum de carburant sans perdre de temps au tour.",
-        "es": "Usa el mínimo combustible necesario sin perder tiempo por vuelta."
+        "es": "Usa el combustible mínimo necesario sin perder tiempo por vuelta."
       },
       "body": {
         "en": [
@@ -509,21 +509,21 @@
         "fr": [
           {
             "type": "paragraph",
-            "text": "La gestion du carburant repose sur le levé de pied (LICO) aux bons endroits. Freinez légèrement plus tôt en fin de ligne droite, puis roulez sur l'élan avant de freiner vraiment. Le delta carburant du tableau de bord indique votre surplus ou déficit en tours. Un delta positif signifie que vous pouvez attaquer."
+            "text": "La gestion du carburant repose sur le lever de pied (lift and coast) aux bons endroits, sans perdre de temps en course. Freinez légèrement plus tôt en fin de longue ligne droite, puis roulez brièvement sur l'élan jusqu'à la zone de freinage. Vous économisez du carburant tout en réduisant l'usure des freins. Le delta carburant du tableau de bord indique votre surplus ou déficit en tours. Un delta positif signifie que vous pouvez attaquer ; un delta négatif, que vous devez économiser."
           },
           {
             "type": "exercise",
-            "text": "Trouvez la ligne droite la plus longue de votre circuit. Déplacez votre point de freinage 20 m plus tôt et roulez sur l'élan 1–2 secondes avant de freiner. Vérifiez le delta carburant après le tour."
+            "text": "Trouvez la ligne droite la plus longue de votre circuit. Levez le pied 20 m plus tôt que d'habitude et roulez sur l'élan 1 à 2 secondes avant de freiner. Après le tour, vérifiez le delta carburant sur le tableau de bord."
           }
         ],
         "es": [
           {
             "type": "paragraph",
-            "text": "La gestión de combustible se basa en levantar el pie (LICO) en los lugares correctos. Frena ligeramente antes al final de las rectas largas y déjate llevar brevemente antes de frenar de verdad. El delta de combustible del tablero muestra tu superávit o déficit en vueltas."
+            "text": "La gestión de combustible se basa en levantar el pie (lift and coast) en los lugares correctos sin perder tiempo de carrera. Frena ligeramente antes al final de las rectas largas y rueda en vacío un momento hasta la zona de frenada. Así ahorras combustible y reduces el desgaste de los frenos. El delta de combustible del panel muestra tu superávit o déficit en vueltas. Un delta positivo significa que tienes margen para apretar; uno negativo, que tienes que ahorrar."
           },
           {
             "type": "exercise",
-            "text": "Encuentra la recta más larga de tu circuito. Adelanta tu punto de frenada 20 m y déjate llevar 1–2 segundos antes de frenar. Comprueba el delta de combustible tras la vuelta."
+            "text": "Encuentra la recta más larga de tu circuito. Levanta el pie 20 m antes de lo normal y rueda en vacío 1 o 2 segundos antes de frenar. Tras la vuelta, comprueba el delta de combustible en el panel."
           }
         ]
       }
@@ -541,7 +541,7 @@
       "summary": {
         "en": "Protect your tyres to extend the stint and maintain pace.",
         "fr": "Préservez vos pneus pour prolonger le relais et maintenir le rythme.",
-        "es": "Protege tus neumáticos para alargar el stint y mantener el ritmo."
+        "es": "Protege tus neumáticos para alargar la tanda y mantener el ritmo."
       },
       "body": {
         "en": [
@@ -557,21 +557,21 @@
         "fr": [
           {
             "type": "paragraph",
-            "text": "La dégradation des pneus coûte du temps au fil du relais. Réduisez les glissades, limitez l'utilisation agressive des bordures et dosez le freinage dégressif pour réduire la contrainte sur les pneus avant. Par temps chaud, prenez les virages avec plus de vitesse pour réduire l'angle de braquage et l'usure avant."
+            "text": "La dégradation des pneus vous coûte du temps au fil du relais. Limitez les glissades, évitez d'attaquer les vibreurs et restez léger sur le freinage dégressif pour soulager les pneus avant. Par temps chaud, gardez plus de vitesse en virage pour réduire l'angle de braquage — cela réduit l'usure à l'avant. Le tableau de bord du mur des stands affiche la température et l'usure de chaque pneu. Une forte usure à l'arrière signifie généralement trop d'accélérateur en sortie."
           },
           {
             "type": "exercise",
-            "text": "Dans votre prochain relais, concentrez-vous sur une direction fluide et zéro bordure. Après 10 tours, comparez l'usure à un relais précédent plus agressif."
+            "text": "Dans votre prochain relais, concentrez-vous sur une direction fluide et n'utilisez aucun vibreur. Après 10 tours, comparez l'usure de vos pneus à celle d'un relais précédent plus agressif. Notez la différence de temps au tour."
           }
         ],
         "es": [
           {
             "type": "paragraph",
-            "text": "La degradación de neumáticos te cuesta tiempo a medida que avanza el stint. Reduce los deslizamientos, limita el uso agresivo de bordillos y dosifica la frenada degresiva para reducir el estrés en los neumáticos delanteros. En condiciones de calor, lleva más velocidad de curva para reducir el ángulo de giro y el desgaste delantero."
+            "text": "La degradación de los neumáticos te cuesta tiempo a medida que avanza la tanda. Reduce los deslizamientos, no abuses de los pianos y sé suave con la frenada degresiva para aliviar los neumáticos delanteros. Con calor, lleva más velocidad en curva para reducir el ángulo de giro; así se reduce el desgaste delantero. El panel del muro de boxes muestra la temperatura y el desgaste de cada neumático. Un desgaste trasero alto suele indicar demasiado acelerador a la salida."
           },
           {
             "type": "exercise",
-            "text": "En tu próximo stint, concéntrate en una dirección suave y cero bordillos. Tras 10 vueltas, compara el desgaste con un stint previo más agresivo."
+            "text": "En tu próxima tanda, concéntrate en una dirección suave y no pises ningún piano. Tras 10 vueltas, compara el desgaste con el de una tanda anterior más agresiva. Anota la diferencia de tiempo por vuelta."
           }
         ]
       }
@@ -595,7 +595,7 @@
         "en": [
           {
             "type": "paragraph",
-            "text": "The delta display in the centre of the dashboard changes state depending on what you are doing on track. Here is what each state means.\n\nOUTLAP\nYou just left the pits in practice or qualifying. Tyres are cold, you are not on a timed lap. No delta is shown.\n\n- - - . - -  (cycling)\nYou are on a flying lap but Jax has no reference lap yet. In a race, this also shows immediately after a pit stop. Drive a clean lap and the delta will appear automatically.\n\nDELTA (green, e.g. -0.574)\nYou are FASTER than your reference lap at this point on track. Green means you are ahead of your own pace. Push on.\n\nDELTA (red, e.g. +0.234)\nYou are SLOWER than your reference lap. Time to find pace.\n\nDELTA + ! (amber, e.g. -0.574!)\nYour reference lap was set under invalid conditions (track limits, yellow flags). The delta is approximate — treat it as a guide, not a target.\n\nVSC +0.4 (green) / VSC -0.2 (red)\nVirtual Safety Car. Colors are INVERTED. Green means you are slow enough — safe. Red means you are going too fast and risk a penalty. Stay as close to zero as possible without going negative.\n\nSC (Safety Car)\nSame as VSC. Stay positive. Close up to the car in front, but do not overtake.\n\nRETURN TO PITS (flashing red)\nRed Flag. Stop immediately and return to the pit lane.\n\nFORMATION LAP\nThe formation lap is in progress. No timing. Warm your tyres and brakes, find your grid slot."
+            "text": "The delta display in the centre of the dashboard changes state depending on what you are doing on track. Here is what each state means.\n\nOUTLAP\nYou just left the pits in practice or qualifying. Tyres are cold, you are not on a timed lap. No delta is shown.\n\n- - - . - -  (cycling)\nYou are on a flying lap but Jax has no reference lap yet. In a race, this also shows immediately after a pit stop. Drive a clean lap and the delta will appear automatically.\n\nDELTA (green, e.g. -0.574)\nYou are FASTER than your reference lap at this point on track. Green means you are ahead of your own pace. Push on.\n\nDELTA (red, e.g. +0.234)\nYou are SLOWER than your reference lap. Time to find pace.\n\nDELTA + ! (amber, e.g. -0.574!)\nYour reference lap was set under invalid conditions (track limits, yellow flags). The delta is approximate — treat it as a guide, not a target.\n\nVSC +0.4 (green) / VSC -0.2 (red)\nVirtual Safety Car. Colours are INVERTED. Green means you are slow enough — safe. Red means you are going too fast and risk a penalty. Stay as close to zero as possible without going negative.\n\nSC (Safety Car)\nSame as VSC. Stay positive. Close up to the car in front, but do not overtake.\n\nRETURN TO PITS (flashing red)\nRed Flag. Stop immediately and return to the pit lane.\n\nFORMATION LAP\nThe formation lap is in progress. No timing. Warm your tyres and brakes, find your grid slot."
           },
           {
             "type": "exercise",
@@ -605,7 +605,7 @@
         "fr": [
           {
             "type": "paragraph",
-            "text": "L'affichage du delta au centre du tableau de bord change d'état selon ce que vous faites en piste. Voici la signification de chaque état.\n\nSORTIE DE STAND (tour de sortie)\nVous venez de quitter les stands en essais ou en qualifications. Les pneus sont froids, vous n'êtes pas sur un tour chronométré. Aucun delta n'est affiché.\n\n- - - . - -  (défilant)\nVous êtes sur un tour lancé mais Jax n'a pas encore de tour de référence. En course, cela apparaît aussi juste après un arrêt au stand. Réalisez un tour propre et le delta apparaîtra automatiquement.\n\nDELTA (vert, ex. -0,574)\nVous êtes PLUS RAPIDE que votre tour de référence à cet endroit de la piste. Le vert signifie que vous êtes en avance sur votre propre rythme. Continuez.\n\nDELTA (rouge, ex. +0,234)\nVous êtes PLUS LENT que votre tour de référence. Il est temps de trouver du rythme.\n\nDELTA + ! (ambre, ex. -0,574!)\nVotre tour de référence a été établi dans des conditions invalides (limites de piste, drapeaux jaunes). Le delta est approximatif — traitez-le comme un repère, pas comme un objectif.\n\nVSC +0,4 (vert) / VSC -0,2 (rouge)\nVoiture de sécurité virtuelle. Les couleurs sont INVERSÉES. Le vert signifie que vous êtes assez lent — en sécurité. Le rouge signifie que vous allez trop vite et risquez une pénalité. Restez aussi proche de zéro que possible sans passer en négatif.\n\nSC (voiture de sécurité)\nComme la VSC. Restez positif. Rapprochez-vous de la voiture devant, mais ne la dépassez pas.\n\nRENTRE AU STAND (rouge clignotant)\nDrapeau rouge. Arrêtez-vous immédiatement et rentrez dans la voie des stands.\n\nTOUR DE FORMATION\nLe tour de formation est en cours. Pas de chronométrage. Chauffez vos pneus et vos freins, trouvez votre emplacement sur la grille."
+            "text": "L'affichage du delta au centre du tableau de bord change d'état selon ce que vous faites en piste. Voici la signification de chaque état.\n\nSORTIE DE STAND (tour de sortie)\nVous venez de quitter les stands en essais ou en qualifications. Les pneus sont froids, vous n'êtes pas sur un tour chronométré. Aucun delta n'est affiché.\n\n- - - . - -  (défilant)\nVous êtes sur un tour lancé mais Jax n'a pas encore de tour de référence. En course, cela apparaît aussi juste après un arrêt au stand. Réalisez un tour propre et le delta apparaîtra automatiquement.\n\nDELTA (vert, ex. -0,574)\nVous êtes PLUS RAPIDE que votre tour de référence à cet endroit de la piste. Le vert signifie que vous êtes en avance sur votre propre rythme. Continuez.\n\nDELTA (rouge, ex. +0,234)\nVous êtes PLUS LENT que votre tour de référence. Il est temps de trouver du rythme.\n\nDELTA + ! (ambre, ex. -0,574!)\nVotre tour de référence a été établi dans des conditions invalides (limites de piste, drapeaux jaunes). Le delta est approximatif — traitez-le comme un repère, pas comme un objectif.\n\nVSC +0,4 (vert) / VSC -0,2 (rouge)\nVoiture de sécurité virtuelle. Les couleurs sont INVERSÉES. Le vert signifie que vous êtes assez lent — en sécurité. Le rouge signifie que vous allez trop vite et risquez une pénalité. Restez aussi proche de zéro que possible sans passer en négatif.\n\nSC (voiture de sécurité)\nComme la VSC. Gardez le delta positif. Rapprochez-vous de la voiture devant, mais ne la dépassez pas.\n\nRENTRE AU STAND (rouge clignotant)\nDrapeau rouge. Arrêtez-vous immédiatement et rentrez dans la voie des stands.\n\nTOUR DE FORMATION\nLe tour de formation est en cours. Pas de chronométrage. Chauffez vos pneus et vos freins, trouvez votre emplacement sur la grille."
           },
           {
             "type": "exercise",
@@ -615,11 +615,11 @@
         "es": [
           {
             "type": "paragraph",
-            "text": "La pantalla del delta en el centro del tablero cambia de estado según lo que estés haciendo en pista. Esto es lo que significa cada estado.\n\nVUELTA DE SALIDA\nAcabas de salir del box en prácticas o clasificación. Los neumáticos están fríos, no estás en una vuelta cronometrada. No se muestra ningún delta.\n\n- - - . - -  (parpadeando)\nEstás en una vuelta lanzada pero Jax aún no tiene una vuelta de referencia. En carrera, esto también aparece justo después de una parada en boxes. Completa una vuelta limpia y el delta aparecerá automáticamente.\n\nDELTA (verde, ej. -0,574)\nEres MÁS RÁPIDO que tu vuelta de referencia en este punto de la pista. El verde significa que vas por delante de tu propio ritmo. Sigue empujando.\n\nDELTA (rojo, ej. +0,234)\nEres MÁS LENTO que tu vuelta de referencia. Es hora de encontrar ritmo.\n\nDELTA + ! (ámbar, ej. -0,574!)\nTu vuelta de referencia se estableció en condiciones inválidas (límites de pista, banderas amarillas). El delta es aproximado — trátalo como una guía, no como un objetivo.\n\nVSC +0,4 (verde) / VSC -0,2 (rojo)\nCoche de seguridad virtual. Los colores están INVERTIDOS. El verde significa que vas lo bastante lento — seguro. El rojo significa que vas demasiado rápido y arriesgas una penalización. Mantente lo más cerca de cero posible sin pasar a negativo.\n\nSC (coche de seguridad)\nIgual que la VSC. Mantente positivo. Acércate al coche de delante, pero no lo adelantes.\n\nVUELVE A BOXES (rojo parpadeante)\nBandera roja. Detente inmediatamente y regresa a la calle de boxes.\n\nVUELTA DE FORMACIÓN\nLa vuelta de formación está en curso. Sin cronometraje. Calienta tus neumáticos y frenos, encuentra tu posición en la parrilla."
+            "text": "La pantalla del delta en el centro del panel cambia de estado según lo que estés haciendo en pista. Esto es lo que significa cada estado.\n\nVUELTA DE SALIDA\nAcabas de salir de boxes en prácticas o clasificación. Los neumáticos están fríos, no estás en una vuelta cronometrada. No se muestra ningún delta.\n\n- - - . - -  (parpadeando)\nEstás en una vuelta lanzada pero Jax aún no tiene una vuelta de referencia. En carrera, esto también aparece justo después de una parada en boxes. Completa una vuelta limpia y el delta aparecerá automáticamente.\n\nDELTA (verde, ej. -0,574)\nVas MÁS RÁPIDO que tu vuelta de referencia en este punto de la pista. El verde significa que vas por delante de tu propio ritmo. Sigue apretando.\n\nDELTA (rojo, ej. +0,234)\nVas MÁS LENTO que tu vuelta de referencia. Es hora de encontrar ritmo.\n\nDELTA + ! (ámbar, ej. -0,574!)\nTu vuelta de referencia se estableció en condiciones inválidas (límites de pista, banderas amarillas). El delta es aproximado — trátalo como una guía, no como un objetivo.\n\nVSC +0,4 (verde) / VSC -0,2 (rojo)\nCoche de seguridad virtual. Los colores están INVERTIDOS. El verde significa que vas lo bastante lento — seguro. El rojo significa que vas demasiado rápido y te arriesgas a una sanción. Mantente lo más cerca de cero posible sin pasar a negativo.\n\nSC (coche de seguridad)\nIgual que la VSC. Mantén el delta positivo. Acércate al coche de delante, pero no lo adelantes.\n\nVUELVE A BOXES (rojo parpadeante)\nBandera roja. Detente inmediatamente y regresa a la calle de boxes.\n\nVUELTA DE FORMACIÓN\nLa vuelta de formación está en curso. Sin cronometraje. Calienta los neumáticos y los frenos, encuentra tu posición en la parrilla."
           },
           {
             "type": "exercise",
-            "text": "En tu próxima sesión de prácticas, observa el delta central al salir del box. Fíjate en que muestra «Vuelta de salida», luego los guiones parpadeantes en tu primera vuelta lanzada, y después un delta verde o rojo en directo una vez que Jax tiene una referencia. Aprende cada estado para leerlo de un vistazo en carrera."
+            "text": "En tu próxima sesión de entrenamientos, observa el delta central al salir de boxes. Fíjate en que muestra «Vuelta de salida», luego los guiones parpadeantes en tu primera vuelta lanzada, y después un delta verde o rojo en directo una vez que Jax tiene una referencia. Aprende cada estado para leerlo de un vistazo en carrera."
           }
         ]
       }
@@ -653,21 +653,21 @@
         "fr": [
           {
             "type": "paragraph",
-            "text": "Le réglage influence l'équilibre, l'usure des pneus et l'efficacité aérodynamique. Un appui élevé améliore la vitesse en courbe mais réduit la vitesse en ligne droite. Commencez par les réglages recommandés et modifiez un paramètre à la fois. L'onglet Réglages du Pit Wall affiche vos valeurs actuelles et celles recommandées."
+            "text": "Le réglage influence l'équilibre, l'usure des pneus et l'efficacité aérodynamique. Un appui élevé améliore la vitesse en virage mais réduit la vitesse en ligne droite. Une suspension plus ferme limite le roulis mais réduit l'adhérence mécanique sur les circuits bosselés. Partez du réglage recommandé et modifiez un seul paramètre à la fois. L'onglet SETUP du mur des stands affiche vos valeurs actuelles et les valeurs recommandées."
           },
           {
             "type": "exercise",
-            "text": "Sur votre prochain circuit, ouvrez l'onglet Réglages du Pit Wall. Comparez les valeurs recommandées à vos réglages actuels. Essayez d'assouplir la barre anti-roulis avant et évaluez la différence en entrée de virage."
+            "text": "Sur votre prochain circuit, ouvrez l'onglet SETUP du mur des stands. Comparez les valeurs recommandées à vos réglages actuels. Faites un seul changement — essayez d'assouplir la barre antiroulis avant — et évaluez la différence en entrée de virage lors de votre prochain passage en essais."
           }
         ],
         "es": [
           {
             "type": "paragraph",
-            "text": "La configuración afecta al equilibrio, al desgaste de neumáticos y a la eficiencia aerodinámica. Un alto nivel de carga aerodinámica mejora la velocidad en curva pero reduce la velocidad en recta. Comienza con la configuración recomendada y cambia un parámetro a la vez. La pestaña Configuración del Pit Wall muestra tus valores actuales y los recomendados."
+            "text": "El reglaje afecta al equilibrio, al desgaste de los neumáticos y a la eficiencia aerodinámica. Mucha carga aerodinámica mejora la velocidad en curva pero reduce la velocidad en recta. Una suspensión más dura reduce el balanceo pero resta agarre mecánico en circuitos bacheados. Empieza con el reglaje recomendado y cambia un solo parámetro cada vez. La pestaña SETUP del muro de boxes muestra tus valores actuales y los recomendados."
           },
           {
             "type": "exercise",
-            "text": "En tu próximo circuito, abre la pestaña Configuración del Pit Wall. Compara los valores recomendados con tu configuración actual. Prueba a suavizar la barra estabilizadora delantera y evalúa la diferencia en la entrada de curva."
+            "text": "En tu próximo circuito, abre la pestaña SETUP del muro de boxes. Compara los valores recomendados con tu reglaje actual. Haz un solo cambio — prueba a ablandar la barra estabilizadora delantera — y evalúa la diferencia en la entrada de curva en tu próxima tanda de entrenamientos."
           }
         ]
       }
@@ -701,7 +701,7 @@
         "fr": [
           {
             "type": "paragraph",
-            "text": "Avant une course, étudiez les composés disponibles et leur durée de vie estimée. Planifiez vos arrêts au stand en fonction de la position en piste, de la probabilité de voiture de sécurité et du carburant. Dans les courses de moins de 40 tours, un seul arrêt est souvent le plus rapide. Connaissez vos fenêtres d'undercut et overcut."
+            "text": "Avant une course, étudiez les composés disponibles et leur durée de vie estimée. Planifiez vos arrêts au stand en fonction de la position en piste, de la probabilité de voiture de sécurité et de la charge de carburant. Dans les courses de moins de 40 tours, un seul arrêt est souvent le plus rapide ; les courses plus longues peuvent en demander deux. Connaissez vos fenêtres d'undercut et d'overcut face aux voitures que vous affrontez. Une voiture de sécurité peut tout remettre à zéro : ayez un plan B."
           },
           {
             "type": "exercise",
@@ -711,7 +711,7 @@
         "es": [
           {
             "type": "paragraph",
-            "text": "Antes de una carrera, estudia los compuestos disponibles y su vida útil estimada. Planifica tus paradas según la posición en pista, la probabilidad de coche de seguridad y la carga de combustible. En carreras de menos de 40 vueltas, una sola parada suele ser la más rápida. Conoce tus ventanas de undercut y overcut."
+            "text": "Antes de una carrera, estudia los compuestos disponibles y su vida útil estimada. Planifica tus paradas según la posición en pista, la probabilidad de coche de seguridad y la carga de combustible. En carreras de menos de 40 vueltas, una sola parada suele ser lo más rápido; las carreras más largas pueden necesitar dos. Conoce tus ventanas de undercut y overcut frente a los coches con los que luchas. Un coche de seguridad puede ponerlo todo a cero: ten un plan B."
           },
           {
             "type": "exercise",
@@ -733,7 +733,7 @@
       "summary": {
         "en": "Structure practice sessions for maximum race pace.",
         "fr": "Structurez vos sessions d'essais pour maximiser le rythme de course.",
-        "es": "Estructura tus sesiones de práctica para maximizar el ritmo de carrera."
+        "es": "Estructura tus entrenamientos libres para maximizar el ritmo de carrera."
       },
       "body": {
         "en": [
@@ -749,21 +749,21 @@
         "fr": [
           {
             "type": "paragraph",
-            "text": "Un week-end structuré a des objectifs clairs pour chaque session. Les EL1 servent aux relais longs et aux données de pneus. Les EL2 se concentrent sur la simulation de qualifications et l'affinage du réglage. Les EL3 fixent le réglage final. N'utilisez pas les tours d'essais uniquement à la recherche d'un chrono rapide."
+            "text": "Un week-end structuré a des objectifs clairs pour chaque séance. Les EL1 servent aux relais longs et aux données de pneus. Les EL2 se concentrent sur la simulation de qualifications et l'affinage du réglage. Les EL3 fixent le réglage final. Servez-vous des données d'essais pour choisir votre approche des qualifications et votre stratégie de course. Ne gaspillez pas de tours à chercher un chrono quand l'objectif de la séance est le rythme de course."
           },
           {
             "type": "exercise",
-            "text": "Dans votre prochaine session d'essais, consacrez la première moitié à un relais représentatif de 5 tours. Consacrez la seconde moitié à une simulation de tour de qualification. Comparez les deux."
+            "text": "Lors de votre prochaine séance d'essais, consacrez la première moitié à un relais représentatif de 5 tours avec le carburant de course. Consacrez la seconde moitié à une simulation de tour de qualification. Comparez les deux pour voir où le rythme de course et celui des qualifications diffèrent sur ce circuit."
           }
         ],
         "es": [
           {
             "type": "paragraph",
-            "text": "Un fin de semana estructurado tiene objetivos claros para cada sesión. La P1 es para stints largos y datos de neumáticos. La P2 se centra en simulaciones de clasificación y ajuste de configuración. La P3 define la configuración final. No malgastes vueltas persiguiendo un tiempo rápido cuando el objetivo es el ritmo de carrera."
+            "text": "Un fin de semana estructurado tiene objetivos claros para cada sesión. La P1 es para tandas largas y datos de neumáticos. La P2 se centra en simulaciones de clasificación y en afinar el reglaje. La P3 fija el reglaje final. Usa los datos de los entrenamientos para decidir tu enfoque de clasificación y tu estrategia de carrera. No malgastes vueltas persiguiendo un tiempo rápido cuando el objetivo de la sesión es el ritmo de carrera."
           },
           {
             "type": "exercise",
-            "text": "En tu próxima sesión de práctica, usa la primera mitad para un stint representativo de 5 vueltas. Usa la segunda mitad para una simulación de vuelta de clasificación. Compara ambas."
+            "text": "En tu próxima sesión de entrenamientos, usa la primera mitad para una tanda representativa de 5 vueltas con combustible de carrera. Usa la segunda mitad para una simulación de vuelta de clasificación. Compara ambas para ver dónde se diferencian el ritmo de carrera y el de clasificación en este circuito."
           }
         ]
       }
@@ -797,21 +797,21 @@
         "fr": [
           {
             "type": "paragraph",
-            "text": "Les qualifications, c'est un tour parfait. Préparez vos pneus sur le tour d'installation pour atteindre la fenêtre de température optimale. Connaissez vos limites de piste. En mode attaque, engagez chaque point de freinage sans en faire trop. Utilisez le delta du tableau de bord pour vous comparer à votre meilleur tour de référence en temps réel."
+            "text": "Les qualifications, c'est un tour parfait. Préparez vos pneus : faites un tour de sortie qui les amène dans la fenêtre de température optimale. Connaissez les limites de piste. Dans le tour rapide, attaquez chaque freinage sans en faire trop. Utilisez le delta du tableau de bord pour vous comparer en temps réel à votre meilleur tour de référence. Une seule pénalité ou un seul dépassement des limites de piste peut vous coûter plusieurs places sur la grille."
           },
           {
             "type": "exercise",
-            "text": "Dans votre prochaine session de qualifications, planifiez votre tour de sortie. Roulez à 60–70 % pour monter en température sans user les pneus. Visez ensuite un tour propre sans violations de limites de piste."
+            "text": "Lors de votre prochaine séance de qualifications, planifiez votre tour de sortie. Roulez à 60–70 % du rythme pour monter les pneus en température sans les user. Visez ensuite un tour rapide propre, sans sortir des limites de piste."
           }
         ],
         "es": [
           {
             "type": "paragraph",
-            "text": "La clasificación consiste en una vuelta perfecta. Prepara tus neumáticos en una vuelta de instalación que lleve la temperatura a la ventana óptima. Conoce tus límites de pista. En la vuelta rápida, ataca cada punto de frenada sin excederte. Usa el delta del tablero para compararte con tu mejor vuelta de referencia en tiempo real."
+            "text": "La clasificación consiste en una vuelta perfecta. Prepara tus neumáticos: haz una vuelta de salida que lleve la temperatura a la ventana óptima. Conoce los límites de pista. En la vuelta rápida, ataca cada punto de frenada sin excederte. Usa el delta del panel para compararte en tiempo real con tu mejor vuelta de referencia. Una sola sanción o salirte de los límites de pista puede costarte varias posiciones en la parrilla."
           },
           {
             "type": "exercise",
-            "text": "En tu próxima clasificación, planifica tu vuelta de salida. Usa un 60–70 % del ritmo para calentar los neumáticos sin gastar vida. Luego apunta a una vuelta limpia sin violaciones de límites de pista."
+            "text": "En tu próxima clasificación, planifica tu vuelta de salida. Ve al 60–70 % del ritmo para calentar los neumáticos sin desgastarlos. Luego busca una vuelta rápida limpia, sin salirte de los límites de pista."
           }
         ]
       }
@@ -845,21 +845,21 @@
         "fr": [
           {
             "type": "paragraph",
-            "text": "La stratégie aux stands équilibre pneus frais et position en piste. L'undercut consiste à rentrer avant votre rival — vous gagnez en rythme sur des pneus neufs. L'overcut consiste à rester en piste, gagnant de la position pendant que votre rival perd du temps aux stands. Une voiture de sécurité peut tout changer — rentrez immédiatement si vos pneus sont usés."
+            "text": "La stratégie d'arrêts consiste à arbitrer entre pneus frais et position en piste. L'undercut consiste à rentrer avant votre rival : vous gagnez du temps sur pneus neufs pendant qu'il perd du rythme sur des pneus usés. L'overcut consiste à rester en piste pour prendre la position pendant que votre rival perd du temps dans la voie des stands. Une voiture de sécurité change tout : rentrez immédiatement si vos pneus sont usés. Surveillez l'écran de classement du mur des stands."
           },
           {
             "type": "exercise",
-            "text": "Dans votre prochaine course, identifiez la voiture que vous combattez. Après le tour 10, consultez l'écran de classement du Pit Wall pour comparer l'âge des pneus. Décidez d'un undercut ou overcut et exécutez le plan."
+            "text": "Dans votre prochaine course, identifiez la voiture contre laquelle vous vous battez directement. Après le tour 10, consultez l'écran de classement du mur des stands pour comparer l'âge des pneus. Choisissez entre undercut et overcut, puis exécutez le plan."
           }
         ],
         "es": [
           {
             "type": "paragraph",
-            "text": "La estrategia de paradas equilibra neumáticos frescos con posición en pista. El undercut consiste en parar antes que tu rival. El overcut consiste en quedarse en pista, ganando posición mientras tu rival pierde tiempo en el box. Un coche de seguridad lo cambia todo — para de inmediato si tienes neumáticos desgastados. Supervisa la pantalla de tiempos en el Pit Wall."
+            "text": "La estrategia de paradas equilibra neumáticos nuevos y posición en pista. El undercut consiste en parar antes que tu rival: ganas tiempo con neumáticos nuevos mientras él pierde ritmo con los gastados. El overcut consiste en quedarte en pista y ganar la posición mientras tu rival pierde tiempo en la calle de boxes. Un coche de seguridad lo cambia todo: para de inmediato si llevas neumáticos gastados. Vigila la pantalla de tiempos del muro de boxes."
           },
           {
             "type": "exercise",
-            "text": "En tu próxima carrera, identifica el coche contra el que compites. Tras la vuelta 10, consulta la pantalla de tiempos del Pit Wall para comparar la edad de los neumáticos. Decide si hacer undercut o overcut y ejecuta el plan."
+            "text": "En tu próxima carrera, identifica el coche contra el que luchas directamente. Tras la vuelta 10, consulta la pantalla de tiempos del muro de boxes para comparar la edad de los neumáticos. Decide si haces undercut u overcut y ejecuta el plan."
           }
         ]
       }
@@ -898,22 +898,22 @@
         "fr": [
           {
             "type": "paragraph",
-            "text": "Les pneus F1 sont présentés au pilote en Tendre, Medium ou Dur, mais ils ont aussi un composé réel allant de C0 à C6. C0 est le plus dur et C6 le plus tendre. C'est pourquoi Jax peut afficher S4, M3 ou H2 sur le tableau de bord. S4 signifie que le pneu est visuellement Tendre ce week-end, mais que le caoutchouc réel est C4. Cela compte car C4 peut être le Tendre sur un circuit et le Medium ou Dur sur un autre. Les Intermédiaires et Pluie ne sont pas des composés C. En F2, on peut voir SS, S, M, H ou W."
+            "text": "Les pneus F1 sont présentés au pilote comme Tendre, Médium ou Dur, mais ils ont aussi un composé réel allant de C0 à C6. C0 est le pneu sec le plus dur et C6 le plus tendre. C'est pourquoi Jax peut afficher S4, M3 ou H2 sur le tableau de bord. S4 signifie que le pneu est visuellement Tendre ce week-end, mais que la gomme réelle est C4. C'est important, car C4 peut être le Tendre sur un circuit et le Médium ou le Dur sur un autre. Les pneus intermédiaires et pluie ne sont pas des composés C. En F2, on peut voir SS, S, M, H ou W."
           },
           {
             "type": "image",
             "src": "images/tyre_compounds.png",
-            "caption": "La gamme Pirelli va du C0, le plus dur, au C6, le plus tendre. Chaque week-end utilise trois gommes voisines, affichées dans le jeu comme Dur (blanc), Medium (jaune) et Tendre (rouge) — ici C2, C3 et C4."
+            "caption": "La gamme Pirelli va du C0, le plus dur, au C6, le plus tendre. Chaque week-end utilise trois gommes voisines, affichées dans le jeu comme Dur (blanc), Médium (jaune) et Tendre (rouge) — ici C2, C3 et C4."
           },
           {
             "type": "exercise",
-            "text": "Lorsque vous comparez des sessions, regardez le composé C en plus du Tendre, Medium ou Dur. Un Medium C4 et un Dur C4 utilisent le même caoutchouc, mais jouent des rôles différents selon le week-end. Jax conserve les deux pour répondre à des questions comme « Que s'est-il passé la dernière fois que j'ai utilisé C4 ? »."
+            "text": "Lorsque vous comparez des sessions, regardez le composé C en plus du Tendre, Médium ou Dur. Un Médium C4 et un Dur C4 ont la même gomme, mais jouent des rôles différents selon le week-end. Jax enregistre les deux pour que vous puissiez répondre à des questions comme « Que s'est-il passé la dernière fois que j'ai utilisé le C4 ? » d'un circuit à l'autre."
           }
         ],
         "es": [
           {
             "type": "paragraph",
-            "text": "Los neumáticos de F1 se presentan al piloto como Blando, Medio o Duro, pero también tienen un compuesto real de C0 a C6. C0 es el más duro y C6 el más blando. Por eso Jax puede mostrar S4, M3 o H2 en el panel. S4 significa que el neumático es visualmente Blando este fin de semana, pero el caucho real es C4. Esto importa porque C4 puede ser el Blando en un circuito y el Medio o Duro en otro. Los Intermedios y los de Lluvia no son compuestos C. En F2 puede verse SS, S, M, H o W."
+            "text": "Los neumáticos de F1 se presentan al piloto como Blando, Medio o Duro, pero también tienen un compuesto real de C0 a C6. C0 es el neumático de seco más duro y C6 el más blando. Por eso Jax puede mostrar S4, M3 o H2 en el panel. S4 significa que el neumático es visualmente Blando este fin de semana, pero el caucho real es C4. Esto importa porque C4 puede ser el Blando en un circuito y el Medio o el Duro en otro. Los intermedios y los de lluvia no son compuestos C. En F2 puede verse SS, S, M, H o W."
           },
           {
             "type": "image",
@@ -922,7 +922,7 @@
           },
           {
             "type": "exercise",
-            "text": "Al comparar sesiones, fíjate en el compuesto C además del Blando, Medio o Duro. Un Medio C4 y un Duro C4 usan el mismo caucho pero tienen roles distintos según el fin de semana. Jax guarda ambos para responder preguntas como \"¿Qué ocurrió la última vez que usé C4?\" en distintos circuitos."
+            "text": "Al comparar sesiones, fíjate en el compuesto C además de Blando, Medio o Duro. Un Medio C4 y un Duro C4 usan el mismo caucho pero tienen papeles distintos según el fin de semana. Jax guarda ambos para que puedas responder preguntas como «¿Qué pasó la última vez que usé el C4?» en distintos circuitos."
           }
         ]
       }
@@ -939,7 +939,7 @@
       },
       "summary": {
         "en": "Use None, Medium, Hotlap, and Boost at the right moment.",
-        "fr": "Utilisez Aucun, Moyen, Tour lancé et Boost au bon moment.",
+        "fr": "Utilisez Aucun, Moyen, Tour rapide et Boost au bon moment.",
         "es": "Usa Ninguno, Medio, Vuelta Rápida y Boost en el momento adecuado."
       },
       "body": {
@@ -956,21 +956,21 @@
         "fr": [
           {
             "type": "paragraph",
-            "text": "Le modèle de puissance 2026 consiste à allouer la batterie aux bons moments plutôt que de maintenir un seul mode tout au long du tour. Aucun aide à la traction, à la récupération et au levé de pied — il économise la batterie sans coûter de rythme significatif. Moyen est le mode de course stable pour un déploiement constant. Boost est une courte arme d'attaque ou de défense qui draine rapidement la batterie — utilisez-le pour les sorties de virage, les batailles et les moments décisifs. Tour lancé est pour les tours en mode qualification et n'est pas toujours le bon mode de course."
+            "text": "Le modèle de puissance 2026 consiste à répartir la batterie aux bons moments plutôt qu'à garder un seul mode tout le tour. Aucun aide à la motricité, à la récupération et au lever de pied — il économise la batterie sans coûter de rythme notable. Moyen est le mode de course stable, pour un déploiement constant. Boost est une arme d'attaque ou de défense de courte durée qui vide rapidement la batterie — utilisez-le en sortie de virage, dans les batailles et dans les moments décisifs. Tour rapide sert aux tours rapides de type qualification et n'est pas toujours le bon mode en course. Évitez de garder Boost sur les rapports hauts, sauf en plein combat."
           },
           {
             "type": "exercise",
-            "text": "En course, pensez : Aucun pour contrôler et récupérer, Moyen pour courir efficacement, Boost pour attaquer et défendre, levé de pied pour recharger avant les grands points de freinage."
+            "text": "En course, retenez : Aucun pour contrôler et récupérer, Moyen pour courir efficacement, Boost pour attaquer et vous battre, lever le pied pour recharger avant les gros freinages."
           }
         ],
         "es": [
           {
             "type": "paragraph",
-            "text": "El modelo de potencia 2026 consiste en asignar batería en los momentos correctos en lugar de mantener un solo modo durante toda la vuelta. Ninguno ayuda con la tracción, la recuperación y levantar el pie — ahorra batería sin costar ritmo significativo. Medio es el modo de carrera estable para un despliegue constante. Boost es una corta arma de ataque o defensa que drena la batería rápidamente — úsalo en salidas de curva, batallas y momentos decisivos. Vuelta Rápida es para vueltas al estilo de clasificación y no siempre es el mejor modo de carrera."
+            "text": "El modelo de potencia de 2026 consiste en repartir la batería en los momentos adecuados en lugar de mantener un solo modo toda la vuelta. Ninguno ayuda con la tracción, la recuperación y el levantar el pie — ahorra batería sin costar un ritmo apreciable. Medio es el modo de carrera estable para un despliegue constante. Boost es un arma de ataque o defensa de corta duración que agota la batería rápido — úsalo en salidas de curva, luchas y momentos decisivos. Vuelta Rápida es para vueltas tipo clasificación y no siempre es el mejor modo de carrera. Evita mantener Boost en marchas largas salvo que estés en plena lucha."
           },
           {
             "type": "exercise",
-            "text": "En carrera, piensa: Ninguno para controlar y recuperar, Medio para correr con eficiencia, Boost para atacar y defender, levantar el pie para recargar antes de las grandes zonas de frenada."
+            "text": "En carrera, piensa: Ninguno para controlar y recuperar, Medio para correr con eficiencia, Boost para luchar y atacar, levantar el pie para recargar antes de las grandes frenadas."
           }
         ]
       }
@@ -1004,7 +1004,7 @@
         "fr": [
           {
             "type": "paragraph",
-            "text": "Les limites de piste signifient généralement quitter la surface de piste définie avec les quatre roues. Des violations répétées s'accumulent en avertissements puis en pénalités de temps. En course en ligue, la discipline aux limites de piste peut changer le résultat final. Les bordures de sortie et les zones de dégagement peintes ne font pas toujours partie de la piste légale. Si le jeu signale un avertissement dans un virage, ce virage est surveillé — ajustez votre ligne de sortie."
+            "text": "Un dépassement des limites de piste signifie généralement sortir de la piste avec les quatre roues. Les infractions répétées entraînent des avertissements, puis des pénalités de temps. En course en ligue, la discipline sur les limites de piste peut changer le résultat final. Les vibreurs de sortie et les zones de dégagement peintes ne font pas toujours partie de la piste. Si le jeu affiche un avertissement dans un virage précis, ce virage est surveillé — ajustez votre trajectoire de sortie."
           },
           {
             "type": "exercise",
@@ -1014,11 +1014,11 @@
         "es": [
           {
             "type": "paragraph",
-            "text": "Los límites de pista suelen significar salir de la superficie de pista definida con las cuatro ruedas. Las violaciones repetidas acumulan advertencias y luego penalizaciones de tiempo. En carreras de liga, la disciplina en los límites puede cambiar el resultado final. Los bordillos de salida y las zonas de escape pintadas no siempre forman parte de la pista legal. Si el juego muestra una advertencia en una curva concreta, esa curva está vigilada — ajusta tu línea de salida."
+            "text": "Exceder los límites de pista suele significar salir de la superficie de la pista con las cuatro ruedas. Las infracciones repetidas suman advertencias y después sanciones de tiempo. En carreras de liga, la disciplina con los límites de pista puede cambiar el resultado final. Los pianos de salida y las zonas de escape pintadas no siempre forman parte de la pista. Si el juego muestra una advertencia en una curva concreta, esa curva está vigilada — ajusta tu trazada de salida."
           },
           {
             "type": "exercise",
-            "text": "Una vuelta limpia dentro de los límites vale a menudo más que una vuelta ligeramente más rápida que arriesga una advertencia. Trabaja en la curva donde habitualmente rozas los límites y mueve tu punto de salida hacia dentro."
+            "text": "Una vuelta limpia dentro de los límites vale a menudo más que una vuelta un poco más rápida que arriesga una advertencia. Elige en cada sesión una curva donde rozas los límites con frecuencia y lleva tu punto de salida hacia dentro."
           }
         ]
       }
@@ -1030,13 +1030,13 @@
       "updated": "2026-11-09",
       "title": {
         "en": "Drive-Through Penalty",
-        "fr": "Pénalité de passage",
-        "es": "Penalización drive-through"
+        "fr": "Pénalité au passage (drive-through)",
+        "es": "Sanción de drive-through"
       },
       "summary": {
         "en": "Enter the pit lane, respect the speed limit, and drive through without stopping.",
         "fr": "Entrez dans la voie des stands, respectez la limite de vitesse, et traversez sans vous arrêter.",
-        "es": "Entra en el pit lane, respeta el límite de velocidad y circula sin detenerte."
+        "es": "Entra en la calle de boxes, respeta el límite de velocidad y circula sin detenerte."
       },
       "body": {
         "en": [
@@ -1052,21 +1052,21 @@
         "fr": [
           {
             "type": "paragraph",
-            "text": "Un passage signifie entrer dans la voie des stands sous la limite de vitesse et rouler jusqu'à la sortie sans recevoir de service. Cela coûte un temps significatif — typiquement 20 à 25 secondes selon la longueur de la voie des stands. Dans la plupart des règlements, il doit être purgé dans un nombre limité de tours ou la pénalité s'alourdit. N'ajoutez pas de temps en dépassant la limite à l'entrée des stands."
+            "text": "Une pénalité au passage (drive-through) consiste à entrer dans la voie des stands en respectant la limite de vitesse et à rouler jusqu'à la sortie sans aucune intervention. Elle coûte beaucoup de temps — généralement 20 à 25 secondes selon la longueur de la voie des stands. Dans la plupart des règlements, elle doit être purgée dans un nombre limité de tours, sinon la pénalité s'alourdit. N'ajoutez pas de temps en dépassant la limite de vitesse à l'entrée des stands."
           },
           {
             "type": "exercise",
-            "text": "Purgez un passage proprement. Freinez tôt à l'entrée des stands, maintenez le limiteur depuis la ligne d'entrée et concentrez-vous sur une sortie fluide. Une exécution propre coûte moins que d'hésiter et de déclencher une deuxième pénalité."
+            "text": "Purgez votre pénalité au passage proprement. Freinez tôt pour l'entrée des stands, gardez le limiteur dès la ligne d'entrée et concentrez-vous sur une sortie fluide. Une exécution propre coûte moins cher qu'une hésitation qui déclenche une deuxième pénalité."
           }
         ],
         "es": [
           {
             "type": "paragraph",
-            "text": "Un drive-through significa entrar en el pit lane bajo el límite de velocidad y circular hasta la salida sin recibir ningún servicio. Cuesta tiempo significativo — normalmente 20–25 segundos según la longitud del pit lane. En la mayoría de reglamentos debe cumplirse en un número limitado de vueltas o la penalización se agrava. No añadas más tiempo superando el límite en la entrada al pit lane."
+            "text": "Un drive-through consiste en entrar en la calle de boxes respetando el límite de velocidad y circular hasta la salida sin recibir ningún servicio. Cuesta mucho tiempo — normalmente 20–25 segundos según la longitud de la calle de boxes. En la mayoría de reglamentos debe cumplirse en un número limitado de vueltas o la sanción se agrava. No añadas más tiempo superando el límite en la entrada de boxes."
           },
           {
             "type": "exercise",
-            "text": "Cumple el drive-through limpiamente. Frena pronto en la entrada, mantén el limitador desde la línea de entrada y concéntrate en una salida fluida. Una ejecución limpia cuesta menos que dudar y provocar una segunda penalización."
+            "text": "Cumple el drive-through limpiamente. Frena pronto para la entrada de boxes, mantén el limitador desde la línea de entrada y concéntrate en una salida fluida. Una ejecución limpia cuesta menos que dudar y provocar una segunda sanción."
           }
         ]
       }
@@ -1079,7 +1079,7 @@
       "title": {
         "en": "Time Penalties",
         "fr": "Pénalités de temps",
-        "es": "Penalizaciones de tiempo"
+        "es": "Sanciones de tiempo"
       },
       "summary": {
         "en": "Added to your race time — track position is not the same as final position.",
@@ -1100,21 +1100,21 @@
         "fr": [
           {
             "type": "paragraph",
-            "text": "Les pénalités de temps sont ajoutées à votre temps de course à l'arrivée. Vous pouvez franchir la ligne en avance sur la piste mais perdre des positions après application de la pénalité. Elles viennent des violations de limites de piste, collisions, dépassements illégaux, excès de vitesse ou non-respect des procédures. Une pénalité de 3 secondes signifie que vous devez avoir plus de 3 secondes d'écart sur la voiture derrière pour conserver la position au classement."
+            "text": "Les pénalités de temps sont ajoutées à votre temps de course à l'arrivée. Vous pouvez franchir la ligne devant en piste mais perdre des places une fois la pénalité appliquée. Elles sanctionnent les dépassements des limites de piste, les collisions, les dépassements illégaux, les excès de vitesse ou le non-respect des procédures de course. Une pénalité de 3 secondes signifie que vous devez avoir plus de 3 secondes d'avance sur la voiture derrière pour conserver votre place au classement final."
           },
           {
             "type": "exercise",
-            "text": "Connaissez toujours votre écart sur les voitures autour de vous lorsque vous portez une pénalité. Si vous avez 5 secondes de pénalité et que la voiture derrière est à 4 secondes, vous devez créer plus d'écart avant l'arrivée."
+            "text": "Quand vous avez une pénalité, connaissez toujours votre écart avec les voitures autour de vous. Si vous avez 5 secondes de pénalité et que la voiture derrière est à 4 secondes, vous devez creuser l'écart, sinon vous perdrez la place après l'arrivée."
           }
         ],
         "es": [
           {
             "type": "paragraph",
-            "text": "Las penalizaciones de tiempo se añaden a tu tiempo de carrera al final. Puedes cruzar la línea por delante en pista pero perder posiciones tras aplicar la penalización. Provienen de violaciones de límites de pista, colisiones, adelantamientos ilegales, exceso de velocidad o incumplimiento de procedimientos. Una penalización de 3 segundos significa que necesitas más de 3 segundos de ventaja sobre el coche de atrás para conservar la posición en el resultado final."
+            "text": "Las sanciones de tiempo se suman a tu tiempo de carrera al final. Puedes cruzar la línea por delante en pista pero perder posiciones cuando se aplica la sanción. Se imponen por infracciones de límites de pista, colisiones, adelantamientos ilegales, exceso de velocidad o por no seguir los procedimientos de carrera. Una sanción de 3 segundos significa que necesitas más de 3 segundos de ventaja sobre el coche de detrás para conservar la posición en la clasificación final."
           },
           {
             "type": "exercise",
-            "text": "Siempre conoce tu diferencia con los coches a tu alrededor cuando llevas una penalización. Si tienes 5 segundos de penalización y el coche de atrás está a 4 segundos, debes crear más hueco antes de la llegada."
+            "text": "Cuando lleves una sanción, conoce siempre tu diferencia con los coches de tu alrededor. Si tienes 5 segundos de sanción y el coche de detrás está a 4 segundos, debes abrir más hueco o perderás la posición después de la llegada."
           }
         ]
       }
@@ -1126,13 +1126,13 @@
       "updated": "2026-11-09",
       "title": {
         "en": "Stop-Go Penalty",
-        "fr": "Pénalité stop-go",
-        "es": "Penalización stop-go"
+        "fr": "Pénalité stop-and-go",
+        "es": "Sanción de stop and go"
       },
       "summary": {
         "en": "Enter the pit lane, stop for the required time, and rejoin.",
         "fr": "Entrez dans la voie des stands, arrêtez-vous le temps requis, et repartez.",
-        "es": "Entra en el pit lane, detente el tiempo requerido y reincorpórate."
+        "es": "Entra en la calle de boxes, detente el tiempo requerido y reincorpórate."
       },
       "body": {
         "en": [
@@ -1148,21 +1148,21 @@
         "fr": [
           {
             "type": "paragraph",
-            "text": "Un stop-go nécessite d'entrer dans la voie des stands et de s'arrêter pendant un temps obligatoire — généralement 10 secondes — sans recevoir de service normal. C'est plus sévère qu'une pénalité de temps car il retire complètement la position en piste. Comme un passage, il doit être purgé dans un nombre limité de tours. Ne pas le purger ou le retarder peut mener à une disqualification."
+            "text": "Un stop-and-go oblige à entrer dans la voie des stands et à s'arrêter pendant un temps imposé — généralement 10 secondes — sans aucune intervention normale pendant l'arrêt. C'est plus sévère qu'une pénalité de temps, car vous perdez toute votre position en piste. Comme une pénalité au passage, il doit être purgé dans un nombre limité de tours. Ne pas le purger ou le retarder peut mener à une disqualification."
           },
           {
             "type": "exercise",
-            "text": "Si vous recevez un stop-go, planifiez immédiatement une entrée propre aux stands. Ne dépassez pas la limite de vitesse à l'entrée et n'essayez pas de combiner avec un appel aux mécaniciens — cumuler des pénalités supplémentaires aggrave la situation."
+            "text": "Si vous recevez un stop-and-go, planifiez immédiatement une entrée propre dans les stands. Ne dépassez pas la limite de vitesse à l'entrée et ne tentez pas en même temps une demande de réparation de dernière minute — accumuler des pénalités dans la voie des stands ne fait qu'aggraver la situation."
           }
         ],
         "es": [
           {
             "type": "paragraph",
-            "text": "Un stop-go requiere entrar en el pit lane y detenerse durante un tiempo obligatorio — normalmente 10 segundos — sin recibir servicio normal durante la parada. Es más grave que una penalización de tiempo porque elimina completamente la posición en pista. Como el drive-through, debe cumplirse en un número limitado de vueltas. No cumplirlo o retrasarlo puede llevar a la descalificación."
+            "text": "Un stop and go obliga a entrar en la calle de boxes y detenerse durante un tiempo obligatorio — normalmente 10 segundos — sin recibir el servicio normal durante la parada. Es más grave que una sanción de tiempo porque te hace perder toda la posición en pista. Como el drive-through, debe cumplirse en un número limitado de vueltas. No cumplirlo o retrasarlo puede llevar a la descalificación."
           },
           {
             "type": "exercise",
-            "text": "Si recibes un stop-go, planifica de inmediato una entrada limpia al box. No superes el límite de velocidad en la entrada y no intentes combinar con una llamada a mecánicos — acumular más penalizaciones empeora la situación."
+            "text": "Si recibes un stop and go, planifica de inmediato una entrada limpia en boxes. No superes el límite de velocidad en la entrada ni intentes a la vez pedir una reparación de última hora — sumar más sanciones en la calle de boxes empeora una mala situación."
           }
         ]
       }
@@ -1180,7 +1180,7 @@
       "summary": {
         "en": "Respect the pit lane speed limit from the entry line.",
         "fr": "Respectez la limite de vitesse dans la voie des stands dès la ligne d'entrée.",
-        "es": "Respeta el límite de velocidad del pit lane desde la línea de entrada."
+        "es": "Respeta el límite de velocidad de la calle de boxes desde la línea de entrada."
       },
       "body": {
         "en": [
@@ -1196,21 +1196,21 @@
         "fr": [
           {
             "type": "paragraph",
-            "text": "La limite de vitesse de la voie des stands s'applique dès que vous franchissez la ligne d'entrée. Freiner même légèrement trop tard peut déclencher une pénalité automatique avant que le limiteur soit actif. Un excès de vitesse dans les stands peut ruiner un arrêt stratégique bien planifié et peut entraîner une pénalité de temps qui fait perdre une position."
+            "text": "La limite de vitesse de la voie des stands s'applique dès que vous franchissez la ligne d'entrée. Freiner même légèrement trop tard peut déclencher une pénalité automatique pour excès de vitesse avant que le limiteur soit actif. Un excès de vitesse dans la voie des stands peut ruiner un arrêt stratégique bien placé et entraîner une pénalité de temps qui fait perdre une place. Sur certains circuits, l'entrée des stands est délicate et demande un point de freinage plus tardif que d'habitude sur la piste."
           },
           {
             "type": "exercise",
-            "text": "Traitez l'entrée des stands comme un virage avec un point de freinage précis. Identifiez l'entrée des stands de chaque circuit en essais libres et trouvez un repère de freinage fiable. Une décision stratégique parfaite peut être gâchée par une seule violation de vitesse."
+            "text": "Traitez l'entrée des stands comme un virage avec un point de freinage précis. En essais libres, repérez l'entrée des stands de chaque circuit et trouvez un repère de freinage fiable. Une décision stratégique parfaite peut être gâchée par un seul excès de vitesse."
           }
         ],
         "es": [
           {
             "type": "paragraph",
-            "text": "El límite de velocidad del pit lane se aplica desde el momento en que cruzas la línea de entrada. Frenar aunque sea ligeramente tarde puede activar una penalización automática antes de que el limitador esté activo. Un exceso de velocidad en boxes puede arruinar una parada estratégica bien planificada y puede resultar en una penalización de tiempo que cuesta una posición."
+            "text": "El límite de velocidad de la calle de boxes se aplica desde el momento en que cruzas la línea de entrada. Frenar aunque sea ligeramente tarde puede activar una sanción automática por exceso de velocidad antes de que el limitador esté activo. Un exceso de velocidad en la calle de boxes puede arruinar una parada estratégica bien elegida y acabar en una sanción de tiempo que cuesta una posición. Algunos circuitos tienen entradas a boxes complicadas que exigen un punto de frenada más tardío de lo habitual en la pista."
           },
           {
             "type": "exercise",
-            "text": "Trata la entrada al pit lane como una curva con un punto de frenada definido. Identifica la entrada a boxes de cada circuito en los entrenamientos y encuentra una referencia de frenada fiable. Una decisión estratégica perfecta puede perderse por una sola infracción de velocidad."
+            "text": "Trata la entrada a la calle de boxes como una curva con un punto de frenada definido. Identifica la entrada a boxes de cada circuito en los entrenamientos y encuentra una referencia de frenada fiable. Una decisión estratégica perfecta puede perderse por una sola infracción de velocidad."
           }
         ]
       }
@@ -1227,7 +1227,7 @@
       },
       "summary": {
         "en": "Let the lapping car through safely — be predictable.",
-        "fr": "Laissez passer la voiture qui prend un tour — soyez prévisible.",
+        "fr": "Laissez passer en sécurité la voiture qui vous prend un tour — soyez prévisible.",
         "es": "Deja pasar al coche que te dobla de forma segura — sé predecible."
       },
       "body": {
@@ -1262,7 +1262,7 @@
         "fr": [
           {
             "type": "paragraph",
-            "text": "Les drapeaux bleus signifient qu'une voiture nettement plus rapide est en train de vous prendre un tour. Vous devez la laisser passer sans la racing. Un freinage soudain, un changement de direction inattendu ou bloquer une zone DRS peut provoquer des collisions et peut entraîner des pénalités. La meilleure façon de gérer un drapeau bleu est de tenir une trajectoire prévisible et laisser la voiture en retard effectuer le dépassement sur une ligne droite ou une section dégagée."
+            "text": "Les drapeaux bleus signifient qu'une voiture nettement plus rapide est en train de vous prendre un tour. Vous devez la laisser passer sans lui disputer la position. Un freinage soudain, un changement de direction inattendu ou le fait de bloquer une zone DRS peut provoquer une collision et entraîner des pénalités. La façon la plus rapide de gérer des drapeaux bleus est de tenir une trajectoire prévisible et de laisser la voiture qui vous prend un tour terminer son dépassement dans une ligne droite ou une section dégagée."
           },
           {
             "type": "image",
@@ -1284,13 +1284,13 @@
           },
           {
             "type": "exercise",
-            "text": "Quand vous voyez un drapeau bleu, levez légèrement le pied et tenez votre trajectoire. Ne changez pas brusquement de direction et ne freinez pas plus tôt que d'habitude. Laissez la voiture plus rapide choisir où dépasser — votre rôle est d'être prévisible."
+            "text": "Quand vous voyez un drapeau bleu, levez légèrement le pied et tenez votre trajectoire. Ne changez pas brusquement de direction et ne freinez pas plus tôt que d'habitude. Laissez la voiture plus rapide choisir où dépasser — votre rôle est d'être prévisible, pas de fermer la porte."
           }
         ],
         "es": [
           {
             "type": "paragraph",
-            "text": "Las banderas azules indican que un coche significativamente más rápido está a punto de doblarte. Debes dejarle pasar sin competir con él. Frenadas bruscas, movimientos de volante inesperados o bloquear una zona DRS pueden causar colisiones y pueden resultar en penalizaciones. La forma más rápida de gestionar una bandera azul es mantener una trazada predecible y dejar que el coche más rápido complete el adelantamiento en una recta o sección despejada."
+            "text": "Las banderas azules indican que un coche bastante más rápido está a punto de doblarte. Debes dejarlo pasar sin luchar con él. Frenar de golpe, hacer un movimiento de volante inesperado o bloquear una zona de DRS puede provocar una colisión y acabar en sanción. La forma más rápida de gestionar las banderas azules es mantener una trazada predecible y dejar que el coche que te dobla complete el adelantamiento en una recta o en una zona despejada."
           },
           {
             "type": "image",
@@ -1304,7 +1304,7 @@
               "2 Amarilla: peligro delante. Reduce, prohibido adelantar.",
               "3 Doble amarilla: peligro grave. Reduce mucho, prepárate para detenerte.",
               "4 Azul: un coche más rápido va a doblarte. Déjalo pasar con seguridad.",
-              "5 Roja: sesión detenida. Vuelve despacio al pit lane.",
+              "5 Roja: sesión detenida. Vuelve despacio a la calle de boxes.",
               "6 A cuadros: fin de la sesión.",
               "7 Coche de seguridad: mantén la posición y el delta, prohibido adelantar.",
               "8 Coche de seguridad virtual: mantente por encima del delta mínimo, prohibido adelantar."
@@ -1312,7 +1312,7 @@
           },
           {
             "type": "exercise",
-            "text": "Cuando veas una bandera azul, suelta ligeramente y mantén tu trazada. No cambies de dirección de repente ni frenes antes de lo normal. Deja que el coche más rápido elija dónde adelantar — tu trabajo es ser predecible."
+            "text": "Cuando veas una bandera azul, levanta ligeramente el pie y mantén tu trazada. No cambies de dirección de repente ni frenes antes de lo normal. Deja que el coche más rápido elija dónde adelantar — tu papel es ser predecible, no cerrar la puerta."
           }
         ]
       }
@@ -1364,7 +1364,7 @@
         "fr": [
           {
             "type": "paragraph",
-            "text": "Sous une voiture de sécurité (SC) ou une voiture de sécurité virtuelle (VSC), la course est neutralisée et les dépassements sont interdits, sauf si la voiture devant entre dans la voie des stands. Votre première priorité est de gérer le delta — restez dans l'écart cible et ne vous éloignez pas trop de la voiture devant. Les températures des pneus et des freins peuvent chuter significativement. Un redémarrage après SC demande de gérer la température des pneus, la charge de batterie et l'écart sur la voiture devant."
+            "text": "Sous voiture de sécurité (SC) ou voiture de sécurité virtuelle (VSC), la course est neutralisée et les dépassements sont interdits, sauf si la voiture devant entre dans la voie des stands. Votre priorité est de gérer le delta — restez dans l'écart cible et ne vous laissez pas trop distancer par la voiture devant. Les températures des pneus et des freins peuvent chuter fortement, surtout sur une piste fraîche. Une relance après voiture de sécurité demande de bien gérer la température des pneus, la charge de la batterie et l'écart avec la voiture devant."
           },
           {
             "type": "image",
@@ -1386,13 +1386,13 @@
           },
           {
             "type": "exercise",
-            "text": "Sous SC ou VSC, gérez le delta en premier. Puis évaluez : vos pneus sont-ils froids ? Un arrêt maintenant est-il plus rapide que rester en piste ? Votre batterie doit-elle être rechargée avant le redémarrage ? Traitez ces questions dans l'ordre, pas toutes à la fois."
+            "text": "Sous SC ou VSC, gérez d'abord le delta. Puis évaluez : vos pneus sont-ils froids ? Un arrêt maintenant est-il plus rapide que rester en piste ? Votre batterie doit-elle être rechargée avant la relance ? Traitez ces questions dans l'ordre, pas toutes à la fois."
           }
         ],
         "es": [
           {
             "type": "paragraph",
-            "text": "Bajo un coche de seguridad (SC) o coche de seguridad virtual (VSC), la carrera está neutralizada y adelantar no está permitido salvo que el coche delante entre en el pit lane. Tu prioridad principal es gestionar el delta — mantente dentro del hueco objetivo y no te quedes demasiado lejos del coche delante. Las temperaturas de neumáticos y frenos pueden bajar significativamente. El reinicio tras el SC requiere gestionar la temperatura de neumáticos, la carga de batería y el hueco con el coche de delante."
+            "text": "Con coche de seguridad (SC) o coche de seguridad virtual (VSC), la carrera está neutralizada y no se puede adelantar salvo que el coche de delante entre en la calle de boxes. Tu prioridad es gestionar el delta — mantente dentro de la diferencia objetivo y no te quedes demasiado lejos del coche de delante. Las temperaturas de neumáticos y frenos pueden bajar mucho, sobre todo en pistas frías. El relanzamiento tras el coche de seguridad exige gestionar bien la temperatura de los neumáticos, la carga de la batería y la diferencia con el coche de delante."
           },
           {
             "type": "image",
@@ -1406,7 +1406,7 @@
               "2 Amarilla: peligro delante. Reduce, prohibido adelantar.",
               "3 Doble amarilla: peligro grave. Reduce mucho, prepárate para detenerte.",
               "4 Azul: un coche más rápido va a doblarte. Déjalo pasar con seguridad.",
-              "5 Roja: sesión detenida. Vuelve despacio al pit lane.",
+              "5 Roja: sesión detenida. Vuelve despacio a la calle de boxes.",
               "6 A cuadros: fin de la sesión.",
               "7 Coche de seguridad: mantén la posición y el delta, prohibido adelantar.",
               "8 Coche de seguridad virtual: mantente por encima del delta mínimo, prohibido adelantar."
@@ -1414,7 +1414,7 @@
           },
           {
             "type": "exercise",
-            "text": "Bajo SC o VSC, gestiona el delta primero. Luego evalúa: ¿tienes los neumáticos fríos? ¿Una parada ahora es más rápida que quedarse en pista? ¿Necesitas recargar batería antes del reinicio? Trata estas preguntas por orden, no todas a la vez."
+            "text": "Con SC o VSC, gestiona primero el delta. Luego evalúa: ¿tienes los neumáticos fríos? ¿Es más rápido parar ahora que seguir en pista? ¿Necesitas recargar batería antes del relanzamiento? Resuelve estas preguntas por orden, no todas a la vez."
           }
         ]
       }
@@ -1458,11 +1458,11 @@
         "es": [
           {
             "type": "paragraph",
-            "text": "Un adelantamiento ilegal ocurre cuando ganas una posición fuera de pista, bajo banderas amarillas, bajo el coche de seguridad o usando una ventaja desleal como empujar a un rival fuera. Devolver la posición rápidamente suele ser más barato que esperar una decisión de comisarios y recibir una penalización de tiempo. Para devolver una posición de forma segura, deja que el coche vuelva a adelantar en una recta sin frenazos bruscos."
+            "text": "Un adelantamiento ilegal ocurre cuando ganas una posición fuera de la pista, con banderas amarillas, con el coche de seguridad o aprovechando una ventaja desleal, como sacar a un rival de la pista. Devolver la posición rápidamente suele salir más barato que esperar la decisión de los comisarios y recibir una sanción de tiempo. Para devolver una posición de forma segura, deja que el coche vuelva a adelantarte en una recta, sin frenazos bruscos."
           },
           {
             "type": "exercise",
-            "text": "Si sabes que el adelantamiento no fue limpio, devuélvelo en la próxima recta. Suelta ligeramente, deja espacio y deja pasar al coche de forma predecible. Un intercambio limpio de posición te cuesta unos segundos; una penalización puede costar mucho más."
+            "text": "Si sabes que el adelantamiento no fue limpio, devuelve la posición en la siguiente recta. Levanta un poco el pie, deja espacio y deja pasar al coche de forma predecible. Un intercambio limpio de posición te cuesta unos segundos; una sanción puede costarte mucho más."
           }
         ]
       }
