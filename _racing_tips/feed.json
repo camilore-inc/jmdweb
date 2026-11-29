@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": "2026-11-29.1",
+  "version": "2026-11-29.2",
   "categories": [
     {
       "id": "driving_technique",
@@ -340,7 +340,7 @@
       "id": "ers",
       "category": "race_tools",
       "published": "2026-11-09",
-      "updated": "2026-11-09",
+      "updated": "2026-11-29",
       "title": {
         "en": "ERS",
         "fr": "ERS",
@@ -355,31 +355,31 @@
         "en": [
           {
             "type": "paragraph",
-            "text": "The Energy Recovery System (ERS) stores kinetic energy under braking and deploys it as extra power on demand. In F1 24/25, manage your deployment mode lap by lap. Overtake mode gives maximum power for a short burst — useful on a long straight or into a DRS zone. Deploy on straights and recharge through slow sections. Avoid deploying in corners where you cannot use the extra power."
+            "text": "The Energy Recovery System (ERS) stores energy recovered under braking and deploys it as extra power on demand. In F1 24/25, manage your deployment mode lap by lap. Overtake mode gives maximum power but drains the battery fast — useful on a long straight or into a DRS zone. Deploy on straights and recharge through slow sections. Avoid deploying in corners where you cannot use the extra power."
           },
           {
             "type": "exercise",
-            "text": "Identify one straight per lap where you are losing time. Switch to overtake mode one lap before your planned attack. Compare straight-line speed and exit speed to previous laps."
+            "text": "Pick the straight where you plan to attack. In the laps before, conserve battery so it is well charged. Switch to Overtake only for the attack itself, then back to your race mode. Compare straight-line speed and exit speed to previous laps."
           }
         ],
         "fr": [
           {
             "type": "paragraph",
-            "text": "L'ERS stocke l'énergie cinétique au freinage et la restitue à la demande sous forme de puissance supplémentaire. Dans F1 24/25, gérez votre mode de déploiement tour par tour. Le mode dépassement offre une puissance maximale sur une courte durée — utile sur une longue ligne droite ou à l'approche d'une zone DRS. Déployez dans les lignes droites et rechargez dans les sections lentes. Évitez de déployer dans les virages, où vous ne pouvez pas exploiter la puissance supplémentaire."
+            "text": "L'ERS stocke l'énergie récupérée au freinage et la restitue à la demande sous forme de puissance supplémentaire. Dans F1 24/25, gérez votre mode de déploiement tour par tour. Le mode dépassement offre une puissance maximale mais vide vite la batterie — utile sur une longue ligne droite ou à l'approche d'une zone DRS. Déployez dans les lignes droites et rechargez dans les sections lentes. Évitez de déployer dans les virages, où vous ne pouvez pas exploiter la puissance supplémentaire."
           },
           {
             "type": "exercise",
-            "text": "Identifiez une ligne droite où vous perdez du temps. Passez en mode dépassement un tour avant votre attaque prévue. Comparez la vitesse en ligne droite et la vitesse en sortie."
+            "text": "Choisissez la ligne droite où vous prévoyez d'attaquer. Dans les tours qui précèdent, économisez la batterie pour qu'elle soit bien chargée. Passez en mode dépassement seulement pour l'attaque elle-même, puis revenez à votre mode de course. Comparez la vitesse en ligne droite et la vitesse en sortie avec les tours précédents."
           }
         ],
         "es": [
           {
             "type": "paragraph",
-            "text": "El ERS almacena energía cinética en la frenada y la despliega como potencia adicional cuando la pides. En F1 24/25, gestiona tu modo de despliegue vuelta a vuelta. El modo adelantamiento da la máxima potencia durante un periodo breve — útil en una recta larga o al llegar a una zona de DRS. Despliega en las rectas y recarga en las secciones lentas. Evita desplegar en las curvas, donde no puedes aprovechar la potencia adicional."
+            "text": "El ERS almacena la energía recuperada en la frenada y la despliega como potencia adicional cuando la pides. En F1 24/25, gestiona tu modo de despliegue vuelta a vuelta. El modo adelantamiento da la máxima potencia pero agota la batería rápido — útil en una recta larga o al llegar a una zona de DRS. Despliega en las rectas y recarga en las secciones lentas. Evita desplegar en las curvas, donde no puedes aprovechar la potencia adicional."
           },
           {
             "type": "exercise",
-            "text": "Identifica una recta por vuelta donde pierdes tiempo. Cambia al modo adelantamiento una vuelta antes de tu ataque previsto. Compara la velocidad en recta y la velocidad de salida con las vueltas anteriores."
+            "text": "Elige la recta donde piensas atacar. En las vueltas anteriores, ahorra batería para tenerla bien cargada. Cambia al modo adelantamiento solo para el ataque en sí y luego vuelve a tu modo de carrera. Compara la velocidad en recta y la velocidad de salida con las vueltas anteriores."
           }
         ]
       }
@@ -388,46 +388,46 @@
       "id": "drs",
       "category": "race_tools",
       "published": "2026-11-09",
-      "updated": "2026-11-09",
+      "updated": "2026-11-29",
       "title": {
         "en": "DRS",
         "fr": "DRS",
         "es": "DRS"
       },
       "summary": {
-        "en": "Gain straight-line speed within one second of the car ahead.",
-        "fr": "Gagnez de la vitesse en ligne droite à moins d'une seconde du pilote devant.",
-        "es": "Gana velocidad en recta a menos de un segundo del coche de delante."
+        "en": "F1 24/25 and F2: open the rear wing within one second at the detection point. Not in F1 2026.",
+        "fr": "F1 24/25 et F2 : ouvrez l'aileron arrière à moins d'une seconde au point de détection. Pas en F1 2026.",
+        "es": "F1 24/25 y F2: abre el alerón trasero a menos de un segundo en el punto de detección. No en la F1 2026."
       },
       "body": {
         "en": [
           {
             "type": "paragraph",
-            "text": "DRS opens the rear wing flap when you are within one second of the car ahead at the detection point, reducing drag and increasing top speed by 10–15 km/h. Plan your lap to maximise your DRS window — avoid losing the gap in the final sector before the detection point. Combine DRS with a full ERS deployment on the same straight for maximum attack potential."
+            "text": "DRS is for F1 24 and F1 25 with pre-2026 cars, and for F2 cars. It works in three steps. Detection: at the detection point you must be less than one second behind the car ahead. Activation: you can then open the rear-wing flap in the activation zone that follows; it closes at the end of the zone or when you brake. Race control: in races, DRS is only enabled once race control allows it — one lap after the start or a Safety Car period in F1, two laps in F2 — and it can be disabled in poor weather or with yellow flags in a zone. In practice and qualifying you can normally use it in every zone. DRS cuts drag; how much speed it gives depends on the track, the car and the setup, so it never guarantees a pass. Avoid losing the gap in the final sector before the detection point, and combine DRS with ERS deployment on the same straight. F1 2026 cars have no DRS: see F1 26 Power Management for Active Aero and Overtake Mode."
           },
           {
             "type": "exercise",
-            "text": "Review your telemetry after a race. Check when you were within the DRS window. Identify if you lost the gap in the final sector before the detection point and target that sector in your next session."
+            "text": "In F1 24/25 or F2, review your telemetry after a race. Check when you were within the DRS window. Identify if you lost the gap in the final sector before the detection point and target that sector in your next session."
           }
         ],
         "fr": [
           {
             "type": "paragraph",
-            "text": "Le DRS ouvre le volet de l'aileron arrière lorsque vous êtes à moins d'une seconde de la voiture devant au point de détection, ce qui réduit la traînée et augmente la vitesse de pointe de 10 à 15 km/h. Planifiez votre tour pour rester à portée de DRS — évitez de perdre de l'écart dans le dernier secteur avant le point de détection. Combinez le DRS avec un déploiement complet de l'ERS dans la même ligne droite pour un maximum de potentiel d'attaque."
+            "text": "Le DRS concerne F1 24 et F1 25 avec les voitures d'avant 2026, ainsi que les voitures de F2. Il fonctionne en trois temps. Détection : au point de détection, vous devez être à moins d'une seconde de la voiture devant. Activation : vous pouvez alors ouvrir le volet de l'aileron arrière dans la zone d'activation qui suit ; il se referme à la fin de la zone ou dès que vous freinez. Direction de course : en course, le DRS n'est disponible qu'une fois autorisé par la direction de course — un tour après le départ ou une voiture de sécurité en F1, deux tours en F2 — et il peut être désactivé par mauvais temps ou sous drapeau jaune dans une zone. En essais et en qualification, vous pouvez normalement l'utiliser dans chaque zone. Le DRS réduit la traînée ; le gain de vitesse dépend du circuit, de la voiture et des réglages, il ne garantit donc jamais un dépassement. Évitez de perdre de l'écart dans le dernier secteur avant le point de détection, et combinez le DRS avec le déploiement de l'ERS dans la même ligne droite. Les F1 2026 n'ont pas de DRS : voyez Gestion de la puissance F1 26 pour l'aéro active et le mode dépassement."
           },
           {
             "type": "exercise",
-            "text": "Analysez votre télémétrie après une course. Vérifiez quand vous étiez à portée de DRS. Voyez si vous avez perdu de l'écart dans le dernier secteur avant le point de détection, et travaillez ce secteur lors de votre prochaine session."
+            "text": "En F1 24/25 ou en F2, analysez votre télémétrie après une course. Vérifiez quand vous étiez à portée de DRS. Voyez si vous avez perdu de l'écart dans le dernier secteur avant le point de détection, et travaillez ce secteur lors de votre prochaine session."
           }
         ],
         "es": [
           {
             "type": "paragraph",
-            "text": "El DRS abre la aleta del alerón trasero cuando estás a menos de un segundo del coche de delante en el punto de detección, lo que reduce la resistencia aerodinámica y aumenta la velocidad punta en 10–15 km/h. Planifica tu vuelta para seguir en rango de DRS — evita perder diferencia en el último sector antes del punto de detección. Combina el DRS con un despliegue completo del ERS en la misma recta para atacar con el máximo potencial."
+            "text": "El DRS es para F1 24 y F1 25 con coches anteriores a 2026, y para los coches de F2. Funciona en tres pasos. Detección: en el punto de detección debes estar a menos de un segundo del coche de delante. Activación: entonces puedes abrir la aleta del alerón trasero en la zona de activación que sigue; se cierra al final de la zona o cuando frenas. Dirección de carrera: en carrera, el DRS solo está disponible cuando la dirección de carrera lo autoriza — una vuelta después de la salida o de un coche de seguridad en F1, dos vueltas en F2 — y puede desactivarse con mal tiempo o con bandera amarilla en una zona. En entrenamientos y clasificación normalmente puedes usarlo en todas las zonas. El DRS reduce la resistencia aerodinámica; la velocidad que gana depende del circuito, el coche y el reglaje, así que nunca garantiza un adelantamiento. Evita perder diferencia en el último sector antes del punto de detección y combina el DRS con el despliegue del ERS en la misma recta. Los F1 de 2026 no tienen DRS: consulta Gestión de potencia F1 26 para la aerodinámica activa y el modo adelantamiento."
           },
           {
             "type": "exercise",
-            "text": "Revisa tu telemetría tras una carrera. Comprueba cuándo estabas en rango de DRS. Mira si perdiste diferencia en el último sector antes del punto de detección y trabaja ese sector en tu próxima sesión."
+            "text": "En F1 24/25 o F2, revisa tu telemetría tras una carrera. Comprueba cuándo estabas en rango de DRS. Mira si perdiste diferencia en el último sector antes del punto de detección y trabaja ese sector en tu próxima sesión."
           }
         ]
       }
@@ -436,7 +436,7 @@
       "id": "f1_26_power",
       "category": "race_tools",
       "published": "2026-11-09",
-      "updated": "2026-11-09",
+      "updated": "2026-11-29",
       "title": {
         "en": "F1 26 Power Management",
         "fr": "Gestion de la puissance F1 26",
@@ -451,31 +451,31 @@
         "en": [
           {
             "type": "paragraph",
-            "text": "F1 2026 introduces a 50/50 split between combustion and electrical power. The MGU-H is removed; the MGU-K is larger and provides more continuous deployment. Recharging is faster, giving more flexible strategy. The POWER tab on the Pit Wall shows your current mode, battery level, and a recommendation based on your gap to the car ahead and behind."
+            "text": "Under the 2026 regulations, about half the car's power is electrical and half comes from the combustion engine. The MGU-H is removed and the MGU-K is more powerful, so how you spend and recover energy matters more. There is no DRS. Active Aero switches the wings to Straight Mode for less drag and back to Corner Mode for grip; in F1 26 the game shows when it is available. Overtake Mode is the overtaking aid: be within one second of the car ahead at the detection point and you get extra energy for the next lap. Boost is separate: it is you choosing when to spend stored energy. Recharge comes under braking, when you lift off, and at the end of some straights. The POWER tab on the Pit Wall shows your current mode, battery level, and a recommendation based on your gap to the car ahead and behind."
           },
           {
             "type": "exercise",
-            "text": "In F1 26 sessions, monitor the POWER tab in the Pit Wall screen. Watch the recommended mode and battery level. Focus on deploying fully in attack situations and conserving when the gap is stable."
+            "text": "In F1 26 sessions with 2026 cars, monitor the POWER tab in the Pit Wall screen. Watch the recommended mode and battery level. Spend energy when you choose to attack, and recover it when the gap is stable."
           }
         ],
         "fr": [
           {
             "type": "paragraph",
-            "text": "La F1 2026 introduit une répartition 50/50 entre puissance thermique et électrique. Le MGU-H est supprimé ; le MGU-K est plus puissant et permet un déploiement plus continu. La recharge est plus rapide, ce qui rend la stratégie plus souple. L'onglet POWER du mur des stands affiche votre mode actuel, le niveau de batterie et une recommandation selon votre écart avec la voiture devant et la voiture derrière."
+            "text": "Avec le règlement 2026, environ la moitié de la puissance de la voiture est électrique et l'autre moitié vient du moteur thermique. Le MGU-H est supprimé et le MGU-K est plus puissant : la façon de dépenser et de récupérer l'énergie compte davantage. Il n'y a plus de DRS. L'aéro active fait passer les ailerons en mode ligne droite pour réduire la traînée, puis en mode virage pour l'adhérence ; dans F1 26, le jeu indique quand elle est disponible. Le mode dépassement est l'aide au dépassement : à moins d'une seconde de la voiture devant au point de détection, vous obtenez de l'énergie supplémentaire pour le tour suivant. Le Boost est autre chose : c'est vous qui choisissez quand dépenser l'énergie stockée. La recharge se fait au freinage, quand vous levez le pied et en fin de certaines lignes droites. L'onglet POWER du mur des stands affiche votre mode actuel, le niveau de batterie et une recommandation selon votre écart avec la voiture devant et la voiture derrière."
           },
           {
             "type": "exercise",
-            "text": "Dans vos sessions F1 26, surveillez l'onglet POWER du mur des stands. Observez le mode recommandé et le niveau de batterie. Déployez à fond dans les situations d'attaque et économisez quand l'écart est stable."
+            "text": "Dans vos sessions F1 26 avec les voitures 2026, surveillez l'onglet POWER du mur des stands. Observez le mode recommandé et le niveau de batterie. Dépensez l'énergie quand vous choisissez d'attaquer, et récupérez-la quand l'écart est stable."
           }
         ],
         "es": [
           {
             "type": "paragraph",
-            "text": "La F1 2026 introduce un reparto 50/50 entre potencia térmica y eléctrica. Se elimina el MGU-H; el MGU-K es más potente y permite un despliegue más continuo. La recarga es más rápida, lo que da una estrategia más flexible. La pestaña POWER del muro de boxes muestra tu modo actual, el nivel de batería y una recomendación según tu diferencia con el coche de delante y el de detrás."
+            "text": "Con el reglamento de 2026, aproximadamente la mitad de la potencia del coche es eléctrica y la otra mitad viene del motor de combustión. Se elimina el MGU-H y el MGU-K es más potente, así que cómo gastas y recuperas la energía importa más. No hay DRS. La aerodinámica activa pasa los alerones al modo recta para reducir la resistencia y de vuelta al modo curva para tener agarre; en F1 26 el juego indica cuándo está disponible. El modo adelantamiento es la ayuda para adelantar: a menos de un segundo del coche de delante en el punto de detección, obtienes energía adicional para la vuelta siguiente. El Boost es otra cosa: eres tú quien elige cuándo gastar la energía almacenada. La recarga llega en la frenada, al levantar el pie y al final de algunas rectas. La pestaña POWER del muro de boxes muestra tu modo actual, el nivel de batería y una recomendación según tu diferencia con el coche de delante y el de detrás."
           },
           {
             "type": "exercise",
-            "text": "En las sesiones de F1 26, vigila la pestaña POWER del muro de boxes. Observa el modo recomendado y el nivel de batería. Despliega a fondo en situaciones de ataque y ahorra cuando la diferencia sea estable."
+            "text": "En las sesiones de F1 26 con coches de 2026, vigila la pestaña POWER del muro de boxes. Observa el modo recomendado y el nivel de batería. Gasta energía cuando decidas atacar y recupérala cuando la diferencia sea estable."
           }
         ]
       }
@@ -484,7 +484,7 @@
       "id": "fuel_management",
       "category": "race_tools",
       "published": "2026-11-09",
-      "updated": "2026-11-09",
+      "updated": "2026-11-29",
       "title": {
         "en": "Fuel Management",
         "fr": "Gestion du carburant",
@@ -499,31 +499,31 @@
         "en": [
           {
             "type": "paragraph",
-            "text": "Fuel management is about lift-and-coast (LICO) at the right places without losing race time. Brake slightly earlier at the end of long straights, then coast briefly into the braking zone. This saves fuel while reducing brake wear. Your dashboard fuel delta shows surplus or deficit in laps. A positive delta means you have room to push; a negative delta means you need to save."
+            "text": "Fuel management is about lift-and-coast at the right places without losing much race time. At the end of a long straight, lift off the throttle before your usual braking point, coast with no throttle and no brake, then brake for the corner. This saves fuel and reduces brake wear. Your dashboard fuel delta shows surplus or deficit in laps. A positive delta means you have room to push; a negative delta means you need to save."
           },
           {
             "type": "exercise",
-            "text": "Find the longest straight on your current track. Start your braking point 20 m earlier than normal, then coast for 1–2 seconds before braking. After the lap, check the fuel delta on your dashboard."
+            "text": "Pick the longest straight on your current track. Lift off before your usual braking point, coast without throttle or brake, then brake for the corner. Start with a short lift and make it a little longer each lap until the lap time cost is too high. After a few laps, check the fuel delta on your dashboard."
           }
         ],
         "fr": [
           {
             "type": "paragraph",
-            "text": "La gestion du carburant repose sur le lever de pied (lift and coast) aux bons endroits, sans perdre de temps en course. Freinez légèrement plus tôt en fin de longue ligne droite, puis roulez brièvement sur l'élan jusqu'à la zone de freinage. Vous économisez du carburant tout en réduisant l'usure des freins. Le delta carburant du tableau de bord indique votre surplus ou déficit en tours. Un delta positif signifie que vous pouvez attaquer ; un delta négatif, que vous devez économiser."
+            "text": "La gestion du carburant repose sur le lever de pied (lift and coast) aux bons endroits, sans perdre trop de temps en course. En fin de longue ligne droite, levez le pied avant votre point de freinage habituel, roulez sur l'élan sans gaz ni frein, puis freinez pour le virage. Vous économisez du carburant tout en réduisant l'usure des freins. Le delta carburant du tableau de bord indique votre surplus ou déficit en tours. Un delta positif signifie que vous pouvez attaquer ; un delta négatif, que vous devez économiser."
           },
           {
             "type": "exercise",
-            "text": "Trouvez la ligne droite la plus longue de votre circuit. Levez le pied 20 m plus tôt que d'habitude et roulez sur l'élan 1 à 2 secondes avant de freiner. Après le tour, vérifiez le delta carburant sur le tableau de bord."
+            "text": "Trouvez la ligne droite la plus longue de votre circuit. Levez le pied avant votre point de freinage habituel, roulez sur l'élan sans gaz ni frein, puis freinez pour le virage. Commencez par un lever de pied court et allongez-le un peu à chaque tour, jusqu'à ce que le temps perdu soit trop important. Après quelques tours, vérifiez le delta carburant sur le tableau de bord."
           }
         ],
         "es": [
           {
             "type": "paragraph",
-            "text": "La gestión de combustible se basa en levantar el pie (lift and coast) en los lugares correctos sin perder tiempo de carrera. Frena ligeramente antes al final de las rectas largas y rueda en vacío un momento hasta la zona de frenada. Así ahorras combustible y reduces el desgaste de los frenos. El delta de combustible del panel muestra tu superávit o déficit en vueltas. Un delta positivo significa que tienes margen para apretar; uno negativo, que tienes que ahorrar."
+            "text": "La gestión de combustible se basa en levantar el pie (lift and coast) en los lugares correctos sin perder mucho tiempo de carrera. Al final de una recta larga, levanta el pie antes de tu punto de frenada habitual, rueda en vacío sin acelerador ni freno y luego frena para la curva. Así ahorras combustible y reduces el desgaste de los frenos. El delta de combustible del panel muestra tu superávit o déficit en vueltas. Un delta positivo significa que tienes margen para apretar; uno negativo, que tienes que ahorrar."
           },
           {
             "type": "exercise",
-            "text": "Encuentra la recta más larga de tu circuito. Levanta el pie 20 m antes de lo normal y rueda en vacío 1 o 2 segundos antes de frenar. Tras la vuelta, comprueba el delta de combustible en el panel."
+            "text": "Encuentra la recta más larga de tu circuito. Levanta el pie antes de tu punto de frenada habitual, rueda en vacío sin acelerador ni freno y luego frena para la curva. Empieza con un levantamiento corto y alárgalo un poco en cada vuelta hasta que pierdas demasiado tiempo. Tras unas vueltas, comprueba el delta de combustible en el panel."
           }
         ]
       }
@@ -580,7 +580,7 @@
       "id": "jmd_delta_guide",
       "category": "race_tools",
       "published": "2026-11-09",
-      "updated": "2026-11-09",
+      "updated": "2026-11-29",
       "title": {
         "en": "Reading Your Delta Display",
         "fr": "Comprendre votre affichage delta",
@@ -595,7 +595,7 @@
         "en": [
           {
             "type": "paragraph",
-            "text": "The delta display in the centre of the dashboard changes state depending on what you are doing on track. Here is what each state means.\n\nOUTLAP\nYou just left the pits in practice or qualifying. Tyres are cold, you are not on a timed lap. No delta is shown.\n\n- - - . - -  (cycling)\nYou are on a flying lap but Jax has no reference lap yet. In a race, this also shows immediately after a pit stop. Drive a clean lap and the delta will appear automatically.\n\nDELTA (green, e.g. -0.574)\nYou are FASTER than your reference lap at this point on track. Green means you are ahead of your own pace. Push on.\n\nDELTA (red, e.g. +0.234)\nYou are SLOWER than your reference lap. Time to find pace.\n\nDELTA + ! (amber, e.g. -0.574!)\nYour reference lap was set under invalid conditions (track limits, yellow flags). The delta is approximate — treat it as a guide, not a target.\n\nVSC +0.4 (green) / VSC -0.2 (red)\nVirtual Safety Car. Colours are INVERTED. Green means you are slow enough — safe. Red means you are going too fast and risk a penalty. Stay as close to zero as possible without going negative.\n\nSC (Safety Car)\nSame as VSC. Stay positive. Close up to the car in front, but do not overtake.\n\nRETURN TO PITS (flashing red)\nRed Flag. Stop immediately and return to the pit lane.\n\nFORMATION LAP\nThe formation lap is in progress. No timing. Warm your tyres and brakes, find your grid slot."
+            "text": "The delta display in the centre of the dashboard changes state depending on what you are doing on track. Here is what each state means.\n\nOUTLAP\nYou just left the pits in practice or qualifying. Tyres are cold, you are not on a timed lap. No delta is shown.\n\n- - - . - -  (cycling)\nYou are on a flying lap but Jax has no reference lap yet. In a race, this also shows immediately after a pit stop. Drive a clean lap and the delta will appear automatically.\n\nDELTA (green, e.g. -0.574)\nYou are FASTER than your reference lap at this point on track. Green means you are ahead of your own pace. Push on.\n\nDELTA (red, e.g. +0.234)\nYou are SLOWER than your reference lap. Time to find pace.\n\nDELTA + ! (amber, e.g. -0.574!)\nYour reference lap was set under invalid conditions (track limits, yellow flags). The delta is approximate — treat it as a guide, not a target.\n\nVSC +0.4 (green) / VSC -0.2 (red)\nVirtual Safety Car. Colours are INVERTED. Green means you are slow enough — safe. Red means you are going too fast and risk a penalty. Stay as close to zero as possible without going negative.\n\nSC (Safety Car)\nSame as VSC. Stay positive. Close up to the car in front, but do not overtake.\n\nRETURN TO PITS (flashing red)\nRed Flag. The session is stopped. Slow down, do not overtake, and follow the game's instructions to return to the pits.\n\nFORMATION LAP\nThe formation lap is in progress. No timing. Warm your tyres and brakes, find your grid slot."
           },
           {
             "type": "exercise",
@@ -605,7 +605,7 @@
         "fr": [
           {
             "type": "paragraph",
-            "text": "L'affichage du delta au centre du tableau de bord change d'état selon ce que vous faites en piste. Voici la signification de chaque état.\n\nSORTIE DE STAND (tour de sortie)\nVous venez de quitter les stands en essais ou en qualifications. Les pneus sont froids, vous n'êtes pas sur un tour chronométré. Aucun delta n'est affiché.\n\n- - - . - -  (défilant)\nVous êtes sur un tour lancé mais Jax n'a pas encore de tour de référence. En course, cela apparaît aussi juste après un arrêt au stand. Réalisez un tour propre et le delta apparaîtra automatiquement.\n\nDELTA (vert, ex. -0,574)\nVous êtes PLUS RAPIDE que votre tour de référence à cet endroit de la piste. Le vert signifie que vous êtes en avance sur votre propre rythme. Continuez.\n\nDELTA (rouge, ex. +0,234)\nVous êtes PLUS LENT que votre tour de référence. Il est temps de trouver du rythme.\n\nDELTA + ! (ambre, ex. -0,574!)\nVotre tour de référence a été établi dans des conditions invalides (limites de piste, drapeaux jaunes). Le delta est approximatif — traitez-le comme un repère, pas comme un objectif.\n\nVSC +0,4 (vert) / VSC -0,2 (rouge)\nVoiture de sécurité virtuelle. Les couleurs sont INVERSÉES. Le vert signifie que vous êtes assez lent — en sécurité. Le rouge signifie que vous allez trop vite et risquez une pénalité. Restez aussi proche de zéro que possible sans passer en négatif.\n\nSC (voiture de sécurité)\nComme la VSC. Gardez le delta positif. Rapprochez-vous de la voiture devant, mais ne la dépassez pas.\n\nRENTRE AU STAND (rouge clignotant)\nDrapeau rouge. Arrêtez-vous immédiatement et rentrez dans la voie des stands.\n\nTOUR DE FORMATION\nLe tour de formation est en cours. Pas de chronométrage. Chauffez vos pneus et vos freins, trouvez votre emplacement sur la grille."
+            "text": "L'affichage du delta au centre du tableau de bord change d'état selon ce que vous faites en piste. Voici la signification de chaque état.\n\nSORTIE DE STAND (tour de sortie)\nVous venez de quitter les stands en essais ou en qualifications. Les pneus sont froids, vous n'êtes pas sur un tour chronométré. Aucun delta n'est affiché.\n\n- - - . - -  (défilant)\nVous êtes sur un tour lancé mais Jax n'a pas encore de tour de référence. En course, cela apparaît aussi juste après un arrêt au stand. Réalisez un tour propre et le delta apparaîtra automatiquement.\n\nDELTA (vert, ex. -0,574)\nVous êtes PLUS RAPIDE que votre tour de référence à cet endroit de la piste. Le vert signifie que vous êtes en avance sur votre propre rythme. Continuez.\n\nDELTA (rouge, ex. +0,234)\nVous êtes PLUS LENT que votre tour de référence. Il est temps de trouver du rythme.\n\nDELTA + ! (ambre, ex. -0,574!)\nVotre tour de référence a été établi dans des conditions invalides (limites de piste, drapeaux jaunes). Le delta est approximatif — traitez-le comme un repère, pas comme un objectif.\n\nVSC +0,4 (vert) / VSC -0,2 (rouge)\nVoiture de sécurité virtuelle. Les couleurs sont INVERSÉES. Le vert signifie que vous êtes assez lent — en sécurité. Le rouge signifie que vous allez trop vite et risquez une pénalité. Restez aussi proche de zéro que possible sans passer en négatif.\n\nSC (voiture de sécurité)\nComme la VSC. Gardez le delta positif. Rapprochez-vous de la voiture devant, mais ne la dépassez pas.\n\nRENTRE AU STAND (rouge clignotant)\nDrapeau rouge. La séance est arrêtée. Ralentissez, ne dépassez pas et suivez les instructions du jeu pour rentrer aux stands.\n\nTOUR DE FORMATION\nLe tour de formation est en cours. Pas de chronométrage. Chauffez vos pneus et vos freins, trouvez votre emplacement sur la grille."
           },
           {
             "type": "exercise",
@@ -615,7 +615,7 @@
         "es": [
           {
             "type": "paragraph",
-            "text": "La pantalla del delta en el centro del panel cambia de estado según lo que estés haciendo en pista. Esto es lo que significa cada estado.\n\nVUELTA DE SALIDA\nAcabas de salir de boxes en prácticas o clasificación. Los neumáticos están fríos, no estás en una vuelta cronometrada. No se muestra ningún delta.\n\n- - - . - -  (parpadeando)\nEstás en una vuelta lanzada pero Jax aún no tiene una vuelta de referencia. En carrera, esto también aparece justo después de una parada en boxes. Completa una vuelta limpia y el delta aparecerá automáticamente.\n\nDELTA (verde, ej. -0,574)\nVas MÁS RÁPIDO que tu vuelta de referencia en este punto de la pista. El verde significa que vas por delante de tu propio ritmo. Sigue apretando.\n\nDELTA (rojo, ej. +0,234)\nVas MÁS LENTO que tu vuelta de referencia. Es hora de encontrar ritmo.\n\nDELTA + ! (ámbar, ej. -0,574!)\nTu vuelta de referencia se estableció en condiciones inválidas (límites de pista, banderas amarillas). El delta es aproximado — trátalo como una guía, no como un objetivo.\n\nVSC +0,4 (verde) / VSC -0,2 (rojo)\nCoche de seguridad virtual. Los colores están INVERTIDOS. El verde significa que vas lo bastante lento — seguro. El rojo significa que vas demasiado rápido y te arriesgas a una sanción. Mantente lo más cerca de cero posible sin pasar a negativo.\n\nSC (coche de seguridad)\nIgual que la VSC. Mantén el delta positivo. Acércate al coche de delante, pero no lo adelantes.\n\nVUELVE A BOXES (rojo parpadeante)\nBandera roja. Detente inmediatamente y regresa a la calle de boxes.\n\nVUELTA DE FORMACIÓN\nLa vuelta de formación está en curso. Sin cronometraje. Calienta los neumáticos y los frenos, encuentra tu posición en la parrilla."
+            "text": "La pantalla del delta en el centro del panel cambia de estado según lo que estés haciendo en pista. Esto es lo que significa cada estado.\n\nVUELTA DE SALIDA\nAcabas de salir de boxes en prácticas o clasificación. Los neumáticos están fríos, no estás en una vuelta cronometrada. No se muestra ningún delta.\n\n- - - . - -  (parpadeando)\nEstás en una vuelta lanzada pero Jax aún no tiene una vuelta de referencia. En carrera, esto también aparece justo después de una parada en boxes. Completa una vuelta limpia y el delta aparecerá automáticamente.\n\nDELTA (verde, ej. -0,574)\nVas MÁS RÁPIDO que tu vuelta de referencia en este punto de la pista. El verde significa que vas por delante de tu propio ritmo. Sigue apretando.\n\nDELTA (rojo, ej. +0,234)\nVas MÁS LENTO que tu vuelta de referencia. Es hora de encontrar ritmo.\n\nDELTA + ! (ámbar, ej. -0,574!)\nTu vuelta de referencia se estableció en condiciones inválidas (límites de pista, banderas amarillas). El delta es aproximado — trátalo como una guía, no como un objetivo.\n\nVSC +0,4 (verde) / VSC -0,2 (rojo)\nCoche de seguridad virtual. Los colores están INVERTIDOS. El verde significa que vas lo bastante lento — seguro. El rojo significa que vas demasiado rápido y te arriesgas a una sanción. Mantente lo más cerca de cero posible sin pasar a negativo.\n\nSC (coche de seguridad)\nIgual que la VSC. Mantén el delta positivo. Acércate al coche de delante, pero no lo adelantes.\n\nVUELVE A BOXES (rojo parpadeante)\nBandera roja. La sesión está detenida. Reduce la velocidad, no adelantes y sigue las instrucciones del juego para volver a boxes.\n\nVUELTA DE FORMACIÓN\nLa vuelta de formación está en curso. Sin cronometraje. Calienta los neumáticos y los frenos, encuentra tu posición en la parrilla."
           },
           {
             "type": "exercise",
@@ -676,7 +676,7 @@
       "id": "race_planning",
       "category": "preparation",
       "published": "2026-11-09",
-      "updated": "2026-11-09",
+      "updated": "2026-11-29",
       "title": {
         "en": "Race Planning",
         "fr": "Planification de course",
@@ -691,7 +691,7 @@
         "en": [
           {
             "type": "paragraph",
-            "text": "Before a race, understand the tyre compounds and their expected life. Plan your pit stops based on track position, safety car probability, and fuel load. In races below 40 laps, a one-stop is often fastest. Longer races may need two. Know your undercut and overcut windows for the cars you are racing. A safety car can reset all of this — have a Plan B."
+            "text": "Before a race, understand the tyre compounds, their expected life, and the tyre rules that apply to your series and session. There is no lap count that decides the number of stops. Plan them from the race distance setting (in the game, shorter races can scale tyre wear and fuel use), the circuit, tyre degradation, the weather, and the time lost in the pit lane. Know your undercut and overcut windows for the cars you are racing. A safety car can reset all of this — have a Plan B."
           },
           {
             "type": "exercise",
@@ -701,7 +701,7 @@
         "fr": [
           {
             "type": "paragraph",
-            "text": "Avant une course, étudiez les composés disponibles et leur durée de vie estimée. Planifiez vos arrêts au stand en fonction de la position en piste, de la probabilité de voiture de sécurité et de la charge de carburant. Dans les courses de moins de 40 tours, un seul arrêt est souvent le plus rapide ; les courses plus longues peuvent en demander deux. Connaissez vos fenêtres d'undercut et d'overcut face aux voitures que vous affrontez. Une voiture de sécurité peut tout remettre à zéro : ayez un plan B."
+            "text": "Avant une course, étudiez les composés disponibles, leur durée de vie estimée et les règles de pneus qui s'appliquent à votre championnat et à votre séance. Aucun nombre de tours ne décide à lui seul du nombre d'arrêts. Planifiez-les selon la distance de course choisie (dans le jeu, les courses plus courtes peuvent accélérer l'usure des pneus et la consommation), le circuit, la dégradation des pneus, la météo et le temps perdu dans la voie des stands. Connaissez vos fenêtres d'undercut et d'overcut face aux voitures que vous affrontez. Une voiture de sécurité peut tout remettre à zéro : ayez un plan B."
           },
           {
             "type": "exercise",
@@ -711,7 +711,7 @@
         "es": [
           {
             "type": "paragraph",
-            "text": "Antes de una carrera, estudia los compuestos disponibles y su vida útil estimada. Planifica tus paradas según la posición en pista, la probabilidad de coche de seguridad y la carga de combustible. En carreras de menos de 40 vueltas, una sola parada suele ser lo más rápido; las carreras más largas pueden necesitar dos. Conoce tus ventanas de undercut y overcut frente a los coches con los que luchas. Un coche de seguridad puede ponerlo todo a cero: ten un plan B."
+            "text": "Antes de una carrera, estudia los compuestos disponibles, su vida útil estimada y las normas de neumáticos que se aplican a tu campeonato y a tu sesión. Ningún número de vueltas decide por sí solo cuántas paradas hacer. Planifícalas según la distancia de carrera elegida (en el juego, las carreras más cortas pueden acelerar el desgaste de neumáticos y el consumo), el circuito, la degradación de los neumáticos, la meteorología y el tiempo que se pierde en la calle de boxes. Conoce tus ventanas de undercut y overcut frente a los coches con los que luchas. Un coche de seguridad puede ponerlo todo a cero: ten un plan B."
           },
           {
             "type": "exercise",
@@ -820,7 +820,7 @@
       "id": "pit_strategy",
       "category": "preparation",
       "published": "2026-11-09",
-      "updated": "2026-11-09",
+      "updated": "2026-11-29",
       "title": {
         "en": "Pit Strategy",
         "fr": "Stratégie aux stands",
@@ -835,7 +835,7 @@
         "en": [
           {
             "type": "paragraph",
-            "text": "Pit strategy balances fresh tyres against track position. An undercut means pitting before your rival — you gain time on fresh rubber while they lose pace on worn tyres. An overcut means staying out, making track position while your rival loses time in the pit lane. A safety car changes everything — pit immediately if you are on old tyres. Monitor the timing screen in the Pit Wall."
+            "text": "Pit strategy balances fresh tyres against track position. An undercut means pitting before your rival — you gain time on fresh rubber while they lose pace on worn tyres. An overcut means staying out, making track position while your rival loses time in the pit lane. A Safety Car or VSC usually makes a stop cheaper, but it is never automatic: weigh the laps remaining, how worn your tyres really are, where you would rejoin, which tyre sets you still have, and whether the pit lane is open. Monitor the timing screen in the Pit Wall."
           },
           {
             "type": "exercise",
@@ -845,7 +845,7 @@
         "fr": [
           {
             "type": "paragraph",
-            "text": "La stratégie d'arrêts consiste à arbitrer entre pneus frais et position en piste. L'undercut consiste à rentrer avant votre rival : vous gagnez du temps sur pneus neufs pendant qu'il perd du rythme sur des pneus usés. L'overcut consiste à rester en piste pour prendre la position pendant que votre rival perd du temps dans la voie des stands. Une voiture de sécurité change tout : rentrez immédiatement si vos pneus sont usés. Surveillez l'écran de classement du mur des stands."
+            "text": "La stratégie d'arrêts consiste à arbitrer entre pneus frais et position en piste. L'undercut consiste à rentrer avant votre rival : vous gagnez du temps sur pneus neufs pendant qu'il perd du rythme sur des pneus usés. L'overcut consiste à rester en piste pour prendre la position pendant que votre rival perd du temps dans la voie des stands. Une voiture de sécurité ou une VSC rend souvent l'arrêt moins coûteux, mais ce n'est jamais automatique : tenez compte des tours restants, de l'usure réelle de vos pneus, de votre position à la sortie des stands, des trains de pneus qu'il vous reste et de l'ouverture de la voie des stands. Surveillez l'écran de classement du mur des stands."
           },
           {
             "type": "exercise",
@@ -855,7 +855,7 @@
         "es": [
           {
             "type": "paragraph",
-            "text": "La estrategia de paradas equilibra neumáticos nuevos y posición en pista. El undercut consiste en parar antes que tu rival: ganas tiempo con neumáticos nuevos mientras él pierde ritmo con los gastados. El overcut consiste en quedarte en pista y ganar la posición mientras tu rival pierde tiempo en la calle de boxes. Un coche de seguridad lo cambia todo: para de inmediato si llevas neumáticos gastados. Vigila la pantalla de tiempos del muro de boxes."
+            "text": "La estrategia de paradas equilibra neumáticos nuevos y posición en pista. El undercut consiste en parar antes que tu rival: ganas tiempo con neumáticos nuevos mientras él pierde ritmo con los gastados. El overcut consiste en quedarte en pista y ganar la posición mientras tu rival pierde tiempo en la calle de boxes. Un coche de seguridad o un VSC suele abaratar la parada, pero nunca es automático: ten en cuenta las vueltas que quedan, el desgaste real de tus neumáticos, la posición en la que volverías a pista, los juegos de neumáticos que te quedan y si la calle de boxes está abierta. Vigila la pantalla de tiempos del muro de boxes."
           },
           {
             "type": "exercise",
@@ -931,46 +931,46 @@
       "id": "battery_management_2026",
       "category": "rules_penalties",
       "published": "2026-11-09",
-      "updated": "2026-11-09",
+      "updated": "2026-11-29",
       "title": {
         "en": "2026 Battery Modes",
         "fr": "Modes batterie 2026",
         "es": "Modos de batería 2026"
       },
       "summary": {
-        "en": "Use None, Medium, Hotlap, and Boost at the right moment.",
-        "fr": "Utilisez Aucun, Moyen, Tour rapide et Boost au bon moment.",
-        "es": "Usa Ninguno, Medio, Vuelta Rápida y Boost en el momento adecuado."
+        "en": "Boost, Overtake Mode, Recharge and Active Aero are four different tools.",
+        "fr": "Boost, mode dépassement, recharge et aéro active sont quatre outils différents.",
+        "es": "Boost, modo adelantamiento, recarga y aerodinámica activa son cuatro herramientas distintas."
       },
       "body": {
         "en": [
           {
             "type": "paragraph",
-            "text": "The 2026-style power model is about allocating battery at the right moments rather than holding one mode all lap. None helps with traction, recovery, and lift-and-coast — it saves battery without costing significant pace. Medium is the stable race mode for consistent deployment. Boost is a short attack or defence weapon that drains battery quickly — use it for exits, battles, and decisive moments. Hotlap is for qualifying-style push laps and is not always the right race mode. Avoid holding Boost in high gear unless you are in an active fight."
+            "text": "Under the 2026 regulations, four things are easy to mix up. Boost is you spending stored energy on demand to attack or defend; it drains the battery quickly. Overtake Mode is earned, not chosen: you get it when you are within one second of the car ahead at the detection point, and it gives extra energy and power for the next lap. Recharge is harvesting energy — under braking, when you lift off, and at the end of some straights. Active Aero is the wings switching between Straight Mode and Corner Mode; it is not a battery mode. The deployment modes in the game's menus (None, Medium, Hotlap and Boost) are the game's own settings, not FIA terms, and the game decides how much each one deploys. A low-deployment mode saves battery but costs straight-line speed: use it to recover when you are not fighting, not as free pace. Avoid holding Boost in high gear unless you are in an active fight."
           },
           {
             "type": "exercise",
-            "text": "In a race, think: None to control and recover, Medium to race efficiently, Boost to fight and attack, lift to recharge before big braking zones."
+            "text": "In a race, use a low-deployment mode to recover while the gaps are stable, your normal race mode to race efficiently, and Boost only at the moment you choose to attack or defend. Note how much battery each attack costs and how many laps it takes to recover."
           }
         ],
         "fr": [
           {
             "type": "paragraph",
-            "text": "Le modèle de puissance 2026 consiste à répartir la batterie aux bons moments plutôt qu'à garder un seul mode tout le tour. Aucun aide à la motricité, à la récupération et au lever de pied — il économise la batterie sans coûter de rythme notable. Moyen est le mode de course stable, pour un déploiement constant. Boost est une arme d'attaque ou de défense de courte durée qui vide rapidement la batterie — utilisez-le en sortie de virage, dans les batailles et dans les moments décisifs. Tour rapide sert aux tours rapides de type qualification et n'est pas toujours le bon mode en course. Évitez de garder Boost sur les rapports hauts, sauf en plein combat."
+            "text": "Avec le règlement 2026, quatre notions se confondent facilement. Le Boost, c'est vous qui dépensez l'énergie stockée à la demande pour attaquer ou défendre ; il vide vite la batterie. Le mode dépassement se mérite, il ne se choisit pas : vous l'obtenez à moins d'une seconde de la voiture devant au point de détection, et il donne de l'énergie et de la puissance supplémentaires pour le tour suivant. La recharge, c'est la récupération d'énergie — au freinage, quand vous levez le pied et en fin de certaines lignes droites. L'aéro active, c'est le passage des ailerons entre le mode ligne droite et le mode virage ; ce n'est pas un mode de batterie. Les modes de déploiement des menus du jeu (Aucun, Moyen, Tour rapide et Boost) sont des réglages propres au jeu, pas des termes de la FIA, et c'est le jeu qui décide combien chacun déploie. Un mode à faible déploiement économise la batterie mais coûte de la vitesse en ligne droite : servez-vous-en pour récupérer quand vous ne vous battez pas, pas comme un rythme gratuit. Évitez de garder Boost sur les rapports hauts, sauf en plein combat."
           },
           {
             "type": "exercise",
-            "text": "En course, retenez : Aucun pour contrôler et récupérer, Moyen pour courir efficacement, Boost pour attaquer et vous battre, lever le pied pour recharger avant les gros freinages."
+            "text": "En course, utilisez un mode à faible déploiement pour récupérer quand les écarts sont stables, votre mode de course habituel pour courir efficacement, et Boost uniquement au moment où vous choisissez d'attaquer ou de défendre. Notez combien de batterie coûte chaque attaque et combien de tours il faut pour la récupérer."
           }
         ],
         "es": [
           {
             "type": "paragraph",
-            "text": "El modelo de potencia de 2026 consiste en repartir la batería en los momentos adecuados en lugar de mantener un solo modo toda la vuelta. Ninguno ayuda con la tracción, la recuperación y el levantar el pie — ahorra batería sin costar un ritmo apreciable. Medio es el modo de carrera estable para un despliegue constante. Boost es un arma de ataque o defensa de corta duración que agota la batería rápido — úsalo en salidas de curva, luchas y momentos decisivos. Vuelta Rápida es para vueltas tipo clasificación y no siempre es el mejor modo de carrera. Evita mantener Boost en marchas largas salvo que estés en plena lucha."
+            "text": "Con el reglamento de 2026, es fácil confundir cuatro cosas. El Boost es gastar energía almacenada cuando tú decides, para atacar o defender; agota la batería rápido. El modo adelantamiento se gana, no se elige: lo obtienes a menos de un segundo del coche de delante en el punto de detección, y da energía y potencia adicionales durante la vuelta siguiente. La recarga es recuperar energía — en la frenada, al levantar el pie y al final de algunas rectas. La aerodinámica activa es el paso de los alerones entre el modo recta y el modo curva; no es un modo de batería. Los modos de despliegue de los menús del juego (Ninguno, Medio, Vuelta rápida y Boost) son ajustes propios del juego, no términos de la FIA, y es el juego el que decide cuánto despliega cada uno. Un modo de bajo despliegue ahorra batería pero cuesta velocidad en recta: úsalo para recuperar cuando no estés luchando, no como ritmo gratis. Evita mantener Boost en marchas largas salvo que estés en plena lucha."
           },
           {
             "type": "exercise",
-            "text": "En carrera, piensa: Ninguno para controlar y recuperar, Medio para correr con eficiencia, Boost para luchar y atacar, levantar el pie para recargar antes de las grandes frenadas."
+            "text": "En carrera, usa un modo de bajo despliegue para recuperar mientras las diferencias son estables, tu modo de carrera habitual para correr con eficiencia, y Boost solo en el momento en que decidas atacar o defender. Fíjate en cuánta batería cuesta cada ataque y cuántas vueltas tardas en recuperarla."
           }
         ]
       }
@@ -1027,22 +1027,22 @@
       "id": "drive_through_penalty",
       "category": "rules_penalties",
       "published": "2026-11-09",
-      "updated": "2026-11-09",
+      "updated": "2026-11-29",
       "title": {
         "en": "Drive-Through Penalty",
         "fr": "Pénalité au passage (drive-through)",
         "es": "Sanción de drive-through"
       },
       "summary": {
-        "en": "Enter the pit lane, respect the speed limit, and drive through without stopping.",
-        "fr": "Entrez dans la voie des stands, respectez la limite de vitesse, et traversez sans vous arrêter.",
-        "es": "Entra en la calle de boxes, respeta el límite de velocidad y circula sin detenerte."
+        "en": "Served in the race: drive through the pit lane at the speed limit without stopping.",
+        "fr": "Purgée en course : traversez la voie des stands à la vitesse limite, sans vous arrêter.",
+        "es": "Se cumple en carrera: atraviesa la calle de boxes al límite de velocidad sin detenerte."
       },
       "body": {
         "en": [
           {
             "type": "paragraph",
-            "text": "A drive-through means entering the pit lane under the speed limit and driving to pit exit without receiving any service. It costs significant race time — typically 20–25 seconds depending on pit lane length. In most rule sets it must be served within a limited number of laps or the penalty escalates. Do not add more time by speeding at pit entry."
+            "text": "A drive-through means entering the pit lane under the speed limit and driving to pit exit without stopping or receiving any service. It is served during the race, not added at the finish, and it costs the time of a full pass through the pit lane — often around 20 seconds, depending on the pit lane length. Under the FIA rules you must serve it within two crossings of the line after you are notified. You cannot serve it under the VSC or once the Safety Car is deployed, unless you were already in the pit entry; those laps do not count against you. If it comes too late in the race to serve, time is added to your result instead. In the game, follow the on-screen message for when to serve it. Do not add more time by speeding at pit entry."
           },
           {
             "type": "exercise",
@@ -1052,7 +1052,7 @@
         "fr": [
           {
             "type": "paragraph",
-            "text": "Une pénalité au passage (drive-through) consiste à entrer dans la voie des stands en respectant la limite de vitesse et à rouler jusqu'à la sortie sans aucune intervention. Elle coûte beaucoup de temps — généralement 20 à 25 secondes selon la longueur de la voie des stands. Dans la plupart des règlements, elle doit être purgée dans un nombre limité de tours, sinon la pénalité s'alourdit. N'ajoutez pas de temps en dépassant la limite de vitesse à l'entrée des stands."
+            "text": "Une pénalité au passage (drive-through) consiste à entrer dans la voie des stands en respectant la limite de vitesse et à rouler jusqu'à la sortie sans vous arrêter ni recevoir d'intervention. Elle se purge pendant la course, elle n'est pas ajoutée à l'arrivée, et elle coûte le temps d'une traversée complète de la voie des stands — souvent environ 20 secondes, selon sa longueur. Selon le règlement FIA, vous devez la purger avant de franchir la ligne une troisième fois après la notification. Vous ne pouvez pas la purger sous VSC ni une fois la voiture de sécurité déployée, sauf si vous étiez déjà dans l'entrée des stands ; ces tours ne sont pas décomptés. Si elle arrive trop tard dans la course pour être purgée, du temps est ajouté à votre résultat à la place. Dans le jeu, suivez le message à l'écran pour savoir quand la purger. N'ajoutez pas de temps en dépassant la limite de vitesse à l'entrée des stands."
           },
           {
             "type": "exercise",
@@ -1062,7 +1062,7 @@
         "es": [
           {
             "type": "paragraph",
-            "text": "Un drive-through consiste en entrar en la calle de boxes respetando el límite de velocidad y circular hasta la salida sin recibir ningún servicio. Cuesta mucho tiempo — normalmente 20–25 segundos según la longitud de la calle de boxes. En la mayoría de reglamentos debe cumplirse en un número limitado de vueltas o la sanción se agrava. No añadas más tiempo superando el límite en la entrada de boxes."
+            "text": "Un drive-through consiste en entrar en la calle de boxes respetando el límite de velocidad y circular hasta la salida sin detenerte ni recibir ningún servicio. Se cumple durante la carrera, no se suma al final, y cuesta el tiempo de recorrer toda la calle de boxes — a menudo unos 20 segundos, según su longitud. Según el reglamento de la FIA, debes cumplirlo antes de cruzar la línea por tercera vez tras la notificación. No puedes cumplirlo con VSC ni una vez desplegado el coche de seguridad, salvo que ya estuvieras en la entrada de boxes; esas vueltas no cuentan. Si llega demasiado tarde en la carrera para cumplirlo, se suma tiempo a tu resultado. En el juego, sigue el mensaje en pantalla para saber cuándo cumplirlo. No añadas más tiempo superando el límite en la entrada de boxes."
           },
           {
             "type": "exercise",
@@ -1075,46 +1075,46 @@
       "id": "time_penalties",
       "category": "rules_penalties",
       "published": "2026-11-09",
-      "updated": "2026-11-09",
+      "updated": "2026-11-29",
       "title": {
         "en": "Time Penalties",
         "fr": "Pénalités de temps",
         "es": "Sanciones de tiempo"
       },
       "summary": {
-        "en": "Added to your race time — track position is not the same as final position.",
-        "fr": "Ajoutées à votre temps de course — la position en piste n'est pas la position finale.",
-        "es": "Se añaden a tu tiempo de carrera — la posición en pista no es la posición final."
+        "en": "Served at your next stop, or added at the finish if you do not stop again.",
+        "fr": "Purgées à votre prochain arrêt, ou ajoutées à l'arrivée si vous ne vous arrêtez plus.",
+        "es": "Se cumplen en tu próxima parada, o se suman al final si no vuelves a parar."
       },
       "body": {
         "en": [
           {
             "type": "paragraph",
-            "text": "Time penalties are added to your race time at the finish. You may cross the line ahead on track but lose positions after the penalty is applied. They come from track-limit violations, collisions, illegal overtakes, speeding, or failing to follow race procedures. A 3-second penalty means you need more than 3 seconds of gap to the car behind to keep position in the final classified result."
+            "text": "Time penalties come from track-limit violations, collisions, illegal overtakes, pit-lane speeding, or failing to follow race procedures. Under the FIA rules, a 5 or 10-second penalty is served at your next pit stop: the car waits in the box for the penalty time before the crew can work on it. If you make no further stop, it is added to your race time at the finish instead, so you can cross the line ahead on track and still lose the place: with a 5-second penalty you need more than 5 seconds over the car behind. In the game, follow the on-screen message for how each penalty will be applied."
           },
           {
             "type": "exercise",
-            "text": "Always know your gap to the cars around you when carrying a penalty. If you have a 5-second penalty and the car behind is 4 seconds back, you must create more gap or you will lose the position after the finish."
+            "text": "Always know your gap to the cars around you when carrying a penalty. If you will not stop again, the penalty is added at the finish: with a 5-second penalty and the car behind 4 seconds back, you must create more gap or you will lose the position. If you still have a stop to make, count the penalty in your pit-stop time."
           }
         ],
         "fr": [
           {
             "type": "paragraph",
-            "text": "Les pénalités de temps sont ajoutées à votre temps de course à l'arrivée. Vous pouvez franchir la ligne devant en piste mais perdre des places une fois la pénalité appliquée. Elles sanctionnent les dépassements des limites de piste, les collisions, les dépassements illégaux, les excès de vitesse ou le non-respect des procédures de course. Une pénalité de 3 secondes signifie que vous devez avoir plus de 3 secondes d'avance sur la voiture derrière pour conserver votre place au classement final."
+            "text": "Les pénalités de temps sanctionnent les dépassements des limites de piste, les collisions, les dépassements illégaux, les excès de vitesse dans la voie des stands ou le non-respect des procédures de course. Selon le règlement FIA, une pénalité de 5 ou 10 secondes se purge à votre prochain arrêt : la voiture attend la durée de la pénalité avant que l'équipe puisse intervenir. Si vous ne vous arrêtez plus, elle est ajoutée à votre temps de course à l'arrivée : vous pouvez alors franchir la ligne devant en piste et perdre quand même la place. Avec 5 secondes de pénalité, il vous faut plus de 5 secondes d'avance sur la voiture derrière. Dans le jeu, suivez le message à l'écran pour savoir comment chaque pénalité sera appliquée."
           },
           {
             "type": "exercise",
-            "text": "Quand vous avez une pénalité, connaissez toujours votre écart avec les voitures autour de vous. Si vous avez 5 secondes de pénalité et que la voiture derrière est à 4 secondes, vous devez creuser l'écart, sinon vous perdrez la place après l'arrivée."
+            "text": "Quand vous avez une pénalité, connaissez toujours votre écart avec les voitures autour de vous. Si vous ne vous arrêtez plus, la pénalité est ajoutée à l'arrivée : avec 5 secondes de pénalité et la voiture derrière à 4 secondes, vous devez creuser l'écart, sinon vous perdrez la place. S'il vous reste un arrêt, comptez la pénalité dans la durée de votre arrêt."
           }
         ],
         "es": [
           {
             "type": "paragraph",
-            "text": "Las sanciones de tiempo se suman a tu tiempo de carrera al final. Puedes cruzar la línea por delante en pista pero perder posiciones cuando se aplica la sanción. Se imponen por infracciones de límites de pista, colisiones, adelantamientos ilegales, exceso de velocidad o por no seguir los procedimientos de carrera. Una sanción de 3 segundos significa que necesitas más de 3 segundos de ventaja sobre el coche de detrás para conservar la posición en la clasificación final."
+            "text": "Las sanciones de tiempo se imponen por infracciones de límites de pista, colisiones, adelantamientos ilegales, exceso de velocidad en la calle de boxes o por no seguir los procedimientos de carrera. Según el reglamento de la FIA, una sanción de 5 o 10 segundos se cumple en tu próxima parada: el coche espera el tiempo de la sanción antes de que el equipo pueda trabajar en él. Si no vuelves a parar, se suma a tu tiempo de carrera al final: puedes cruzar la línea por delante en pista y aun así perder la posición. Con 5 segundos de sanción necesitas más de 5 segundos de ventaja sobre el coche de detrás. En el juego, sigue el mensaje en pantalla para saber cómo se aplicará cada sanción."
           },
           {
             "type": "exercise",
-            "text": "Cuando lleves una sanción, conoce siempre tu diferencia con los coches de tu alrededor. Si tienes 5 segundos de sanción y el coche de detrás está a 4 segundos, debes abrir más hueco o perderás la posición después de la llegada."
+            "text": "Cuando lleves una sanción, conoce siempre tu diferencia con los coches de tu alrededor. Si no vas a volver a parar, la sanción se suma al final: con 5 segundos de sanción y el coche de detrás a 4 segundos, debes abrir más hueco o perderás la posición. Si aún te queda una parada, cuenta la sanción en el tiempo de tu parada."
           }
         ]
       }
@@ -1123,22 +1123,22 @@
       "id": "stop_go_penalties",
       "category": "rules_penalties",
       "published": "2026-11-09",
-      "updated": "2026-11-09",
+      "updated": "2026-11-29",
       "title": {
         "en": "Stop-Go Penalty",
         "fr": "Pénalité stop-and-go",
         "es": "Sanción de stop and go"
       },
       "summary": {
-        "en": "Enter the pit lane, stop for the required time, and rejoin.",
-        "fr": "Entrez dans la voie des stands, arrêtez-vous le temps requis, et repartez.",
-        "es": "Entra en la calle de boxes, detente el tiempo requerido y reincorpórate."
+        "en": "Served in the race: stop in your box for the set time, with no work on the car.",
+        "fr": "Purgé en course : arrêtez-vous à votre stand le temps imposé, sans intervention sur la voiture.",
+        "es": "Se cumple en carrera: detente en tu box el tiempo fijado, sin trabajos en el coche."
       },
       "body": {
         "en": [
           {
             "type": "paragraph",
-            "text": "A stop-go requires entering the pit lane and stopping for a mandatory time — typically 10 seconds — without receiving any normal service during the stop. It is more severe than a time penalty because it removes track position entirely. Like a drive-through, it must be served within a limited number of laps. Missing or delaying the stop can lead to disqualification."
+            "text": "A stop-go requires entering the pit lane and stopping in your pit box for a set time — typically 10 seconds — with no work on the car during the stop. It is served during the race, not added at the finish, and it is more severe than a time penalty taken at a planned stop because it costs a full extra stop. Under the FIA rules it follows the drive-through rules: serve it within two crossings of the line after you are notified, never under the VSC or once the Safety Car is deployed unless you were already in the pit entry, and if it comes too late in the race to serve, time is added instead. In the game, follow the on-screen message. Ignoring a stop-go can lead to disqualification."
           },
           {
             "type": "exercise",
@@ -1148,7 +1148,7 @@
         "fr": [
           {
             "type": "paragraph",
-            "text": "Un stop-and-go oblige à entrer dans la voie des stands et à s'arrêter pendant un temps imposé — généralement 10 secondes — sans aucune intervention normale pendant l'arrêt. C'est plus sévère qu'une pénalité de temps, car vous perdez toute votre position en piste. Comme une pénalité au passage, il doit être purgé dans un nombre limité de tours. Ne pas le purger ou le retarder peut mener à une disqualification."
+            "text": "Un stop-and-go oblige à entrer dans la voie des stands et à s'arrêter à votre stand pendant un temps imposé — généralement 10 secondes — sans aucune intervention sur la voiture pendant l'arrêt. Il se purge pendant la course, il n'est pas ajouté à l'arrivée, et il est plus sévère qu'une pénalité de temps purgée lors d'un arrêt prévu, car il coûte un arrêt supplémentaire complet. Selon le règlement FIA, il suit les règles de la pénalité au passage : purgez-le avant de franchir la ligne une troisième fois après la notification, jamais sous VSC ni une fois la voiture de sécurité déployée sauf si vous étiez déjà dans l'entrée des stands, et s'il arrive trop tard dans la course pour être purgé, du temps est ajouté à la place. Dans le jeu, suivez le message à l'écran. Ignorer un stop-and-go peut mener à une disqualification."
           },
           {
             "type": "exercise",
@@ -1158,7 +1158,7 @@
         "es": [
           {
             "type": "paragraph",
-            "text": "Un stop and go obliga a entrar en la calle de boxes y detenerse durante un tiempo obligatorio — normalmente 10 segundos — sin recibir el servicio normal durante la parada. Es más grave que una sanción de tiempo porque te hace perder toda la posición en pista. Como el drive-through, debe cumplirse en un número limitado de vueltas. No cumplirlo o retrasarlo puede llevar a la descalificación."
+            "text": "Un stop and go obliga a entrar en la calle de boxes y detenerse en tu box durante un tiempo fijado — normalmente 10 segundos — sin ningún trabajo en el coche durante la parada. Se cumple durante la carrera, no se suma al final, y es más grave que una sanción de tiempo cumplida en una parada prevista porque cuesta una parada adicional completa. Según el reglamento de la FIA, sigue las normas del drive-through: cúmplelo antes de cruzar la línea por tercera vez tras la notificación, nunca con VSC ni una vez desplegado el coche de seguridad salvo que ya estuvieras en la entrada de boxes, y si llega demasiado tarde en la carrera para cumplirlo, se suma tiempo. En el juego, sigue el mensaje en pantalla. Ignorar un stop and go puede llevar a la descalificación."
           },
           {
             "type": "exercise",
@@ -1321,7 +1321,7 @@
       "id": "safety_car_vsc",
       "category": "rules_penalties",
       "published": "2026-11-09",
-      "updated": "2026-11-09",
+      "updated": "2026-11-29",
       "title": {
         "en": "Safety Car & VSC",
         "fr": "Voiture de sécurité et VSC",
@@ -1336,7 +1336,7 @@
         "en": [
           {
             "type": "paragraph",
-            "text": "Under a Safety Car (SC) or Virtual Safety Car (VSC), the race is neutralised and overtaking is not permitted unless a car ahead enters the pit lane. Your primary job is to manage the delta — stay within the target gap and do not fall too far back from the car ahead. Tyre and brake temperatures may drop significantly, especially on cool tracks. A SC restart requires careful management of tyre temperature, battery charge, and gap to the car ahead."
+            "text": "Under a Safety Car (SC) or Virtual Safety Car (VSC) the race is neutralised and overtaking is not permitted, apart from narrow exceptions such as passing a car with an obvious problem. The two are managed differently. Under the VSC there is no queue: every car slows to the same minimum delta time, so keep the VSC delta positive and hold your gap. Under the SC the field closes up behind the Safety Car: keep the SC delta positive until you reach the queue, then follow the car ahead within the gap the game allows and get ready for the restart. Tyre and brake temperatures may drop significantly, especially on cool tracks. At an SC restart the leader sets the pace: keep tyres and brakes warm, have battery charge ready, and do not overtake until racing has resumed."
           },
           {
             "type": "image",
@@ -1364,7 +1364,7 @@
         "fr": [
           {
             "type": "paragraph",
-            "text": "Sous voiture de sécurité (SC) ou voiture de sécurité virtuelle (VSC), la course est neutralisée et les dépassements sont interdits, sauf si la voiture devant entre dans la voie des stands. Votre priorité est de gérer le delta — restez dans l'écart cible et ne vous laissez pas trop distancer par la voiture devant. Les températures des pneus et des freins peuvent chuter fortement, surtout sur une piste fraîche. Une relance après voiture de sécurité demande de bien gérer la température des pneus, la charge de la batterie et l'écart avec la voiture devant."
+            "text": "Sous voiture de sécurité (SC) ou voiture de sécurité virtuelle (VSC), la course est neutralisée et les dépassements sont interdits, sauf rares exceptions, comme dépasser une voiture en difficulté évidente. Les deux se gèrent différemment. Sous VSC, il n'y a pas de file : toutes les voitures ralentissent jusqu'au même delta minimum, alors gardez le delta VSC positif et conservez votre écart. Sous SC, le peloton se regroupe derrière la voiture de sécurité : gardez le delta SC positif jusqu'à rejoindre la file, puis suivez la voiture devant dans l'écart autorisé par le jeu et préparez la relance. Les températures des pneus et des freins peuvent chuter fortement, surtout sur une piste fraîche. À la relance après voiture de sécurité, c'est le leader qui donne le rythme : gardez pneus et freins chauds, ayez de la charge de batterie en réserve et ne dépassez pas avant la reprise de la course."
           },
           {
             "type": "image",
@@ -1392,7 +1392,7 @@
         "es": [
           {
             "type": "paragraph",
-            "text": "Con coche de seguridad (SC) o coche de seguridad virtual (VSC), la carrera está neutralizada y no se puede adelantar salvo que el coche de delante entre en la calle de boxes. Tu prioridad es gestionar el delta — mantente dentro de la diferencia objetivo y no te quedes demasiado lejos del coche de delante. Las temperaturas de neumáticos y frenos pueden bajar mucho, sobre todo en pistas frías. El relanzamiento tras el coche de seguridad exige gestionar bien la temperatura de los neumáticos, la carga de la batería y la diferencia con el coche de delante."
+            "text": "Con coche de seguridad (SC) o coche de seguridad virtual (VSC), la carrera está neutralizada y no se puede adelantar, salvo excepciones muy concretas, como pasar a un coche con un problema evidente. Los dos se gestionan de forma distinta. Con VSC no hay fila: todos los coches reducen hasta el mismo delta mínimo, así que mantén positivo el delta del VSC y conserva tu diferencia. Con SC, el pelotón se agrupa detrás del coche de seguridad: mantén positivo el delta del SC hasta llegar a la fila, luego sigue al coche de delante dentro de la diferencia que permite el juego y prepárate para el relanzamiento. Las temperaturas de neumáticos y frenos pueden bajar mucho, sobre todo en pistas frías. En el relanzamiento tras el coche de seguridad, el líder marca el ritmo: mantén calientes neumáticos y frenos, ten carga de batería preparada y no adelantes hasta que se reanude la carrera."
           },
           {
             "type": "image",
