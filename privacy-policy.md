@@ -2,7 +2,7 @@
 
 **Original effective date:** August 17, 2026
 
-**Last updated:** November 9, 2026
+**Last updated:** December 7, 2026
 
 Jax Max Delta ("the app") is a product owned and operated by Camilore Inc.
 ("Camilore", "we", "us"). Subject to completion of the applicable transfer
@@ -165,6 +165,11 @@ decision-making that produces legal effects.
 - Data on your device is kept until you delete it, either by deleting sessions in the
   app, letting your retention setting prune lap traces and race history, or deleting
   the app.
+- Without a Jax Pro subscription, the detail of each session (laps, events, race
+  history for Race Replay, lap traces and car setups) is kept for 32 days after the
+  session, then deleted from your device; the session's result and summary stay until
+  you delete them. The most recent session keeps its detail. When a subscription ends,
+  this rule applies 32 days later.
 - iCloud backups are kept in your own container until you delete them; the app itself
   keeps the latest plus five dated copies, and removes the race history of sessions no
   longer on your device.

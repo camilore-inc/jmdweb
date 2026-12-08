@@ -321,9 +321,9 @@ const GUIDES = {
           }
         ],
         access: {
-          free: ["Every session is saved; saving is never blocked", "Every session listed, with stats from all of them", "Your most recent session in full, with highlights, lap histories, replay and traces"],
-          pro: ["Every earlier session opens in full"],
-          note: "Older sessions stay listed with the Jax Pro badge. Nothing is deleted when a subscription ends, and resubscribing opens the same records again."
+          free: ["Every session is saved; saving is never blocked", "Every session listed, with stats from all of them", "Your most recent session in full, with highlights, lap histories, replay and traces", "Each session's detail kept for 32 days, then its result and summary"],
+          pro: ["Every earlier session opens in full", "Detail kept as long as you choose"],
+          note: "Older sessions stay listed with the Jax Pro badge. Without Jax Pro, a session's laps, replay, traces and setups are kept for 32 days; after that it keeps its result and summary, and still counts in your statistics. When a subscription ends, nothing is removed for 32 days."
         },
         related: ["leagues-and-seasons", "traces", "setups"]
       },
@@ -407,8 +407,8 @@ const GUIDES = {
           }
         ],
         access: {
-          free: ["Every setup you've run, listed by game, then by track, name, rating and session", "Every new setup captured with its session"],
-          pro: ["Opening a setup's values, comparing, renaming, rating and camera notes"]
+          free: ["Your setups from the last 32 days, listed by game, then by track, name, rating and session", "Every new setup captured with its session"],
+          pro: ["Opening a setup's values, comparing, renaming, rating and camera notes", "Every setup kept as long as you choose"]
         },
         related: ["session-history", "prepare-for-session", "pit-wall"]
       },
@@ -531,10 +531,11 @@ const GUIDES = {
             p: ["Each locked feature opens the subscription screen with a line about what it unlocks, the plans and <strong>Restore Purchases</strong>. When you subscribe, you go straight to what you tapped, with no restart. The Settings → Jax Pro card shows your status."]
           },
           {
-            h: "Your data is never held hostage",
+            h: "What Free keeps, and for how long",
             p: [
-              "Free never limits what is saved. Every session and every setup is kept and listed, however many you record. A new session becomes the one you can open in full; the previous one keeps its place in the list. You can delete a session at any time.",
-              "If a subscription ends, nothing is deleted, truncated or reordered. Resubscribe and the same records open again."
+              "Free never limits what is recorded. Every session is saved and listed, however many you race, and your statistics count all of them. A new session becomes the one you can open in full; the previous one keeps its place in the list. You can delete a session at any time.",
+              "Without Jax Pro, a session's detail (laps, replay, traces and setups) is kept for 32 days. After that the session keeps its result and summary in your history and statistics, and the detail is removed from your iPhone. Your most recent session always keeps its detail. With Jax Pro, you choose how long everything is kept.",
+              "If a subscription ends, nothing is removed for 32 days, so a late renewal loses nothing. After that, the 32-day rule applies."
             ]
           },
           {
@@ -838,9 +839,9 @@ const GUIDES = {
           }
         ],
         access: {
-          free: ["Chaque session est enregistrée ; l’enregistrement n’est jamais bloqué", "Toutes vos sessions listées, avec des statistiques tirées de toutes", "Votre session la plus récente en entier, avec faits marquants, historique des tours, replay et tracés"],
-          pro: ["Chaque session précédente s’ouvre en entier"],
-          note: "Les sessions plus anciennes restent dans la liste avec le badge Jax Pro. Rien n’est supprimé quand un abonnement prend fin, et un nouvel abonnement rouvre les mêmes données."
+          free: ["Chaque session est enregistrée ; l’enregistrement n’est jamais bloqué", "Toutes vos sessions listées, avec des statistiques tirées de toutes", "Votre session la plus récente en entier, avec faits marquants, historique des tours, replay et tracés", "Le détail de chaque session conservé 32 jours, puis son résultat et son résumé"],
+          pro: ["Chaque session précédente s’ouvre en entier", "Le détail conservé aussi longtemps que vous le souhaitez"],
+          note: "Les sessions plus anciennes restent dans la liste avec le badge Jax Pro. Sans Jax Pro, les tours, le replay, les tracés et les réglages d’une session sont conservés 32 jours ; ensuite, elle garde son résultat et son résumé, et compte toujours dans vos statistiques. Quand un abonnement prend fin, rien n’est supprimé pendant 32 jours."
         },
         related: ["leagues-and-seasons", "traces", "setups"]
       },
@@ -924,8 +925,8 @@ const GUIDES = {
           }
         ],
         access: {
-          free: ["Tous les réglages utilisés, listés par jeu, puis par circuit, nom, note et session", "Chaque nouveau réglage enregistré avec sa session"],
-          pro: ["Ouvrir les valeurs d’un réglage, comparer, renommer, noter et noter la caméra"]
+          free: ["Vos réglages des 32 derniers jours, listés par jeu, puis par circuit, nom, note et session", "Chaque nouveau réglage enregistré avec sa session"],
+          pro: ["Ouvrir les valeurs d’un réglage, comparer, renommer, noter et noter la caméra", "Chaque réglage conservé aussi longtemps que vous le souhaitez"]
         },
         related: ["session-history", "prepare-for-session", "pit-wall"]
       },
@@ -1048,10 +1049,11 @@ const GUIDES = {
             p: ["Chaque fonction verrouillée ouvre l’écran d’abonnement avec une phrase sur ce qu’elle débloque, les forfaits et la restauration des achats (<strong>Déjà abonné ? Restaurer</strong>). Dès que vous vous abonnez, vous arrivez directement à ce que vous avez touché, sans redémarrage. La carte Jax Pro des paramètres indique votre statut."]
           },
           {
-            h: "Vos données ne sont jamais prises en otage",
+            h: "Ce que la version gratuite conserve, et combien de temps",
             p: [
-              "La version gratuite ne limite jamais ce qui est enregistré. Chaque session et chaque réglage est conservé et listé, quel qu’en soit le nombre. Une nouvelle session devient celle que vous pouvez ouvrir en entier ; la précédente garde sa place dans la liste. Vous pouvez supprimer une session à tout moment.",
-              "Si un abonnement prend fin, rien n’est supprimé, tronqué ni réordonné. Réabonnez-vous et les mêmes données se rouvrent."
+              "La version gratuite ne limite jamais ce qui est enregistré. Chaque session est enregistrée et listée, quel qu’en soit le nombre, et vos statistiques les comptent toutes. Une nouvelle session devient celle que vous pouvez ouvrir en entier ; la précédente garde sa place dans la liste. Vous pouvez supprimer une session à tout moment.",
+              "Sans Jax Pro, le détail d’une session (tours, replay, tracés et réglages) est conservé 32 jours. Ensuite, la session garde son résultat et son résumé dans votre historique et vos statistiques, et le détail est supprimé de votre iPhone. Votre session la plus récente garde toujours son détail. Avec Jax Pro, vous choisissez combien de temps tout est conservé.",
+              "Si un abonnement prend fin, rien n’est supprimé pendant 32 jours : un renouvellement tardif ne fait rien perdre. Ensuite, la règle des 32 jours s’applique."
             ]
           },
           {
@@ -1355,9 +1357,9 @@ const GUIDES = {
           }
         ],
         access: {
-          free: ["Cada sesión se guarda; el guardado nunca se bloquea", "Todas tus sesiones en la lista, con estadísticas de todas ellas", "Tu sesión más reciente completa, con momentos clave, historial de vueltas, repetición y trazas"],
-          pro: ["Cada sesión anterior se abre completa"],
-          note: "Las sesiones más antiguas siguen en la lista con la insignia Jax Pro. No se borra nada cuando termina una suscripción, y al volver a suscribirte se abren los mismos registros."
+          free: ["Cada sesión se guarda; el guardado nunca se bloquea", "Todas tus sesiones en la lista, con estadísticas de todas ellas", "Tu sesión más reciente completa, con momentos clave, historial de vueltas, repetición y trazas", "El detalle de cada sesión se conserva 32 días; después, su resultado y su resumen"],
+          pro: ["Cada sesión anterior se abre completa", "El detalle se conserva el tiempo que quieras"],
+          note: "Las sesiones más antiguas siguen en la lista con la insignia Jax Pro. Sin Jax Pro, las vueltas, la repetición, las trazas y los reglajes de una sesión se conservan 32 días; después conserva su resultado y su resumen, y sigue contando en tus estadísticas. Cuando termina una suscripción, no se borra nada durante 32 días."
         },
         related: ["leagues-and-seasons", "traces", "setups"]
       },
@@ -1441,8 +1443,8 @@ const GUIDES = {
           }
         ],
         access: {
-          free: ["Todos los reglajes que has usado, en la lista por juego y después por circuito, nombre, valoración y sesión", "Cada reglaje nuevo se guarda con su sesión"],
-          pro: ["Abrir los valores de un reglaje, compararlos, renombrarlos, valorarlos y anotar la cámara"]
+          free: ["Tus reglajes de los últimos 32 días, en la lista por juego y después por circuito, nombre, valoración y sesión", "Cada reglaje nuevo se guarda con su sesión"],
+          pro: ["Abrir los valores de un reglaje, compararlos, renombrarlos, valorarlos y anotar la cámara", "Cada reglaje se conserva el tiempo que quieras"]
         },
         related: ["session-history", "prepare-for-session", "pit-wall"]
       },
@@ -1565,10 +1567,11 @@ const GUIDES = {
             p: ["Cada función bloqueada abre la pantalla de suscripción con una frase sobre lo que desbloquea, los planes y la restauración de compras (<strong>¿Ya suscrito? Restaurar</strong>). En cuanto te suscribes, vas directamente a lo que tocaste, sin reiniciar. La tarjeta Jax Pro de los ajustes muestra tu estado."]
           },
           {
-            h: "Tus datos nunca quedan secuestrados",
+            h: "Qué conserva la versión gratuita, y durante cuánto tiempo",
             p: [
-              "Gratis nunca limita lo que se guarda. Cada sesión y cada reglaje se conserva y aparece en la lista, sean cuantos sean. Una sesión nueva pasa a ser la que puedes abrir completa; la anterior conserva su lugar en la lista. Puedes borrar una sesión en cualquier momento.",
-              "Si termina una suscripción, no se borra, recorta ni reordena nada. Vuelve a suscribirte y se abren los mismos registros."
+              "Gratis nunca limita lo que se graba. Cada sesión se guarda y aparece en la lista, sean cuantas sean, y tus estadísticas las cuentan todas. Una sesión nueva pasa a ser la que puedes abrir completa; la anterior conserva su lugar en la lista. Puedes borrar una sesión en cualquier momento.",
+              "Sin Jax Pro, el detalle de una sesión (vueltas, repetición, trazas y reglajes) se conserva 32 días. Después, la sesión conserva su resultado y su resumen en tu historial y tus estadísticas, y el detalle se borra de tu iPhone. Tu sesión más reciente siempre conserva su detalle. Con Jax Pro, tú eliges cuánto tiempo se conserva todo.",
+              "Si termina una suscripción, no se borra nada durante 32 días, así que una renovación tardía no pierde nada. Después se aplica la regla de los 32 días."
             ]
           },
           {
