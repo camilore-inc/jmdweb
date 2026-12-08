@@ -503,7 +503,7 @@ const GUIDES = {
               "Session History: every session listed, with statistics from all of them",
               "Your most recent session in full: highlights, classification, lap histories, traces and replay",
               "Setup library: every setup you've run, listed",
-              "Jax: urgent safety calls — Safety Car, VSC, red, yellow and blue flags, a penalty given to you, a stopped car ahead, traffic as you leave the pits — and your lap at the line",
+              "Jax: urgent safety calls — Safety Car, VSC, red, yellow and blue flags, a penalty given to you, a stopped car ahead, traffic as you leave the pits — plus pit-lane speed limit reminders, your own fastest lap, your finishing position, and your lap at the line (lap number, lap time and, in a race, the gap to the car ahead)",
               "Time Trial live timing and lap recording",
               "Racing Tips, the built-in demos, settings, privacy, support and iCloud Backup"
             ]
@@ -1020,7 +1020,7 @@ const GUIDES = {
               "Historique des sessions : toutes vos sessions listées, avec des statistiques tirées de toutes",
               "Votre session la plus récente en entier : faits marquants, classement, historique des tours, tracés et replay",
               "Bibliothèque de réglages : tous les réglages utilisés, listés",
-              "Jax : les alertes de sécurité urgentes — voiture de sécurité, VSC, drapeaux rouge, jaune et bleu, une pénalité qui vous est infligée, une voiture arrêtée devant, le trafic à la sortie des stands — et votre tour à la ligne",
+              "Jax : les alertes de sécurité urgentes — voiture de sécurité, VSC, drapeaux rouge, jaune et bleu, une pénalité qui vous est infligée, une voiture arrêtée devant, le trafic à la sortie des stands — ainsi que les rappels de limite de vitesse dans la voie des stands, votre meilleur tour, votre position à l’arrivée, et votre tour à la ligne (numéro du tour, temps et, en course, l’écart avec la voiture devant)",
               "Le chronométrage en direct et l’enregistrement des tours en contre-la-montre",
               "Les conseils de course, les démos intégrées, les paramètres, la confidentialité, l’assistance et la sauvegarde iCloud"
             ]
@@ -1537,7 +1537,7 @@ const GUIDES = {
               "Historial de sesiones: todas tus sesiones en la lista, con estadísticas de todas ellas",
               "Tu sesión más reciente completa: momentos clave, clasificación, historial de vueltas, trazas y repetición",
               "Biblioteca de reglajes: todos los reglajes que has usado, en la lista",
-              "Jax: los avisos urgentes de seguridad — coche de seguridad, VSC, banderas roja, amarilla y azul, una penalización que te imponen, un coche parado delante, el tráfico al salir de boxes — y tu vuelta en la línea",
+              "Jax: los avisos urgentes de seguridad — coche de seguridad, VSC, banderas roja, amarilla y azul, una penalización que te imponen, un coche parado delante, el tráfico al salir de boxes — además de los recordatorios del límite de velocidad en la calle de boxes, tu vuelta rápida, tu posición final y tu vuelta en la línea (número de vuelta, tiempo y, en carrera, la diferencia con el coche de delante)",
               "El cronometraje en directo y el registro de vueltas en contrarreloj",
               "Los consejos de pilotaje, las demos integradas, los ajustes, la privacidad, el soporte y la copia de seguridad en iCloud"
             ]
