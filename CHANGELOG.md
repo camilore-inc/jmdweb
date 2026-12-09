@@ -3,6 +3,12 @@
 The website has no version number of its own. Entries are dated and name the
 Jax Max Delta app release the site was checked against.
 
+## 2026-12-08 — Our story: why Marc built Jax
+
+- New page **Our story / Notre histoire / Nuestra historia** (`about.html` in EN, FR and ES): Marc, Sparky F1 Sim on YouTube, races every week in a league on Xbox, always in the cockpit, and built Jax to have a real race engineer on the radio. Linked from the footer on every page, listed in the sitemap.
+- `SITE.youtubeUrl` holds the channel address (`@sparkyf1sim466`), used by the page's "Watch the races on YouTube" button.
+- Checked against Jax Max Delta 1.0.6: privacy wording follows the store listing (racing data stays on the iPhone and the driver's own iCloud; it never reaches Camilore).
+
 ## 2026-11-23 — Search engines notified on every push
 
 - Google Search Console and Bing Webmaster Tools set up (owner: the Camilore company Google account; verification file

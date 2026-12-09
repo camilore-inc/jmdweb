@@ -17,6 +17,7 @@ const SITE = {
   contact: "support@jaxmaxdelta.com",
   baseUrl: "https://jaxmaxdelta.com",
   corporateUrl: "https://camilore.com",
+  youtubeUrl: "https://www.youtube.com/@sparkyf1sim466",
   langs: ["en", "fr", "es"],
   store: {
     // Real, public URLs only - never a placeholder. Empty = "Coming soon".
@@ -90,6 +91,7 @@ const copy = {
       support: "Support",
       roadmap: "Roadmap",
       roro: "Roro Engine",
+      about: "Our story",
       privacy: "Privacy",
       terms: "Terms"
     },
@@ -548,6 +550,34 @@ const copy = {
       suggestSubject: "JMD Feature Suggestion",
       suggestTemplate: "Feature idea:\n\n\nWhat problem would it solve?\n\n\nWhen would it help (practice, qualifying, race, league, review)?\n\n\nOptional — game, platform and app version:\n"
     },
+    about: {
+      title: "Why I built Jax Max Delta",
+      intro: "I race F1 every week in a league on Xbox, always in the cockpit. I built Jax because I wanted a real race engineer in my ear.",
+      byline: "Marc, creator of Jax Max Delta · Sparky F1 Sim on YouTube",
+      sections: [
+        ["The driver", [
+          "I'm Marc. If you watch F1 cockpit videos on YouTube, you may know me as Sparky0867, on my channel Sparky F1 Sim.",
+          "I race every week in a league on Xbox, with friends on Discord. And I always race in the cockpit: no chase cam, no T-cam. It's the closest thing to sitting in the car."
+        ]],
+        ["Why I built it", [
+          "Cockpit view has a cost: you lose most of the information on screen. You're braking for turn 1 with a car in your mirror and no idea whether it's three tenths behind or a full second. The game's engineer talks, but rarely about what you need right then.",
+          "I wanted what real drivers have: someone on the pit wall watching everything, who tells me only what matters, when I have room to hear it. On the straight, not mid-corner. The car behind once a lap, not every time the gap moves.",
+          "I couldn't find that for a console driver. Most tools assume a PC next to the rig, and I race on an Xbox. So in March 2026 I started building it myself."
+        ]],
+        ["That's Jax", [
+          "Jax reads the telemetry the game already sends over Wi-Fi to my iPhone, mounted on the rig, and talks to me in English, French or Spanish. After the race, every session is saved on my phone with my setups, so I can see where the race was won or lost.",
+          "Your racing data stays on your iPhone, and in your own iCloud if you keep backup on. It never comes to me."
+        ]],
+        ["Tested in real races", [
+          "I test Jax the only way that counts: racing. I record my league races, and dozens of those real recordings are replayed through a test bench before every release, so a change that would break Jax in a real race is caught before it reaches you."
+        ]],
+        ["Where I've been", [
+          "If you follow the channel, you've noticed it has been quieter these past months. That's where the time went: every hour I wasn't racing, I spent building and testing Jax Max Delta. Now Jax rides along in my races."
+        ]]
+      ],
+      youtube: "Watch the races on YouTube",
+      closing: "If you race the EA SPORTS F1 games and have an iPhone, try Jax in your next session, then tell me what your engineer should have said."
+    },
     roro: {
       title: "The Roro Engine",
       intro: "The brain behind the scenes of Jax Max Delta. It plans, calculates and decides, learns who you are from every session you store, and helps you go from the basement to the podium.",
@@ -765,6 +795,7 @@ const copy = {
       support: "Soutien",
       roadmap: "Feuille de route",
       roro: "Roro Engine",
+      about: "Notre histoire",
       privacy: "Confidentialité",
       terms: "Conditions"
     },
@@ -1223,6 +1254,34 @@ const copy = {
       suggestSubject: "JMD – Suggestion de fonction",
       suggestTemplate: "Idée de fonction :\n\n\nQuel problème réglerait-elle?\n\n\nQuand serait-elle utile (essais, qualifications, course, ligue, analyse)?\n\n\nFacultatif — jeu, plateforme et version de l'app :\n"
     },
+    about: {
+      title: "Pourquoi j'ai créé Jax Max Delta",
+      intro: "Je cours en F1 chaque semaine dans une ligue sur Xbox, toujours en cockpit. J'ai créé Jax parce que je voulais un vrai ingénieur de course à la radio.",
+      byline: "Marc, créateur de Jax Max Delta · Sparky F1 Sim sur YouTube",
+      sections: [
+        ["Le pilote", [
+          "Moi, c'est Marc. Si vous regardez des vidéos de F1 en vue cockpit sur YouTube, vous me connaissez peut-être sous le nom de Sparky0867, sur ma chaîne Sparky F1 Sim.",
+          "Je cours chaque semaine dans une ligue sur Xbox, avec des amis sur Discord. Et je cours toujours en cockpit : pas de caméra arrière, pas de T-cam. C'est ce qui ressemble le plus à être assis dans la voiture."
+        ]],
+        ["Pourquoi je l'ai créé", [
+          "La vue cockpit a un prix : on perd presque toute l'information à l'écran. Tu freines pour le virage 1 avec une voiture dans le rétroviseur, sans savoir si elle est à trois dixièmes ou à une seconde. L'ingénieur du jeu parle, mais rarement de ce dont tu as besoin à ce moment-là.",
+          "Je voulais ce qu'ont les vrais pilotes : quelqu'un au mur des stands qui voit tout et qui me dit seulement ce qui compte, quand j'ai le temps de l'entendre. Dans la ligne droite, pas en plein virage. La voiture derrière une fois par tour, pas à chaque variation de l'écart.",
+          "Je ne trouvais rien de tel pour un pilote sur console. La plupart des outils supposent un PC à côté du simulateur, et moi je cours sur Xbox. Alors en mars 2026, j'ai commencé à le bâtir moi-même."
+        ]],
+        ["C'est Jax", [
+          "Jax lit la télémétrie que le jeu envoie déjà par Wi-Fi à mon iPhone, fixé sur le simulateur, et il me parle en français, en anglais ou en espagnol. Après la course, chaque session est enregistrée sur mon téléphone avec mes réglages, pour voir où la course s'est jouée.",
+          "Vos données de course restent sur votre iPhone, et dans votre propre iCloud si vous gardez la sauvegarde. Elles ne me parviennent jamais."
+        ]],
+        ["Testé en vraie course", [
+          "Je teste Jax de la seule façon qui compte : en course. J'enregistre mes courses de ligue, et des dizaines de ces enregistrements réels sont rejoués sur un banc d'essai avant chaque version, pour qu'un changement qui briserait Jax en vraie course soit détecté avant de vous arriver."
+        ]],
+        ["Où j'étais passé", [
+          "Si vous suivez la chaîne, vous avez remarqué qu'elle a été plus tranquille ces derniers mois. Voilà où est passé le temps : chaque heure où je ne courais pas, je la consacrais à développer et à tester Jax Max Delta. Maintenant, Jax m'accompagne dans mes courses."
+        ]]
+      ],
+      youtube: "Voir les courses sur YouTube",
+      closing: "Si vous courez sur les jeux EA SPORTS F1 et avez un iPhone, essayez Jax à votre prochaine session, puis dites-moi ce que votre ingénieur aurait dû vous dire."
+    },
     roro: {
       title: "Le Roro Engine",
       intro: "Le cerveau en coulisses de Jax Max Delta. Il planifie, calcule et décide, apprend qui vous êtes à partir de chaque session que vous enregistrez, et vous aide à passer du sous-sol au podium.",
@@ -1343,6 +1402,7 @@ const copy = {
       support: "Soporte",
       roadmap: "Hoja de ruta",
       roro: "Roro Engine",
+      about: "Nuestra historia",
       privacy: "Privacidad",
       terms: "Términos"
     },
@@ -1801,6 +1861,34 @@ const copy = {
       suggestSubject: "JMD – Sugerencia de función",
       suggestTemplate: "Idea de función:\n\n\n¿Qué problema resolvería?\n\n\n¿Cuándo ayudaría (libres, clasificación, carrera, liga, análisis)?\n\n\nOpcional — juego, plataforma y versión de la app:\n"
     },
+    about: {
+      title: "Por qué creé Jax Max Delta",
+      intro: "Corro F1 cada semana en una liga en Xbox, siempre en vista cockpit. Creé a Jax porque quería un ingeniero de carrera de verdad en la radio.",
+      byline: "Marc, creador de Jax Max Delta · Sparky F1 Sim en YouTube",
+      sections: [
+        ["El piloto", [
+          "Soy Marc. Si ves videos de F1 en vista cockpit en YouTube, quizá me conozcas como Sparky0867, en mi canal Sparky F1 Sim.",
+          "Corro cada semana en una liga en Xbox, con amigos en Discord. Y siempre corro en vista cockpit: sin cámara trasera, sin T-cam. Es lo más parecido a estar sentado en el coche."
+        ]],
+        ["Por qué lo creé", [
+          "La vista cockpit tiene un precio: pierdes casi toda la información en pantalla. Frenas para la curva 1 con un coche en el retrovisor sin saber si está a tres décimas o a un segundo. El ingeniero del juego habla, pero rara vez de lo que necesitas en ese momento.",
+          "Quería lo que tienen los pilotos de verdad: alguien en el muro de boxes que lo ve todo y me dice solo lo que importa, cuando tengo espacio para oírlo. En la recta, no en mitad de la curva. El coche de atrás una vez por vuelta, no cada vez que cambia la distancia.",
+          "No encontraba nada así para un piloto de consola. La mayoría de las herramientas suponen un PC junto al simulador, y yo corro en Xbox. Así que en marzo de 2026 empecé a construirlo yo mismo."
+        ]],
+        ["Ese es Jax", [
+          "Jax lee la telemetría que el juego ya envía por Wi-Fi a mi iPhone, montado en el simulador, y me habla en español, inglés o francés. Después de la carrera, cada sesión queda guardada en mi teléfono con mis reglajes, para ver dónde se ganó o se perdió la carrera.",
+          "Tus datos de carrera se quedan en tu iPhone, y en tu propio iCloud si mantienes la copia de seguridad. Nunca me llegan a mí."
+        ]],
+        ["Probado en carreras reales", [
+          "Pruebo a Jax de la única forma que cuenta: corriendo. Grabo mis carreras de liga, y decenas de esas grabaciones reales se reproducen en un banco de pruebas antes de cada versión, para que un cambio que rompería a Jax en una carrera real se detecte antes de llegar a ti."
+        ]],
+        ["Dónde he estado", [
+          "Si sigues el canal, habrás notado que ha estado más tranquilo estos últimos meses. Ahí se fue el tiempo: cada hora que no estaba corriendo la dediqué a desarrollar y probar Jax Max Delta. Ahora Jax me acompaña en mis carreras."
+        ]]
+      ],
+      youtube: "Ver las carreras en YouTube",
+      closing: "Si corres en los juegos EA SPORTS F1 y tienes un iPhone, prueba a Jax en tu próxima sesión y luego cuéntame qué debería haberte dicho tu ingeniero."
+    },
     roro: {
       title: "El Roro Engine",
       intro: "El cerebro entre bastidores de Jax Max Delta. Planifica, calcula y decide, aprende quién eres a partir de cada sesión que guardas y te ayuda a pasar del sótano al podio.",
@@ -2172,7 +2260,7 @@ function boot() {
 }
 
 function renderPage(t, lang, page, slug) {
-  const renderers = { home, features, how, guide, support, blog, privacy, terms, roadmap, roro, post };
+  const renderers = { home, features, how, guide, support, blog, privacy, terms, roadmap, roro, about, post };
   return (renderers[page] || home)(t, lang, slug);
 }
 
@@ -2276,7 +2364,7 @@ function footer(t, lang) {
           <p class="footer-parent">${t.common.parent} <a href="${SITE.corporateUrl}">camilore.com</a></p>
           <p class="footer-copyright">${t.common.copyright}</p>
         </div>
-        ${col(t.common.footerProduct, [["features", "features.html"], ["how", "how-to.html"], ["roadmap", "roadmap.html"], ["roro", "roro.html"]])}
+        ${col(t.common.footerProduct, [["features", "features.html"], ["how", "how-to.html"], ["roadmap", "roadmap.html"], ["roro", "roro.html"], ["about", "about.html"]])}
         ${col(t.common.footerHelp, [["support", "support.html"], ["privacy", "privacy.html"], ["terms", "terms.html"]])}
         <p class="footer-disclaimer">${t.common.disclaimer}</p>
       </div>
@@ -2950,6 +3038,23 @@ function roro(t, lang) {
         ${sectionHead(r.principlesKicker, r.principlesTitle, "")}
         <div class="grid-4">${r.principles.map(([title, body]) => `<article class="card"><h3>${title}</h3><p>${body}</p></article>`).join("")}</div>
         <p class="section-link"><a class="text-link" href="${route(lang, "roadmap.html")}">${r.roadmapLink} →</a></p>
+      </div>
+    </section>`;
+}
+
+// Our story: Marc, the driver who built Jax. First person, one article.
+function about(t, lang) {
+  const a = t.about;
+  return `
+    ${pageHero(t.common.eyebrow, a.title, a.intro)}
+    <section class="section section--tight">
+      <div class="wrap">
+        <article class="panel prose">
+          <p class="post-meta">${a.byline}</p>
+          ${a.sections.map(([h, paras]) => `<h2>${h}</h2>${paras.map((x) => `<p>${x}</p>`).join("")}`).join("")}
+          <p>${a.closing}</p>
+          <div class="cta-row cta-row--tight">${storeCta(t)}<a class="btn btn-secondary" href="${SITE.youtubeUrl}" rel="me">${a.youtube}</a><a class="btn btn-secondary" href="${route(lang, "how-to.html")}">${t.common.ctaHow}</a></div>
+        </article>
       </div>
     </section>`;
 }
