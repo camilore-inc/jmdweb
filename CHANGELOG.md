@@ -3,6 +3,10 @@
 The website has no version number of its own. Entries are dated and name the
 Jax Max Delta app release the site was checked against.
 
+## 2026-12-09 — Camilore link in the reader's language
+
+- The footer line "Jax Max Delta is a product of Camilore Inc." now opens camilore.com in the page's language: `/en/` from English pages, `/es/` from Spanish pages, the French home from French pages. It used to open the French home from every page.
+
 ## 2026-12-08 — Our story: why Marc built Jax
 
 - New page **Our story / Notre histoire / Nuestra historia** (`about.html` in EN, FR and ES): Marc, Sparky F1 Sim on YouTube, races every week in a league on Xbox, always in the cockpit, and built Jax to have a real race engineer on the radio. Linked from the footer on every page, listed in the sitemap.

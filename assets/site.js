@@ -2361,7 +2361,7 @@ function footer(t, lang) {
         <div class="footer-brand">
           <a class="brand" href="${route(lang)}"><img class="brand-mark" src="${asset("brand/jmd-helmet-96.png")}" width="30" height="30" alt=""><span class="brand-name">JAX MA<span class="brand-x">X</span> DELTA</span></a>
           <p>${t.common.footerLead}</p>
-          <p class="footer-parent">${t.common.parent} <a href="${SITE.corporateUrl}">camilore.com</a></p>
+          <p class="footer-parent">${t.common.parent} <a href="${SITE.corporateUrl}/${lang === "fr" ? "" : lang + "/"}">camilore.com</a></p>
           <p class="footer-copyright">${t.common.copyright}</p>
         </div>
         ${col(t.common.footerProduct, [["features", "features.html"], ["how", "how-to.html"], ["roadmap", "roadmap.html"], ["roro", "roro.html"], ["about", "about.html"]])}
