@@ -6,7 +6,7 @@ Last updated: November 9, 2026
 
 Jax Max Delta remains the product and visual brand. Camilore Inc. is identified
 as its legal owner and operator. The supplied business instruction states an
-ownership effective date of October 1, 2026, subject to executed transfer
+ownership effective date of October 8, 2026, subject to executed transfer
 documentation; public legal drafts preserve that condition instead of asserting
 that unverified paperwork is complete.
 
@@ -169,7 +169,7 @@ The owner recorded the legal review of the expanded Terms as complete on
 Terms pages. The points below were the review checklist; they are kept for
 reference. Counsel should specifically review:
 
-- the conditional October 1 transfer language and contracting-entity transition;
+- the conditional October 8 transfer language and contracting-entity transition;
 - Canadian and Quebec private-sector privacy applicability, privacy-officer/contact
   requirements, complaint handling and breach procedures;
 - support-record purposes and retention;

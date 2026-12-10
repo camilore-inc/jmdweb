@@ -3,6 +3,10 @@
 The website has no version number of its own. Entries are dated and name the
 Jax Max Delta app release the site was checked against.
 
+## 2026-12-09 — Legal pages: Camilore ownership date is October 8, 2026
+
+- Privacy Policy and Terms of Use (EN/FR/ES) now say Camilore Inc. assumed ownership and operation of Jax Max Delta on **October 8, 2026**, matching the About page and the camilore.com announcement (Camilore was incorporated October 1, 2026, and took over JMD a week later). Last-updated dates on both pages moved to December 9, 2026. `privacy-policy.md` and `docs/CAMILORE_OWNERSHIP_MIGRATION.md` follow.
+
 ## 2026-12-09 — About is about the brand; the blog is back with Marc's story
 
 - **About** (`about.html`, EN/FR/ES) is now the Jax Max Delta brand page: who we are, our vision, our history (2020 to 1.0), the six values every release has to respect, and Jax Max Delta as an independent brand owned and operated by Camilore Inc., alongside Sakidoo Studio. Nav label: About / À propos / Acerca de.
