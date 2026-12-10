@@ -3,6 +3,13 @@
 The website has no version number of its own. Entries are dated and name the
 Jax Max Delta app release the site was checked against.
 
+## 2026-12-09 — About is about the brand; the blog is back with Marc's story
+
+- **About** (`about.html`, EN/FR/ES) is now the Jax Max Delta brand page: who we are, our vision, our history (2020 to 1.0), the six values every release has to respect, and Jax Max Delta as an independent brand owned and operated by Camilore Inc., alongside Sakidoo Studio. Nav label: About / À propos / Acerca de.
+- **Blog / Blogue** (`blog.html`) is live again, linked from the footer and in the sitemap. First post: **Why I built Jax Max Delta** (`blog/why-i-built-jax-max-delta.html`), Marc's story in his own words, rewritten from the old About page and translated in full. The four 2026-11 starter posts stay retired (`SITE.retiredPosts`: noindex, not in the sitemap, linked from nowhere).
+- `validate_site.py` checks live posts (indexed, in the sitemap) and retired posts (noindex, unlinked) instead of forbidding the word "blog". `docs/EDITORIAL_STANDARD.md` now covers stories as well as articles.
+- Release-day edit: the About history says "1.0 is coming to the App Store" in all three languages; change it when 1.0 is live.
+
 ## 2026-12-09 — Camilore link in the reader's language
 
 - The footer line "Jax Max Delta is a product of Camilore Inc." now opens camilore.com in the page's language: `/en/` from English pages, `/es/` from Spanish pages, the French home from French pages. It used to open the French home from every page.

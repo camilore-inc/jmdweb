@@ -24,16 +24,17 @@ const SITE = {
     appStoreUrl: "",
     testFlightUrl: "https://testflight.apple.com/join/2yr2sxFd"
   },
-  // Retired blog (2026-11): the posts stay reachable at their old URLs but are
-  // not linked from navigation, footer or other pages, are out of the sitemap
-  // and carry noindex. See docs/EDITORIAL_STANDARD.md before reviving it.
-  posts: [
+  // The blog (/<lang>/blog.html): live posts, newest first. Their text is in
+  // BLOG_POSTS below. Read docs/EDITORIAL_STANDARD.md before adding one.
+  posts: ["why-i-built-jax-max-delta"],
+  // Retired starter posts (2026-11): still reachable at their old URLs, but
+  // noindex, out of the sitemap and linked from nowhere.
+  retiredPosts: [
     "second-screen-dashboard",
     "different-from-telemetry-app",
     "league-race-weekend",
     "fanatec-wheel-tips"
-  ]
-};
+  ]};
 
 // Screenshot slots. `file` is relative to assets/screenshots/web/ (the
 // web-sized copies; full-size originals stay in assets/screenshots/current/)
@@ -91,7 +92,8 @@ const copy = {
       support: "Support",
       roadmap: "Roadmap",
       roro: "Roro Engine",
-      about: "Our story",
+      about: "About",
+      blog: "Blog",
       privacy: "Privacy",
       terms: "Terms"
     },
@@ -551,32 +553,57 @@ const copy = {
       suggestTemplate: "Feature idea:\n\n\nWhat problem would it solve?\n\n\nWhen would it help (practice, qualifying, race, league, review)?\n\n\nOptional — game, platform and app version:\n"
     },
     about: {
-      title: "Why I built Jax Max Delta",
-      intro: "I race F1 every week in a league on Xbox, always in the cockpit. I built Jax because I wanted a real race engineer in my ear.",
-      byline: "Marc, creator of Jax Max Delta · Sparky F1 Sim on YouTube",
-      sections: [
-        ["The driver", [
-          "I'm Marc. If you watch F1 cockpit videos on YouTube, you may know me as Sparky0867, on my channel Sparky F1 Sim.",
-          "I race every week in a league on Xbox, with friends on Discord. And I always race in the cockpit: no chase cam, no T-cam. It's the closest thing to sitting in the car."
-        ]],
-        ["Why I built it", [
-          "Cockpit view has a cost: you lose most of the information on screen. You're braking for turn 1 with a car in your mirror and no idea whether it's three tenths behind or a full second. The game's engineer talks, but rarely about what you need right then.",
-          "I wanted what real drivers have: someone on the pit wall watching everything, who tells me only what matters, when I have room to hear it. On the straight, not mid-corner. The car behind once a lap, not every time the gap moves.",
-          "I couldn't find that for a console driver. Most tools assume a PC next to the rig, and I race on an Xbox. So in March 2026 I started building it myself."
-        ]],
-        ["That's Jax", [
-          "Jax reads the telemetry the game already sends over Wi-Fi to my iPhone, mounted on the rig, and talks to me in English, French or Spanish. After the race, every session is saved on my phone with my setups, so I can see where the race was won or lost.",
-          "Your racing data stays on your iPhone, and in your own iCloud if you keep backup on. It never comes to me."
-        ]],
-        ["Tested in real races", [
-          "I test Jax the only way that counts: racing. I record my league races, and dozens of those real recordings are replayed through a test bench before every release, so a change that would break Jax in a real race is caught before it reaches you."
-        ]],
-        ["Where I've been", [
-          "If you follow the channel, you've noticed it has been quieter these past months. That's where the time went: every hour I wasn't racing, I spent building and testing Jax Max Delta. Now Jax rides along in my races."
-        ]]
+      title: "About Jax Max Delta",
+      intro: "A race engineer for drivers who race from the cockpit. Born in a sim racer's rig, tested in real league races, and owned and operated by Camilore Inc.",
+      whoKicker: "Who we are",
+      whoTitle: "A virtual pit wall on the iPhone beside your wheel",
+      who: [
+        "Jax Max Delta is a virtual pit-wall team for the EA SPORTS F1 games on iPhone. It reads the telemetry the game already sends, helps you prepare before a session, talks to you while you drive, and keeps a memory of every race so you can see where it was won or lost.",
+        "It is built for console drivers first. No PC and no extra hardware: the game, your iPhone and your home network. Jax speaks English, French and Spanish."
       ],
-      youtube: "Watch the races on YouTube",
-      closing: "If you race the EA SPORTS F1 games and have an iPhone, try Jax in your next session, then tell me what your engineer should have said."
+      visionKicker: "Our vision",
+      visionTitle: "A calm, credible engineer in every sim racer's ear",
+      vision: [
+        "Not a dashboard full of numbers. A teammate who watches everything, says only what matters, and says it when you have room to hear it: on the straight, not mid-corner.",
+        "Over time, we want Jax to do what a good engineer does between races too: remember what worked, help you plan the next one, and help you get a little better every time you go out. The <a class=\"text-link\" href=\"roadmap.html\">roadmap</a> shows where we are heading."
+      ],
+      historyKicker: "Our history",
+      historyTitle: "From one driver's cockpit to the App Store",
+      history: [
+        ["2020", "The cockpit", "During the pandemic, Marc buys a wheel, pedals, an Xbox and F1 2020, and drives his very first lap from the cockpit. He has raced that way ever since."],
+        ["Late 2025", "The prototype", "Marc, a software developer by trade, builds a first prototype that turns the game's telemetry into information on a phone. It is rough, but it proves the idea works."],
+        ["2026", "Built race after race", "Work starts for real early in the year. Jax Max Delta is designed, coded and tested in Marc's weekly league races, then opened to other drivers through a public beta on TestFlight."],
+        ["August 2026", "The test bench", "Telemetry Lab, a separate tool, starts replaying real recorded races against the app. Today, dozens of them are replayed before every release."],
+        ["October 8, 2026", "Camilore Inc.", "Jax Max Delta becomes a Camilore Inc. product: the app, Telemetry Lab, the name and this website. <a class=\"text-link\" href=\"https://camilore.com/en/blog/jax-max-delta-joins-camilore.html\">Read the announcement</a>"],
+        ["Next", "1.0 on the App Store", "Jax Max Delta 1.0 is coming to the App Store, in English, French and Spanish."]
+      ],
+      valuesKicker: "What we stand for",
+      valuesTitle: "Six things every release has to respect",
+      values: [
+        ["Quality", "Accurate before clever. Every release is checked against real recorded races before it reaches you."],
+        ["Craftsmanship", "Built and refined, one detail at a time, by a driver who races with it every week."],
+        ["Clarity", "Short, useful calls at the right moment, and screens you can read at a glance, at speed."],
+        ["Simplicity", "Your iPhone and the game's own telemetry. No PC, no extra hardware, no account to create."],
+        ["Usability", "Designed for the cockpit, and for drivers who race in English, French or Spanish."],
+        ["Respect for your data", "Your racing data stays on your iPhone, and in your own iCloud if you keep backup on. We never receive it."]
+      ],
+      valuesNote: "These are Camilore's values too.",
+      parentKicker: "Part of Camilore Inc.",
+      parentTitle: "An independent brand with a long-term owner",
+      parent: [
+        "Jax Max Delta is owned and operated by <strong>Camilore Inc.</strong>, a Québec company that holds a small family of brands. Each brand runs on its own, with its own product, its own roadmap and its own support, and reports to Camilore. Camilore gives each of them what a product needs to last: a clear publisher, a privacy commitment it stands behind, and continuity.",
+        "Jax Max Delta is led by Marc, who created it and still races with it every week. Marc and Sylvie Duchesne, who created Sakidoo Studio, are co-owners of Camilore Inc."
+      ],
+      family: [
+        ["Jax Max Delta", "The race engineer for F1 sim racers on iPhone.", "", "You are here"],
+        ["Sakidoo Studio", "Ready-to-play games for get-togethers, imagined in Québec.", "https://sakidoostudio.com/", "sakidoostudio.com"]
+      ],
+      camilore: "Visit camilore.com",
+      storyKicker: "From the blog",
+      storyTitle: "Why I built Jax Max Delta",
+      storyBody: "Marc tells the story himself: Michel Vaillant comics, a pandemic, a rig built for the cockpit, and the race engineer he could not find.",
+      storyCta: "Read the story",
+      youtube: "Watch the races on YouTube"
     },
     roro: {
       title: "The Roro Engine",
@@ -742,7 +769,8 @@ const copy = {
     },
     blog: {
       title: "Jax Max Delta Blog",
-      intro: "Notes for console sim racers, league drivers, and anyone building better race habits with a second screen and racing journal.",
+      intro: "Stories from the cockpit and the pit wall: how Jax Max Delta is built, tested and raced.",
+      back: "All posts",
       posts: {
         "second-screen-dashboard": {
           title: "Why Your Sim Racing Cockpit Needs a Virtual Pit Wall",
@@ -795,7 +823,8 @@ const copy = {
       support: "Soutien",
       roadmap: "Feuille de route",
       roro: "Roro Engine",
-      about: "Notre histoire",
+      about: "À propos",
+      blog: "Blogue",
       privacy: "Confidentialité",
       terms: "Conditions"
     },
@@ -1255,32 +1284,57 @@ const copy = {
       suggestTemplate: "Idée de fonction :\n\n\nQuel problème réglerait-elle?\n\n\nQuand serait-elle utile (essais, qualifications, course, ligue, analyse)?\n\n\nFacultatif — jeu, plateforme et version de l'app :\n"
     },
     about: {
-      title: "Pourquoi j'ai créé Jax Max Delta",
-      intro: "Je cours en F1 chaque semaine dans une ligue sur Xbox, toujours en cockpit. J'ai créé Jax parce que je voulais un vrai ingénieur de course à la radio.",
-      byline: "Marc, créateur de Jax Max Delta · Sparky F1 Sim sur YouTube",
-      sections: [
-        ["Le pilote", [
-          "Moi, c'est Marc. Si vous regardez des vidéos de F1 en vue cockpit sur YouTube, vous me connaissez peut-être sous le nom de Sparky0867, sur ma chaîne Sparky F1 Sim.",
-          "Je cours chaque semaine dans une ligue sur Xbox, avec des amis sur Discord. Et je cours toujours en cockpit : pas de caméra arrière, pas de T-cam. C'est ce qui ressemble le plus à être assis dans la voiture."
-        ]],
-        ["Pourquoi je l'ai créé", [
-          "La vue cockpit a un prix : on perd presque toute l'information à l'écran. Tu freines pour le virage 1 avec une voiture dans le rétroviseur, sans savoir si elle est à trois dixièmes ou à une seconde. L'ingénieur du jeu parle, mais rarement de ce dont tu as besoin à ce moment-là.",
-          "Je voulais ce qu'ont les vrais pilotes : quelqu'un au mur des stands qui voit tout et qui me dit seulement ce qui compte, quand j'ai le temps de l'entendre. Dans la ligne droite, pas en plein virage. La voiture derrière une fois par tour, pas à chaque variation de l'écart.",
-          "Je ne trouvais rien de tel pour un pilote sur console. La plupart des outils supposent un PC à côté du simulateur, et moi je cours sur Xbox. Alors en mars 2026, j'ai commencé à le bâtir moi-même."
-        ]],
-        ["C'est Jax", [
-          "Jax lit la télémétrie que le jeu envoie déjà par Wi-Fi à mon iPhone, fixé sur le simulateur, et il me parle en français, en anglais ou en espagnol. Après la course, chaque session est enregistrée sur mon téléphone avec mes réglages, pour voir où la course s'est jouée.",
-          "Vos données de course restent sur votre iPhone, et dans votre propre iCloud si vous gardez la sauvegarde. Elles ne me parviennent jamais."
-        ]],
-        ["Testé en vraie course", [
-          "Je teste Jax de la seule façon qui compte : en course. J'enregistre mes courses de ligue, et des dizaines de ces enregistrements réels sont rejoués sur un banc d'essai avant chaque version, pour qu'un changement qui briserait Jax en vraie course soit détecté avant de vous arriver."
-        ]],
-        ["Où j'étais passé", [
-          "Si vous suivez la chaîne, vous avez remarqué qu'elle a été plus tranquille ces derniers mois. Voilà où est passé le temps : chaque heure où je ne courais pas, je la consacrais à développer et à tester Jax Max Delta. Maintenant, Jax m'accompagne dans mes courses."
-        ]]
+      title: "À propos de Jax Max Delta",
+      intro: "Un ingénieur de course pour les pilotes qui courent en cockpit. Né dans le simulateur d'un pilote, testé en vraies courses de ligue, détenu et exploité par Camilore Inc.",
+      whoKicker: "Qui nous sommes",
+      whoTitle: "Un muret des puits virtuel, sur l'iPhone à côté de votre volant",
+      who: [
+        "Jax Max Delta est une équipe de muret des puits virtuelle pour les jeux EA SPORTS F1 sur iPhone. Il lit la télémétrie que le jeu envoie déjà, vous aide à vous préparer avant une session, vous parle pendant que vous pilotez et garde la mémoire de chaque course, pour voir où elle s'est gagnée ou perdue.",
+        "Il est pensé d'abord pour les pilotes sur console. Pas de PC ni de matériel de plus : le jeu, votre iPhone et votre réseau à la maison. Jax parle français, anglais et espagnol."
       ],
-      youtube: "Voir les courses sur YouTube",
-      closing: "Si vous courez sur les jeux EA SPORTS F1 et avez un iPhone, essayez Jax à votre prochaine session, puis dites-moi ce que votre ingénieur aurait dû vous dire."
+      visionKicker: "Notre vision",
+      visionTitle: "Un ingénieur calme et crédible à l'oreille de chaque pilote",
+      vision: [
+        "Pas un tableau de bord rempli de chiffres. Un coéquipier qui surveille tout, ne dit que ce qui compte, et le dit quand vous avez la tête pour l'entendre : dans la ligne droite, pas au milieu du virage.",
+        "Avec le temps, nous voulons que Jax fasse aussi ce qu'un bon ingénieur fait entre les courses : se souvenir de ce qui a fonctionné, vous aider à préparer la suivante et vous aider à vous améliorer un peu à chaque sortie. La <a class=\"text-link\" href=\"roadmap.html\">feuille de route</a> montre où nous allons."
+      ],
+      historyKicker: "Notre histoire",
+      historyTitle: "Du cockpit d'un pilote à l'App Store",
+      history: [
+        ["2020", "Le cockpit", "Pendant la pandémie, Marc achète un volant, un pédalier, une Xbox et F1 2020, et fait son tout premier tour en vue cockpit. Il n'a jamais couru autrement depuis."],
+        ["Fin 2025", "Le prototype", "Développeur logiciel de métier, Marc construit un premier prototype qui transforme la télémétrie du jeu en information sur un téléphone. C'est brut, mais l'idée fonctionne."],
+        ["2026", "Construit course après course", "Le vrai travail commence au début de l'année. Jax Max Delta est conçu, codé et testé dans les courses de ligue hebdomadaires de Marc, puis ouvert à d'autres pilotes par une bêta publique sur TestFlight."],
+        ["Août 2026", "Le banc d'essai", "Telemetry Lab, un outil distinct, commence à rejouer de vraies courses enregistrées contre l'app. Aujourd'hui, des dizaines de courses sont rejouées avant chaque version."],
+        ["8 octobre 2026", "Camilore Inc.", "Jax Max Delta devient un produit de Camilore Inc. : l'app, Telemetry Lab, le nom et ce site. <a class=\"text-link\" href=\"https://camilore.com/blog/jax-max-delta-joins-camilore.html\">Lire l'annonce</a>"],
+        ["La suite", "1.0 sur l'App Store", "Jax Max Delta 1.0 s'en vient sur l'App Store, en français, en anglais et en espagnol."]
+      ],
+      valuesKicker: "Ce qui nous guide",
+      valuesTitle: "Six choses que chaque version doit respecter",
+      values: [
+        ["Qualité", "L'exactitude avant l'astuce. Chaque version est vérifiée sur de vraies courses enregistrées avant de vous parvenir."],
+        ["Savoir-faire", "Construit et peaufiné, un détail à la fois, par un pilote qui court avec chaque semaine."],
+        ["Clarté", "Des appels courts et utiles au bon moment, et des écrans qui se lisent d'un coup d'œil, à pleine vitesse."],
+        ["Simplicité", "Votre iPhone et la télémétrie du jeu. Pas de PC, pas de matériel de plus, pas de compte à créer."],
+        ["Facilité d'utilisation", "Pensé pour le cockpit, et pour les pilotes qui courent en français, en anglais ou en espagnol."],
+        ["Respect de vos données", "Vos données de course restent sur votre iPhone, et dans votre propre iCloud si la sauvegarde est activée. Nous ne les recevons jamais."]
+      ],
+      valuesNote: "Ce sont aussi les valeurs de Camilore.",
+      parentKicker: "Une marque de Camilore Inc.",
+      parentTitle: "Une marque indépendante, un propriétaire à long terme",
+      parent: [
+        "Jax Max Delta est détenu et exploité par <strong>Camilore Inc.</strong>, une entreprise québécoise qui réunit une petite famille de marques. Chaque marque mène ses affaires de façon autonome, avec son produit, sa feuille de route et son soutien, et rend des comptes à Camilore. Camilore donne à chacune ce qu'il faut à un produit pour durer : un éditeur clairement identifié, un engagement de confidentialité qu'elle assume et de la continuité.",
+        "Jax Max Delta est dirigé par Marc, qui l'a créé et qui court encore avec chaque semaine. Marc et Sylvie Duchesne, créatrice de Sakidoo Studio, sont copropriétaires de Camilore Inc."
+      ],
+      family: [
+        ["Jax Max Delta", "L'ingénieur de course des pilotes de F1 en simulation, sur iPhone.", "", "Vous êtes ici"],
+        ["Sakidoo Studio", "Des jeux prêts à jouer pour les rassemblements, imaginés au Québec.", "https://sakidoostudio.com/", "sakidoostudio.com"]
+      ],
+      camilore: "Visiter camilore.com",
+      storyKicker: "Sur le blogue",
+      storyTitle: "Pourquoi j'ai créé Jax Max Delta",
+      storyBody: "Marc raconte l'histoire lui-même : les bandes dessinées Michel Vaillant, une pandémie, un simulateur monté pour le cockpit et l'ingénieur de course qu'il ne trouvait nulle part.",
+      storyCta: "Lire l'histoire",
+      youtube: "Voir les courses sur YouTube"
     },
     roro: {
       title: "Le Roro Engine",
@@ -1402,7 +1456,8 @@ const copy = {
       support: "Soporte",
       roadmap: "Hoja de ruta",
       roro: "Roro Engine",
-      about: "Nuestra historia",
+      about: "Acerca de",
+      blog: "Blog",
       privacy: "Privacidad",
       terms: "Términos"
     },
@@ -1862,32 +1917,57 @@ const copy = {
       suggestTemplate: "Idea de función:\n\n\n¿Qué problema resolvería?\n\n\n¿Cuándo ayudaría (libres, clasificación, carrera, liga, análisis)?\n\n\nOpcional — juego, plataforma y versión de la app:\n"
     },
     about: {
-      title: "Por qué creé Jax Max Delta",
-      intro: "Corro F1 cada semana en una liga en Xbox, siempre en vista cockpit. Creé a Jax porque quería un ingeniero de carrera de verdad en la radio.",
-      byline: "Marc, creador de Jax Max Delta · Sparky F1 Sim en YouTube",
-      sections: [
-        ["El piloto", [
-          "Soy Marc. Si ves videos de F1 en vista cockpit en YouTube, quizá me conozcas como Sparky0867, en mi canal Sparky F1 Sim.",
-          "Corro cada semana en una liga en Xbox, con amigos en Discord. Y siempre corro en vista cockpit: sin cámara trasera, sin T-cam. Es lo más parecido a estar sentado en el coche."
-        ]],
-        ["Por qué lo creé", [
-          "La vista cockpit tiene un precio: pierdes casi toda la información en pantalla. Frenas para la curva 1 con un coche en el retrovisor sin saber si está a tres décimas o a un segundo. El ingeniero del juego habla, pero rara vez de lo que necesitas en ese momento.",
-          "Quería lo que tienen los pilotos de verdad: alguien en el muro de boxes que lo ve todo y me dice solo lo que importa, cuando tengo espacio para oírlo. En la recta, no en mitad de la curva. El coche de atrás una vez por vuelta, no cada vez que cambia la distancia.",
-          "No encontraba nada así para un piloto de consola. La mayoría de las herramientas suponen un PC junto al simulador, y yo corro en Xbox. Así que en marzo de 2026 empecé a construirlo yo mismo."
-        ]],
-        ["Ese es Jax", [
-          "Jax lee la telemetría que el juego ya envía por Wi-Fi a mi iPhone, montado en el simulador, y me habla en español, inglés o francés. Después de la carrera, cada sesión queda guardada en mi teléfono con mis reglajes, para ver dónde se ganó o se perdió la carrera.",
-          "Tus datos de carrera se quedan en tu iPhone, y en tu propio iCloud si mantienes la copia de seguridad. Nunca me llegan a mí."
-        ]],
-        ["Probado en carreras reales", [
-          "Pruebo a Jax de la única forma que cuenta: corriendo. Grabo mis carreras de liga, y decenas de esas grabaciones reales se reproducen en un banco de pruebas antes de cada versión, para que un cambio que rompería a Jax en una carrera real se detecte antes de llegar a ti."
-        ]],
-        ["Dónde he estado", [
-          "Si sigues el canal, habrás notado que ha estado más tranquilo estos últimos meses. Ahí se fue el tiempo: cada hora que no estaba corriendo la dediqué a desarrollar y probar Jax Max Delta. Ahora Jax me acompaña en mis carreras."
-        ]]
+      title: "Acerca de Jax Max Delta",
+      intro: "Un ingeniero de carrera para pilotos que corren en vista cockpit. Nacido en el simulador de un piloto, probado en carreras de liga reales, y propiedad de Camilore Inc., que lo opera.",
+      whoKicker: "Quiénes somos",
+      whoTitle: "Un muro de boxes virtual en el iPhone junto a tu volante",
+      who: [
+        "Jax Max Delta es un equipo de muro de boxes virtual para los juegos EA SPORTS F1 en iPhone. Lee la telemetría que el juego ya envía, te ayuda a prepararte antes de una sesión, te habla mientras conduces y guarda la memoria de cada carrera, para que veas dónde se ganó o se perdió.",
+        "Está pensado primero para pilotos de consola. Sin PC ni hardware adicional: el juego, tu iPhone y la red de tu casa. Jax habla español, inglés y francés."
       ],
-      youtube: "Ver las carreras en YouTube",
-      closing: "Si corres en los juegos EA SPORTS F1 y tienes un iPhone, prueba a Jax en tu próxima sesión y luego cuéntame qué debería haberte dicho tu ingeniero."
+      visionKicker: "Nuestra visión",
+      visionTitle: "Un ingeniero sereno y creíble en el oído de cada piloto",
+      vision: [
+        "No un tablero lleno de números. Un compañero de equipo que lo vigila todo, dice solo lo que importa y lo dice cuando tienes margen para escucharlo: en la recta, no a mitad de curva.",
+        "Con el tiempo, queremos que Jax haga también lo que hace un buen ingeniero entre carreras: recordar lo que funcionó, ayudarte a preparar la siguiente y ayudarte a mejorar un poco cada vez que sales a pista. La <a class=\"text-link\" href=\"roadmap.html\">hoja de ruta</a> muestra hacia dónde vamos."
+      ],
+      historyKicker: "Nuestra historia",
+      historyTitle: "Del cockpit de un piloto a la App Store",
+      history: [
+        ["2020", "El cockpit", "Durante la pandemia, Marc se compra un volante, unos pedales, una Xbox y F1 2020, y da su primerísima vuelta en vista cockpit. Desde entonces nunca ha corrido de otra forma."],
+        ["Finales de 2025", "El prototipo", "Marc, desarrollador de software de profesión, construye un primer prototipo que convierte la telemetría del juego en información en un teléfono. Es tosco, pero demuestra que la idea funciona."],
+        ["2026", "Construido carrera a carrera", "El trabajo en serio empieza a principios de año. Jax Max Delta se diseña, se programa y se prueba en las carreras semanales de la liga de Marc, y luego se abre a otros pilotos con una beta pública en TestFlight."],
+        ["Agosto de 2026", "El banco de pruebas", "Telemetry Lab, una herramienta independiente, empieza a reproducir carreras reales grabadas contra la app. Hoy, decenas de ellas se reproducen antes de cada versión."],
+        ["8 de octubre de 2026", "Camilore Inc.", "Jax Max Delta pasa a ser un producto de Camilore Inc.: la app, Telemetry Lab, el nombre y este sitio web. <a class=\"text-link\" href=\"https://camilore.com/es/blog/jax-max-delta-joins-camilore.html\">Leer el anuncio</a>"],
+        ["Lo que viene", "1.0 en la App Store", "Jax Max Delta 1.0 llegará pronto a la App Store, en español, inglés y francés."]
+      ],
+      valuesKicker: "Lo que defendemos",
+      valuesTitle: "Seis cosas que cada versión tiene que respetar",
+      values: [
+        ["Calidad", "La precisión antes que el ingenio. Cada versión se comprueba con carreras reales grabadas antes de llegar a ti."],
+        ["Oficio", "Construido y pulido, detalle a detalle, por un piloto que corre con él cada semana."],
+        ["Claridad", "Avisos cortos y útiles en el momento justo, y pantallas que se leen de un vistazo, a toda velocidad."],
+        ["Sencillez", "Tu iPhone y la telemetría del propio juego. Sin PC, sin hardware adicional, sin cuenta que crear."],
+        ["Facilidad de uso", "Pensado para el cockpit, y para pilotos que corren en español, inglés o francés."],
+        ["Respeto por tus datos", "Tus datos de carrera se quedan en tu iPhone, y en tu propio iCloud si mantienes activada la copia de seguridad. Nunca los recibimos."]
+      ],
+      valuesNote: "Son también los valores de Camilore.",
+      parentKicker: "Parte de Camilore Inc.",
+      parentTitle: "Una marca independiente con un propietario a largo plazo",
+      parent: [
+        "Jax Max Delta es propiedad de <strong>Camilore Inc.</strong>, una empresa de Quebec que reúne una pequeña familia de marcas, y es operado por ella. Cada marca funciona por su cuenta, con su propio producto, su propia hoja de ruta y su propio soporte, y rinde cuentas a Camilore. Camilore le da a cada una lo que un producto necesita para durar: un editor claro, un compromiso de privacidad que respalda y continuidad.",
+        "Jax Max Delta lo dirige Marc, que lo creó y sigue corriendo con él cada semana. Marc y Sylvie Duchesne, creadora de Sakidoo Studio, son copropietarios de Camilore Inc."
+      ],
+      family: [
+        ["Jax Max Delta", "El ingeniero de carrera para pilotos de F1 en simulación, en iPhone.", "", "Estás aquí"],
+        ["Sakidoo Studio", "Juegos listos para jugar en reuniones, ideados en Quebec.", "https://sakidoostudio.com/", "sakidoostudio.com"]
+      ],
+      camilore: "Visitar camilore.com",
+      storyKicker: "Del blog",
+      storyTitle: "Por qué creé Jax Max Delta",
+      storyBody: "Marc cuenta la historia en primera persona: los cómics de Michel Vaillant, una pandemia, un simulador montado para el cockpit y el ingeniero de carrera que no encontraba en ninguna parte.",
+      storyCta: "Leer la historia",
+      youtube: "Ver las carreras en YouTube"
     },
     roro: {
       title: "El Roro Engine",
@@ -2003,12 +2083,185 @@ const copy = {
   }
 };
 
+// Live blog posts, per language (slugs in SITE.posts).
+const BLOG_POSTS = {
+  en: {
+    "why-i-built-jax-max-delta": {
+      title: "Why I built Jax Max Delta",
+      summary: "From Michel Vaillant comics to a league race every week in the cockpit: how a lifelong racing fan, and a developer at heart, ended up building the race engineer he could not find.",
+      date: "December 9, 2026",
+      byline: "Marc, creator of Jax Max Delta · Sparky F1 Sim on YouTube",
+      lead: [
+        "Every race ends the same way for me. I cross the line and I'm happy and sad at the same time. Happy I made it to the end, happier still when I finish on one of those steps. Sad that it's already over. All I want is to do it all again.",
+        "This is the story of how that feeling led me to build Jax Max Delta."
+      ],
+      sections: [
+        ["It started with comic books", [
+          "I have loved racing for as long as I can remember, single-seaters most of all. As a kid I read the Michel Vaillant comics with a passion. But growing up, I never really dove into the racing world. I watched an F1 race here and there without understanding the points system or the regulations, or how much a race asks of a driver: skill, strategy, talent, and sometimes plain luck, like the safety car that saves you from a costly pit stop.",
+          "My first sim was in the air. I flew flight simulators on a PC with pedals, a yoke and a headset, and kept upgrading my kit a little at a time, without ever spending too much or going all the way to triple screens."
+        ]],
+        ["Then the world stopped", [
+          "By the time COVID arrived, I was following the F1 calendar properly, watching the races on Sunday mornings. A new season was about to start… or was it?",
+          "I was also spending a lot of time on YouTube, and sim racing started showing up in my feed. Three months into the pandemic, I bought a racing wheel, pedals, an Xbox and F1 2020. From the very first lap, I wanted to drive from the cockpit. Not from above the car, not from the chase cam. From the seat."
+        ]],
+        ["Chasing the feeling of being in the car", [
+          "Slowly, the rig grew: a Fanatec wheel and pedals, an F1-style seat, a 4K monitor. And because I wanted real immersion, I lowered the screen until the wheel sat where a real wheel would, as if I were in the car.",
+          "That is where the trouble started. With the screen that low and only a few HUD elements, I could no longer see my gear or the dashboard on the wheel. I went looking for a solution. I found a few, but every one of them was missing pieces."
+        ]],
+        { quote: "I wanted what real drivers have: someone on the pit wall watching everything, who tells me only what matters, when I have room to hear it." },
+        ["The developer in me", [
+          "I haven't mentioned it yet: I work in IT. I was a software developer for years before moving into the role of IM/IT Director, and I never stopped programming on the side, because, well, I just love it. I knew the game sends its data out, and I knew I could do something with it.",
+          "For two years I went back and forth. Do I spend my time building this, or do I just race and buy whatever comes next? In late 2025, I finally said: let's try. The first prototype was just okay, but it proved to me that it could be done.",
+          "At the start of 2026, I dove in without knowing where it would take me, or whether it would ever be for anyone but me. I didn't care. It would meet my needs, and that was enough."
+        ]],
+        ["What a cockpit driver is missing", [
+          "Cockpit view has a cost: you lose most of the information on screen. You're braking for turn 1 with a car in your mirror and no idea whether it's three tenths behind or a full second. The game's engineer talks, but rarely about what you need right then.",
+          "I wanted a real engineer on the radio. On the straight, not mid-corner. The car behind once a lap, not every time the gap moves. And I couldn't find that for a console driver: most tools assume there is a PC in the rig or next to it, and I race on an Xbox."
+        ]],
+        ["That's Jax", [
+          "Jax reads the telemetry the game already sends over my home network to my iPhone, mounted on the rig, and talks to me in English, French or Spanish. After the race, every session is saved on my phone with my setups, so I can see where the race was won or lost.",
+          "Your racing data stays on your iPhone, and in your own iCloud if you keep backup on. It never comes to me. Like any app, a few things do go out: purchases are handled by Apple and RevenueCat, and crash reports go to Firebase Crashlytics. The <a href=\"../privacy.html\">privacy policy</a> explains each one."
+        ]],
+        ["Tested in real races", [
+          "I race every week in a league on Xbox. We meet on Discord to have fun and race, and I'm always in the cockpit: no chase cam, no T-cam. It's the closest thing to sitting in the car.",
+          "So I test Jax the only way that counts: racing, almost every week. I record my league races, and dozens of those real recordings are replayed through a test bench before every release, so a change that would break Jax in a real race gets caught, I hope, before it ever reaches you."
+        ]],
+        ["Where I've been", [
+          "If you follow my YouTube channel, Sparky F1 Sim, you've noticed it has been quieter these past months. That's where the time went: every hour I wasn't racing, I spent building and testing Jax Max Delta. Now Jax rides along in every race."
+        ]],
+        ["Where I want to take it", [
+          "Today, Jax Max Delta is something I truly believe other drivers can benefit from. And honestly, I see it as the thing that will help me get better too. That is where I want to take it.",
+          "There's an old saying in racing: to finish first, first you have to finish. I still feel that mix of joy and sadness every time I cross the line. Jax is how I get to do it all again, a little better each time."
+        ]]
+      ],
+      signoff: "— Marc",
+      closing: "If you race the EA SPORTS F1 games and have an iPhone, try Jax in your next session, then tell me what your engineer should have said.",
+      values: "Jax Max Delta stands for quality, craftsmanship, clarity, simplicity, usability and respect for your data. So does Camilore Inc., the company behind it.",
+      youtube: "Watch my races on YouTube",
+      about: "About Jax Max Delta"
+    }
+  },
+  fr: {
+    "why-i-built-jax-max-delta": {
+      title: "Pourquoi j'ai créé Jax Max Delta",
+      summary: "Des bandes dessinées Michel Vaillant à une course de ligue chaque semaine en cockpit : comment un passionné de course, développeur dans l'âme, a fini par bâtir l'ingénieur de course qu'il ne trouvait nulle part.",
+      date: "9 décembre 2026",
+      byline: "Marc, créateur de Jax Max Delta · Sparky F1 Sim sur YouTube",
+      lead: [
+        "Chaque course se termine de la même façon pour moi. Je franchis la ligne et je suis heureux et triste en même temps. Heureux de m'être rendu au bout, encore plus heureux quand je termine sur une des marches du podium. Triste que ce soit déjà fini. Tout ce que je veux, c'est recommencer.",
+        "Voici comment ce sentiment m'a mené à créer Jax Max Delta."
+      ],
+      sections: [
+        ["Tout a commencé avec des bandes dessinées", [
+          "Aussi loin que je me souvienne, j'ai aimé la course automobile, surtout les monoplaces. Enfant, je lisais les albums de Michel Vaillant avec passion. Mais en grandissant, je ne me suis jamais vraiment plongé dans le monde de la course. Je regardais une course de F1 ici et là, sans comprendre le système de points ni les règlements, ni tout ce qu'une course exige d'un pilote : du talent, de la stratégie, de l'habileté, et parfois un peu de chance, comme la voiture de sécurité qui vous évite un arrêt aux puits coûteux.",
+          "Ma première simulation se passait dans les airs. Je pilotais des simulateurs de vol sur un PC, avec un palonnier, un manche et un casque d'écoute, et j'améliorais mon équipement petit à petit, sans jamais trop dépenser ni passer aux trois écrans."
+        ]],
+        ["Puis le monde s'est arrêté", [
+          "Quand la COVID est arrivée, je suivais déjà le calendrier de F1 pour vrai, en regardant les courses le dimanche matin. Une nouvelle saison allait commencer… ou pas!",
+          "Je passais aussi beaucoup de temps sur YouTube, et la course en simulation s'est mise à apparaître dans mon fil. Trois mois après le début de la pandémie, je me suis acheté un volant, un pédalier, une Xbox et F1 2020. Dès le premier tour, j'ai voulu piloter en cockpit. Pas au-dessus de la voiture, pas en vue poursuite. Assis dans le siège."
+        ]],
+        ["À la recherche de la sensation d'être dans la voiture", [
+          "Peu à peu, mon simulateur a grandi : un volant et un pédalier Fanatec, un siège de style F1, un écran 4K. Et parce que je voulais une vraie immersion, j'ai descendu l'écran jusqu'à ce que le volant soit placé comme un vrai volant, comme si j'étais dans la voiture.",
+          "C'est là que les problèmes ont commencé. Avec l'écran aussi bas et très peu d'éléments à l'écran, je ne voyais plus mon rapport ni le tableau de bord du volant. J'ai cherché une solution. J'en ai trouvé quelques-unes, mais il manquait toujours des morceaux."
+        ]],
+        { quote: "Je voulais ce que les vrais pilotes ont : quelqu'un au muret des puits qui surveille tout, et qui ne me dit que ce qui compte, quand j'ai la tête pour l'entendre." },
+        ["Le développeur en moi", [
+          "Je ne l'ai pas encore dit : je travaille en TI. J'ai été développeur logiciel pendant des années avant de devenir directeur GI/TI, et je n'ai jamais arrêté de programmer à côté, parce que, tout simplement, j'adore ça. Je savais que le jeu envoie ses données, et je savais que je pouvais en faire quelque chose.",
+          "Pendant deux ans, j'ai hésité. Est-ce que je passe mon temps à bâtir ça, ou est-ce que je me contente de courir et d'acheter le prochain gadget? À la fin de 2025, je me suis finalement dit : essayons. Le premier prototype était correct, sans plus, mais il m'a prouvé que c'était faisable.",
+          "Au début de 2026, je m'y suis lancé sans savoir où ça me mènerait, ni si ce serait un jour pour quelqu'un d'autre que moi. Ça m'était égal. Ça répondrait à mes besoins, et c'était assez."
+        ]],
+        ["Ce qui manque au pilote en cockpit", [
+          "La vue cockpit a un prix : vous perdez la majeure partie de l'information à l'écran. Vous freinez pour le virage 1 avec une voiture dans le rétroviseur, sans savoir si elle est à trois dixièmes ou à une seconde complète. L'ingénieur du jeu parle, mais rarement de ce dont vous avez besoin à ce moment-là.",
+          "Je voulais un vrai ingénieur à la radio. Dans la ligne droite, pas au milieu du virage. La voiture derrière une fois par tour, pas chaque fois que l'écart bouge. Et je ne trouvais rien de tel pour un pilote sur console : la plupart des outils supposent un PC dans le simulateur ou à côté, et moi, je cours sur Xbox."
+        ]],
+        ["Voici Jax", [
+          "Jax lit la télémétrie que le jeu envoie déjà sur mon réseau à la maison vers mon iPhone, fixé au simulateur, et me parle en français, en anglais ou en espagnol. Après la course, chaque session est enregistrée sur mon téléphone avec mes réglages, pour que je voie où la course s'est gagnée ou perdue.",
+          "Vos données de course restent sur votre iPhone, et dans votre propre iCloud si la sauvegarde est activée. Elles ne me parviennent jamais. Comme pour toute app, quelques éléments sortent quand même : les achats passent par Apple et RevenueCat, et les rapports de plantage vont à Firebase Crashlytics. La <a href=\"../privacy.html\">politique de confidentialité</a> explique chacun d'eux."
+        ]],
+        ["Testé en vraies courses", [
+          "Je cours chaque semaine dans une ligue sur Xbox. On se retrouve sur Discord pour avoir du plaisir et courir, et je suis toujours en cockpit : pas de vue poursuite, pas de T-cam. C'est ce qui se rapproche le plus d'être assis dans la voiture.",
+          "Alors je teste Jax de la seule façon qui compte : en course, presque chaque semaine. J'enregistre mes courses de ligue, et des dizaines de ces enregistrements réels sont rejoués sur un banc d'essai avant chaque version, pour qu'un changement qui briserait Jax en vraie course soit attrapé, je l'espère, avant de se rendre jusqu'à vous."
+        ]],
+        ["Où j'étais passé", [
+          "Si vous suivez ma chaîne YouTube, Sparky F1 Sim, vous avez remarqué qu'elle a été plus tranquille ces derniers mois. Voilà où le temps est allé : chaque heure où je ne courais pas, je l'ai passée à bâtir et à tester Jax Max Delta. Maintenant, Jax m'accompagne dans chaque course."
+        ]],
+        ["Là où je veux l'amener", [
+          "Aujourd'hui, Jax Max Delta est un outil dont, j'en suis convaincu, d'autres pilotes peuvent profiter. Et honnêtement, je le vois aussi comme ce qui va m'aider à m'améliorer. C'est là que je veux l'amener.",
+          "Il y a un vieux dicton en course : pour finir premier, il faut d'abord finir. Je ressens encore ce mélange de joie et de tristesse chaque fois que je franchis la ligne. Jax, c'est ma façon de tout recommencer, un peu mieux chaque fois."
+        ]]
+      ],
+      signoff: "— Marc",
+      closing: "Si vous courez dans les jeux EA SPORTS F1 et que vous avez un iPhone, essayez Jax à votre prochaine session, puis dites-moi ce que votre ingénieur aurait dû vous dire.",
+      values: "Jax Max Delta, c'est la qualité, le savoir-faire, la clarté, la simplicité, la facilité d'utilisation et le respect de vos données. Camilore Inc., l'entreprise derrière l'app, aussi.",
+      youtube: "Voir mes courses sur YouTube",
+      about: "À propos de Jax Max Delta"
+    }
+  },
+  es: {
+    "why-i-built-jax-max-delta": {
+      title: "Por qué creé Jax Max Delta",
+      summary: "De los cómics de Michel Vaillant a una carrera de liga cada semana en vista cockpit: cómo un apasionado de las carreras, desarrollador de corazón, acabó construyendo el ingeniero de carrera que no encontraba en ninguna parte.",
+      date: "9 de diciembre de 2026",
+      byline: "Marc, creador de Jax Max Delta · Sparky F1 Sim en YouTube",
+      lead: [
+        "Para mí, cada carrera termina igual. Cruzo la línea y estoy feliz y triste a la vez. Feliz por haber llegado al final, y más feliz todavía cuando termino en uno de esos escalones. Triste porque ya se acabó. Lo único que quiero es volver a hacerlo todo.",
+        "Esta es la historia de cómo ese sentimiento me llevó a crear Jax Max Delta."
+      ],
+      sections: [
+        ["Todo empezó con unos cómics", [
+          "Desde que tengo memoria me encantan las carreras, sobre todo los monoplazas. De niño leía los cómics de Michel Vaillant con pasión. Pero al crecer, nunca me metí de lleno en el mundo de las carreras. Veía alguna carrera de F1 de vez en cuando, sin entender el sistema de puntos ni el reglamento, ni todo lo que una carrera le exige a un piloto: habilidad, estrategia, talento y, a veces, pura suerte, como el coche de seguridad que te ahorra una parada en boxes muy cara.",
+          "Mi primera simulación fue en el aire. Volaba simuladores de vuelo en un PC, con pedales, un yugo y unos auriculares, y fui mejorando mi equipo poco a poco, sin gastar nunca demasiado ni llegar a las tres pantallas."
+        ]],
+        ["Y entonces el mundo se detuvo", [
+          "Cuando llegó la COVID, yo ya seguía el calendario de la F1 en serio y veía las carreras los domingos por la mañana. Una nueva temporada estaba a punto de empezar… ¿o no?",
+          "También pasaba mucho tiempo en YouTube, y el sim racing empezó a aparecer en mis recomendaciones. A los tres meses de pandemia me compré un volante, unos pedales, una Xbox y F1 2020. Desde la primera vuelta quise conducir en vista cockpit. No desde encima del coche, ni con la cámara de persecución. Desde el asiento."
+        ]],
+        ["En busca de la sensación de estar en el coche", [
+          "Poco a poco, el simulador creció: un volante y unos pedales Fanatec, un asiento de estilo F1, un monitor 4K. Y como quería una inmersión de verdad, bajé la pantalla hasta que el volante quedó donde estaría uno real, como si estuviera dentro del coche.",
+          "Ahí empezaron los problemas. Con la pantalla tan baja y muy pocos elementos en pantalla, ya no veía la marcha ni el tablero del volante. Busqué una solución. Encontré algunas, pero a todas les faltaban piezas."
+        ]],
+        { quote: "Quería lo que tienen los pilotos de verdad: alguien en el muro de boxes que lo vigile todo y que solo me diga lo que importa, cuando tengo margen para escucharlo." },
+        ["El desarrollador que llevo dentro", [
+          "Todavía no lo había dicho: trabajo en informática. Fui desarrollador de software durante años antes de pasar a director de GI/TI, y nunca dejé de programar por mi cuenta porque, sencillamente, me encanta. Sabía que el juego envía sus datos, y sabía que podía hacer algo con ellos.",
+          "Durante dos años le di vueltas. ¿Dedico mi tiempo a construir esto, o simplemente corro y me compro lo siguiente? A finales de 2025 por fin me dije: probemos. El primer prototipo era aceptable, sin más, pero me demostró que se podía hacer.",
+          "A principios de 2026 me lancé sin saber adónde me llevaría, ni si algún día sería para alguien más que para mí. No me importaba. Cubriría mis necesidades, y con eso bastaba."
+        ]],
+        ["Lo que le falta a un piloto en cockpit", [
+          "La vista cockpit tiene un precio: pierdes casi toda la información en pantalla. Frenas para la curva 1 con un coche en el retrovisor sin saber si está a tres décimas o a un segundo entero. El ingeniero del juego habla, pero rara vez de lo que necesitas en ese momento.",
+          "Quería un ingeniero de verdad en la radio. En la recta, no a mitad de curva. El coche de detrás una vez por vuelta, no cada vez que cambia la diferencia. Y no encontraba nada así para un piloto de consola: la mayoría de las herramientas dan por hecho que hay un PC en el simulador o al lado, y yo corro en Xbox."
+        ]],
+        ["Así nació Jax", [
+          "Jax lee la telemetría que el juego ya envía por la red de mi casa a mi iPhone, montado en el simulador, y me habla en español, inglés o francés. Después de la carrera, cada sesión queda guardada en mi teléfono con mis reglajes, para ver dónde se ganó o se perdió la carrera.",
+          "Tus datos de carrera se quedan en tu iPhone, y en tu propio iCloud si mantienes activada la copia de seguridad. Nunca me llegan. Como en cualquier app, algunas cosas sí salen: las compras las gestionan Apple y RevenueCat, y los informes de fallos van a Firebase Crashlytics. La <a href=\"../privacy.html\">política de privacidad</a> explica cada caso."
+        ]],
+        ["Probado en carreras reales", [
+          "Corro cada semana en una liga en Xbox. Nos juntamos en Discord para divertirnos y competir, y siempre voy en vista cockpit: sin cámara de persecución, sin T-cam. Es lo más parecido a estar sentado en el coche.",
+          "Así que pruebo a Jax de la única forma que cuenta: corriendo, casi todas las semanas. Grabo mis carreras de liga, y decenas de esas grabaciones reales se reproducen en un banco de pruebas antes de cada versión, para que un cambio que rompería a Jax en una carrera real se detecte, eso espero, antes de llegar a ti."
+        ]],
+        ["Dónde he estado", [
+          "Si sigues mi canal de YouTube, Sparky F1 Sim, habrás notado que ha estado más tranquilo estos últimos meses. Ahí se fue el tiempo: cada hora que no estaba corriendo, la dediqué a construir y probar Jax Max Delta. Ahora Jax me acompaña en cada carrera."
+        ]],
+        ["Hacia dónde quiero llevarlo", [
+          "Hoy, Jax Max Delta es algo que creo de verdad que puede ayudar a otros pilotos. Y, sinceramente, también lo veo como lo que me ayudará a mí a mejorar. Hacia ahí quiero llevarlo.",
+          "Hay un viejo dicho en las carreras: para terminar primero, primero hay que terminar. Sigo sintiendo esa mezcla de alegría y tristeza cada vez que cruzo la línea. Jax es mi manera de volver a hacerlo todo, un poco mejor cada vez."
+        ]]
+      ],
+      signoff: "— Marc",
+      closing: "Si corres en los juegos EA SPORTS F1 y tienes un iPhone, prueba a Jax en tu próxima sesión y luego cuéntame qué debería haberte dicho tu ingeniero.",
+      values: "Jax Max Delta representa la calidad, el oficio, la claridad, la sencillez, la facilidad de uso y el respeto por tus datos. Camilore Inc., la empresa que lo respalda, también.",
+      youtube: "Ver mis carreras en YouTube",
+      about: "Acerca de Jax Max Delta"
+    }
+  }
+};
+
 copy.fr.privacy = cloneLocalizedLegal("fr", copy.en.privacy);
 copy.fr.terms = cloneLocalizedLegal("fr", copy.en.terms);
 copy.fr.blog = cloneLocalizedBlog("fr", copy.en.blog);
 copy.es.privacy = cloneLocalizedLegal("es", copy.en.privacy);
 copy.es.terms = cloneLocalizedLegal("es", copy.en.terms);
 copy.es.blog = cloneLocalizedBlog("es", copy.en.blog);
+for (const lang of SITE.langs) Object.assign(copy[lang].blog.posts, BLOG_POSTS[lang]);
 
 function cloneLocalizedLegal(lang, source) {
   if (lang === "fr" && source.title === "Privacy Policy") {
@@ -2046,7 +2299,8 @@ function cloneLocalizedLegal(lang, source) {
 function cloneLocalizedBlog(lang, source) {
   if (lang === "fr") return {
     title: "Blogue Jax Max Delta",
-    intro: "Notes pour pilotes console, ligues et pilotes qui veulent progresser avec un second ecran et un journal de course.",
+    intro: "Des histoires du cockpit et du muret des puits : comment Jax Max Delta est construit, testé et utilisé en course.",
+    back: "Tous les articles",
     posts: {
       "second-screen-dashboard": {
         title: "Pourquoi votre cockpit de sim racing a besoin d'un muret des puits virtuel",
@@ -2092,7 +2346,8 @@ function cloneLocalizedBlog(lang, source) {
   };
   return {
     title: "Blog de Jax Max Delta",
-    intro: "Notas para pilotos de consola, ligas y quienes quieren mejorar con segunda pantalla y diario de carreras.",
+    intro: "Historias desde el cockpit y el muro de boxes: cómo se construye, se prueba y se corre con Jax Max Delta.",
+    back: "Todos los artículos",
     posts: {
       "second-screen-dashboard": {
         title: "Por que tu cockpit de sim racing necesita un muro de pits virtual",
@@ -2364,7 +2619,7 @@ function footer(t, lang) {
           <p class="footer-parent">${t.common.parent} <a href="${SITE.corporateUrl}/${lang === "fr" ? "" : lang + "/"}">camilore.com</a></p>
           <p class="footer-copyright">${t.common.copyright}</p>
         </div>
-        ${col(t.common.footerProduct, [["features", "features.html"], ["how", "how-to.html"], ["roadmap", "roadmap.html"], ["roro", "roro.html"], ["about", "about.html"]])}
+        ${col(t.common.footerProduct, [["features", "features.html"], ["how", "how-to.html"], ["roadmap", "roadmap.html"], ["roro", "roro.html"], ["about", "about.html"], ["blog", "blog.html"]])}
         ${col(t.common.footerHelp, [["support", "support.html"], ["privacy", "privacy.html"], ["terms", "terms.html"]])}
         <p class="footer-disclaimer">${t.common.disclaimer}</p>
       </div>
@@ -2978,12 +3233,31 @@ function blog(t, lang) {
 
 function postCard(t, lang, slug) {
   const p = t.blog.posts[slug];
-  return `<article class="post-card"><p class="post-meta">${p.date}</p><h2>${p.title}</h2><p>${p.summary}</p><a class="btn btn-secondary" href="${route(lang, `blog/${slug}.html`)}">${t.common.readPost}<span class="sr-only">: ${p.title}</span></a></article>`;
+  return `<article class="post-card"><p class="post-meta">${p.date}</p><h2>${p.title}</h2><p>${p.summary}</p>${p.byline ? `<p class="post-meta">${p.byline}</p>` : ""}<a class="btn btn-secondary" href="${route(lang, `blog/${slug}.html`)}">${t.common.readPost}<span class="sr-only">: ${p.title}</span></a></article>`;
 }
 
 function post(t, lang, slug) {
   const p = t.blog.posts[slug] || t.blog.posts[SITE.posts[0]];
-  return `${pageHero(t.blog.title, p.title, p.summary)}<section class="section section--tight"><div class="wrap"><article class="panel prose"><p class="post-meta">${p.date}</p>${p.body.map(([h, b]) => `<h2>${h}</h2><p>${b}</p>`).join("")}</article></div></section>`;
+  // Retired starter posts keep their old, flat shape: [heading, text] pairs.
+  if (!p.sections) return `${pageHero(t.blog.title, p.title, p.summary)}<section class="section section--tight"><div class="wrap"><article class="panel prose"><p class="post-meta">${p.date}</p>${p.body.map(([h, b]) => `<h2>${h}</h2><p>${b}</p>`).join("")}</article></div></section>`;
+  const paras = (list) => list.map((x) => `<p>${x}</p>`).join("");
+  const body = p.sections.map((sec) => (sec.quote ? `<blockquote class="pull-quote"><p>${sec.quote}</p></blockquote>` : `<h2>${sec[0]}</h2>${paras(sec[1])}`)).join("");
+  return `
+    ${pageHero(t.blog.title, p.title, p.summary)}
+    <section class="section section--tight">
+      <div class="wrap">
+        <article class="panel prose story">
+          <p class="post-meta story-meta"><span>${p.date}</span><span>${p.byline}</span></p>
+          <div class="story-lead">${paras(p.lead)}</div>
+          ${body}
+          <p class="story-signoff">${p.signoff}</p>
+          <p>${p.closing}</p>
+          <p class="story-values">${p.values}</p>
+          <div class="cta-row cta-row--tight">${storeCta(t)}<a class="btn btn-secondary" href="${SITE.youtubeUrl}" rel="me">${p.youtube}</a></div>
+        </article>
+        <p class="section-link"><a class="text-link" href="${route(lang, "blog.html")}">← ${t.blog.back}</a> · <a class="text-link" href="${route(lang, "about.html")}">${p.about}</a></p>
+      </div>
+    </section>`;
 }
 
 function privacy(t) {
@@ -3042,18 +3316,56 @@ function roro(t, lang) {
     </section>`;
 }
 
-// Our story: Marc, the driver who built Jax. First person, one article.
+// About: the Jax Max Delta brand (who, vision, history, values, Camilore).
+// Marc's personal story is a blog post (BLOG_POSTS).
 function about(t, lang) {
   const a = t.about;
+  const paras = (list) => list.map((x) => `<p>${x}</p>`).join("");
+  const camilore = `${SITE.corporateUrl}/${lang === "fr" ? "" : `${lang}/`}`;
   return `
     ${pageHero(t.common.eyebrow, a.title, a.intro)}
     <section class="section section--tight">
+      <div class="wrap about-split">
+        <div>${kicker(a.whoKicker)}<h2>${a.whoTitle}</h2></div>
+        <div class="prose">${paras(a.who)}</div>
+      </div>
+    </section>
+    <section class="section band">
+      <div class="wrap about-split">
+        <div>${kicker(a.visionKicker)}<h2 class="about-statement">${a.visionTitle}</h2></div>
+        <div class="prose">${paras(a.vision)}</div>
+      </div>
+    </section>
+    <section class="section">
       <div class="wrap">
-        <article class="panel prose">
-          <p class="post-meta">${a.byline}</p>
-          ${a.sections.map(([h, paras]) => `<h2>${h}</h2>${paras.map((x) => `<p>${x}</p>`).join("")}`).join("")}
-          <p>${a.closing}</p>
-          <div class="cta-row cta-row--tight">${storeCta(t)}<a class="btn btn-secondary" href="${SITE.youtubeUrl}" rel="me">${a.youtube}</a><a class="btn btn-secondary" href="${route(lang, "how-to.html")}">${t.common.ctaHow}</a></div>
+        ${sectionHead(a.historyKicker, a.historyTitle, "")}
+        <ol class="history">${a.history.map(([when, title, body], i) => `<li class="history-item${i === a.history.length - 1 ? " is-next" : ""}"><p class="timeline-tag">${when}</p><h3>${title}</h3><p>${body}</p></li>`).join("")}</ol>
+      </div>
+    </section>
+    <section class="section band">
+      <div class="wrap">
+        ${sectionHead(a.valuesKicker, a.valuesTitle, "")}
+        <div class="grid-3">${a.values.map(([title, body]) => `<article class="card"><h3>${title}</h3><p>${body}</p></article>`).join("")}</div>
+        <p class="fine-note">${a.valuesNote}</p>
+      </div>
+    </section>
+    <section class="section">
+      <div class="wrap about-split">
+        <div>${kicker(a.parentKicker)}<h2>${a.parentTitle}</h2></div>
+        <div>
+          <div class="prose">${paras(a.parent)}</div>
+          <div class="grid-2 about-family">${a.family.map(([name, body, href, label]) => `<article class="card"><h3>${name}</h3><p>${body}</p>${href ? `<a class="text-link" href="${href}">${label} →</a>` : `<p class="post-meta">${label}</p>`}</article>`).join("")}</div>
+          <p class="section-link"><a class="text-link" href="${camilore}">${a.camilore} →</a></p>
+        </div>
+      </div>
+    </section>
+    <section class="section band">
+      <div class="wrap">
+        <article class="panel about-story">
+          ${kicker(a.storyKicker)}
+          <h2>${a.storyTitle}</h2>
+          <p>${a.storyBody}</p>
+          <div class="cta-row cta-row--tight"><a class="btn btn-primary" href="${route(lang, "blog/why-i-built-jax-max-delta.html")}">${a.storyCta}</a><a class="btn btn-secondary" href="${SITE.youtubeUrl}" rel="me">${a.youtube}</a></div>
         </article>
       </div>
     </section>`;

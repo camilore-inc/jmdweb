@@ -1,13 +1,22 @@
-# Editorial standard for future articles
+# Editorial standard for blog posts
 
-The public blog was retired on 2026-11-09. Its four starter posts were short
-and mostly promotional, so they did not give readers enough value. This file sets the
-bar any future article must clear before the site links to it again.
+The public blog was retired on 2026-11-09: its four starter posts were short
+and mostly promotional. It came back on 2026-12-09 with Marc's story, "Why I
+built Jax Max Delta". The blog now holds two kinds of post:
 
-## What the retired blog left behind
+- **Stories**: first-person posts about why and how Jax Max Delta is built,
+  by the person who built it. They must be true, personal and specific, and
+  they follow the public-copy rules (privacy wording, no competitor names).
+- **Articles**: racing and telemetry articles. They must clear the standard
+  below before the site links to them.
 
-- Article pages: `en|fr|es/blog.html` and `en|fr|es/blog/<slug>.html`.
-- Article text: `copy.<lang>.blog` in `assets/site.js`; slugs in `SITE.posts`.
+Live posts are listed in `SITE.posts` and their text is in `BLOG_POSTS` in
+`assets/site.js`.
+
+## What the retired starter posts left behind
+
+- Article pages: `en|fr|es/blog/<slug>.html`.
+- Article text: `copy.<lang>.blog.posts` in `assets/site.js`; slugs in `SITE.retiredPosts`.
 - The old URLs still resolve, so existing links do not break. Each page has
   `<meta name="robots" content="noindex, follow">`. None of them is in
   `sitemap.xml`, and no navigation, footer or other page links to them.
@@ -55,13 +64,11 @@ content.
 - Trak Racer, racing simulator articles: https://trakracer.ca/blogs/racing-simulator
 - F1 Legend Sim blog: https://f1legendsim.com/en/blog
 
-## Bringing articles back
+## Publishing an article
 
-Only bring the blog back once several articles meet this standard. Then, in
-one change:
+In one change:
 
 1. Add the articles in all three languages.
 2. Remove the `noindex` tag from the pages being published.
-3. Add them back to `sitemap.xml`, and decide whether the footer gets a link.
-4. Update the retired-blog checks in `scripts/validate_site.py` and add a
-   `CHANGELOG.md` entry.
+3. Add them to `SITE.posts` and `sitemap.xml` (`scripts/validate_site.py`
+   checks both), and add a `CHANGELOG.md` entry.
