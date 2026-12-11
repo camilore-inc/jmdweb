@@ -321,9 +321,9 @@ const GUIDES = {
           }
         ],
         access: {
-          free: ["Every session is saved; saving is never blocked", "Every session listed, with stats from all of them", "Your most recent session in full, with highlights, lap histories, replay and traces", "Each session's detail kept for 32 days, then its result and summary"],
-          pro: ["Every earlier session opens in full", "Detail kept as long as you choose"],
-          note: "Older sessions stay listed with the Jax Pro badge. Without Jax Pro, a session's laps, replay, traces and setups are kept for 32 days; after that it keeps its result and summary, and still counts in your statistics. When a subscription ends, nothing is removed for 32 days."
+          free: ["Every session is saved; saving is never blocked", "Your latest session in full, with highlights, lap histories, replay and traces", "Each new session replaces the previous one", "Sessions recorded with Jax Pro stay listed, with your statistics"],
+          pro: ["Every session you record is kept and opens in full", "Kept as long as you choose"],
+          note: "Without Jax Pro, JMD keeps your latest session: once a new session is saved, the previous one is deleted, with its laps, replay, traces and setups, and leaves your statistics. Sessions recorded with Jax Pro or its trial stay in your history when a subscription ends, with the Jax Pro badge, and open again when you subscribe. Sessions saved before this rule are kept."
         },
         related: ["leagues-and-seasons", "traces", "setups"]
       },
@@ -407,8 +407,8 @@ const GUIDES = {
           }
         ],
         access: {
-          free: ["Your setups from the last 32 days, listed by game, then by track, name, rating and session", "Every new setup captured with its session"],
-          pro: ["Opening a setup's values, comparing, renaming, rating and camera notes", "Every setup kept as long as you choose"]
+          free: ["The setups of the sessions on your iPhone, listed by game, then by track, name, rating and session", "Every new setup captured with its session"],
+          pro: ["Opening a setup's values, comparing, renaming, rating and camera notes", "The setups of every session recorded with Jax Pro, kept as long as you choose"]
         },
         related: ["session-history", "prepare-for-session", "pit-wall"]
       },
@@ -500,9 +500,9 @@ const GUIDES = {
               "Pit Wall: the full TIMING CLASSIFICATION for every driver, GAME, ME, and SETUP with your setups by name",
               "Prepare for Session → About: the track overview — map with the start/finish line, length, corners, DRS zones and 2026 rules",
               "Saving every session; saving is never blocked",
-              "Session History: every session listed, with statistics from all of them",
-              "Your most recent session in full: highlights, classification, lap histories, traces and replay",
-              "Setup library: every setup you've run, listed",
+              "Your latest session in full: highlights, classification, lap histories, traces and replay; each new session replaces it",
+              "Session History: sessions recorded with Jax Pro stay listed, with your statistics",
+              "Setup library: the setups of the sessions on your iPhone, listed",
               "Jax: urgent safety calls — Safety Car, VSC, red, yellow and blue flags, a penalty given to you, a stopped car ahead, traffic as you leave the pits — plus pit-lane speed limit reminders, your own fastest lap, your finishing position, and your lap at the line (lap number, lap time and, in a race, the gap to the car ahead)",
               "Time Trial live timing and lap recording",
               "Racing Tips, the built-in demos, settings, privacy, support and iCloud Backup"
@@ -513,7 +513,7 @@ const GUIDES = {
             list: [
               "Jax, your complete race engineer: cars closing, traffic, tyres, fuel, energy, pit windows, damage, weather and pace",
               "Pit Wall: TIMING LIVE, CAR, MAP and TRACE (with two-lap comparison)",
-              "Every earlier session in full: details, highlights, lap histories, traces and replay",
+              "Every session you record with Jax Pro kept and open in full: details, highlights, lap histories, traces and replay",
               "Your setups' values, comparisons, names and ratings, wherever they appear",
               "Prepare for Session: corners, setup priorities, tyres, pit loss and circuit analysis, My Data, and your session plan"
             ]
@@ -531,11 +531,10 @@ const GUIDES = {
             p: ["Each locked feature opens the subscription screen with a line about what it unlocks, the plans and <strong>Restore Purchases</strong>. When you subscribe, you go straight to what you tapped, with no restart. The Settings → Jax Pro card shows your status."]
           },
           {
-            h: "What Free keeps, and for how long",
+            h: "What Free keeps",
             p: [
-              "Free never limits what is recorded. Every session is saved and listed, however many you race, and your statistics count all of them. A new session becomes the one you can open in full; the previous one keeps its place in the list. You can delete a session at any time.",
-              "Without Jax Pro, a session's detail (laps, replay, traces and setups) is kept for 32 days. After that the session keeps its result and summary in your history and statistics, and the detail is removed from your iPhone. Your most recent session always keeps its detail. With Jax Pro, you choose how long everything is kept.",
-              "If a subscription ends, nothing is removed for 32 days, so a late renewal loses nothing. After that, the 32-day rule applies."
+              "Free never limits what is recorded: every session is saved, however many you race. Without Jax Pro, JMD keeps your latest session, in full. Once a new session has been saved, the previous one is deleted from your iPhone, with its laps, replay, traces and setups, and no longer counts in your statistics. If a session could not be saved, the previous one stays. You can delete a session at any time.",
+              "With Jax Pro (or its free trial), every session you record is kept, for as long as you choose. If a subscription ends, those sessions are not deleted: they stay in your history with the Jax Pro badge and open again when you subscribe. Sessions saved before this rule are kept the same way. If JMD cannot confirm your subscription status, nothing is deleted."
             ]
           },
           {
@@ -839,9 +838,9 @@ const GUIDES = {
           }
         ],
         access: {
-          free: ["Chaque session est enregistrée ; l’enregistrement n’est jamais bloqué", "Toutes vos sessions listées, avec des statistiques tirées de toutes", "Votre session la plus récente en entier, avec faits marquants, historique des tours, replay et tracés", "Le détail de chaque session conservé 32 jours, puis son résultat et son résumé"],
-          pro: ["Chaque session précédente s’ouvre en entier", "Le détail conservé aussi longtemps que vous le souhaitez"],
-          note: "Les sessions plus anciennes restent dans la liste avec le badge Jax Pro. Sans Jax Pro, les tours, le replay, les tracés et les réglages d’une session sont conservés 32 jours ; ensuite, elle garde son résultat et son résumé, et compte toujours dans vos statistiques. Quand un abonnement prend fin, rien n’est supprimé pendant 32 jours."
+          free: ["Chaque session est enregistrée ; l’enregistrement n’est jamais bloqué", "Votre dernière session en entier, avec faits marquants, historique des tours, replay et tracés", "Chaque nouvelle session remplace la précédente", "Les sessions enregistrées avec Jax Pro restent listées, avec vos statistiques"],
+          pro: ["Chaque session que vous enregistrez est conservée et s’ouvre en entier", "Conservée aussi longtemps que vous le souhaitez"],
+          note: "Sans Jax Pro, JMD garde votre dernière session : une fois qu’une nouvelle session est enregistrée, la précédente est supprimée, avec ses tours, son replay, ses tracés et ses réglages, et ne compte plus dans vos statistiques. Les sessions enregistrées avec Jax Pro ou son essai restent dans votre historique quand l’abonnement prend fin, avec le badge Jax Pro, et se rouvrent quand vous vous abonnez. Les sessions enregistrées avant cette règle sont conservées."
         },
         related: ["leagues-and-seasons", "traces", "setups"]
       },
@@ -925,8 +924,8 @@ const GUIDES = {
           }
         ],
         access: {
-          free: ["Vos réglages des 32 derniers jours, listés par jeu, puis par circuit, nom, note et session", "Chaque nouveau réglage enregistré avec sa session"],
-          pro: ["Ouvrir les valeurs d’un réglage, comparer, renommer, noter et noter la caméra", "Chaque réglage conservé aussi longtemps que vous le souhaitez"]
+          free: ["Les réglages des sessions de votre iPhone, listés par jeu, puis par circuit, nom, note et session", "Chaque nouveau réglage enregistré avec sa session"],
+          pro: ["Ouvrir les valeurs d’un réglage, comparer, renommer, noter et noter la caméra", "Les réglages de chaque session enregistrée avec Jax Pro, conservés aussi longtemps que vous le souhaitez"]
         },
         related: ["session-history", "prepare-for-session", "pit-wall"]
       },
@@ -1018,9 +1017,9 @@ const GUIDES = {
               "Mur des stands : tout le CLASSEMENT du TIMING pour chaque pilote, GAME, ME, et SETUP avec vos réglages par nom",
               "Préparer la session → À propos : l’aperçu du circuit — carte avec la ligne de départ/arrivée, longueur, virages, zones DRS et règles 2026",
               "L’enregistrement de chaque session ; il n’est jamais bloqué",
-              "Historique des sessions : toutes vos sessions listées, avec des statistiques tirées de toutes",
-              "Votre session la plus récente en entier : faits marquants, classement, historique des tours, tracés et replay",
-              "Bibliothèque de réglages : tous les réglages utilisés, listés",
+              "Votre dernière session en entier : faits marquants, classement, historique des tours, tracés et replay ; chaque nouvelle session la remplace",
+              "Historique des sessions : les sessions enregistrées avec Jax Pro restent listées, avec vos statistiques",
+              "Bibliothèque de réglages : les réglages des sessions de votre iPhone, listés",
               "Jax : les alertes de sécurité urgentes — voiture de sécurité, VSC, drapeaux rouge, jaune et bleu, une pénalité qui vous est infligée, une voiture arrêtée devant, le trafic à la sortie des stands — ainsi que les rappels de limite de vitesse dans la voie des stands, votre meilleur tour, votre position à l’arrivée, et votre tour à la ligne (numéro du tour, temps et, en course, l’écart avec la voiture devant)",
               "Le chronométrage en direct et l’enregistrement des tours en contre-la-montre",
               "Les conseils de course, les démos intégrées, les paramètres, la confidentialité, l’assistance et la sauvegarde iCloud"
@@ -1031,7 +1030,7 @@ const GUIDES = {
             list: [
               "Jax, votre ingénieur de course complet : voitures qui reviennent, trafic, pneus, carburant, énergie, fenêtres d’arrêt, dégâts, météo et rythme",
               "Mur des stands : TIMING EN DIRECT, AUTO, MAP et TRACE (avec comparaison de deux tours)",
-              "Toutes vos sessions précédentes en entier : détails, faits marquants, historique des tours, tracés et replay",
+              "Chaque session enregistrée avec Jax Pro conservée et ouverte en entier : détails, faits marquants, historique des tours, tracés et replay",
               "Les valeurs de vos réglages, leurs comparaisons, noms et notes, partout où ils apparaissent",
               "Préparer la session : virages, priorités de réglage, pneumatiques, perte aux stands et analyse du circuit, Mes données, et votre plan de séance"
             ]
@@ -1049,11 +1048,10 @@ const GUIDES = {
             p: ["Chaque fonction verrouillée ouvre l’écran d’abonnement avec une phrase sur ce qu’elle débloque, les forfaits et la restauration des achats (<strong>Déjà abonné ? Restaurer</strong>). Dès que vous vous abonnez, vous arrivez directement à ce que vous avez touché, sans redémarrage. La carte Jax Pro des paramètres indique votre statut."]
           },
           {
-            h: "Ce que la version gratuite conserve, et combien de temps",
+            h: "Ce que la version gratuite conserve",
             p: [
-              "La version gratuite ne limite jamais ce qui est enregistré. Chaque session est enregistrée et listée, quel qu’en soit le nombre, et vos statistiques les comptent toutes. Une nouvelle session devient celle que vous pouvez ouvrir en entier ; la précédente garde sa place dans la liste. Vous pouvez supprimer une session à tout moment.",
-              "Sans Jax Pro, le détail d’une session (tours, replay, tracés et réglages) est conservé 32 jours. Ensuite, la session garde son résultat et son résumé dans votre historique et vos statistiques, et le détail est supprimé de votre iPhone. Votre session la plus récente garde toujours son détail. Avec Jax Pro, vous choisissez combien de temps tout est conservé.",
-              "Si un abonnement prend fin, rien n’est supprimé pendant 32 jours : un renouvellement tardif ne fait rien perdre. Ensuite, la règle des 32 jours s’applique."
+              "La version gratuite ne limite jamais ce qui est enregistré : chaque session est enregistrée, quel qu’en soit le nombre. Sans Jax Pro, JMD garde votre dernière session, en entier. Une fois qu’une nouvelle session est enregistrée, la précédente est supprimée de votre iPhone, avec ses tours, son replay, ses tracés et ses réglages, et ne compte plus dans vos statistiques. Si une session n’a pas pu être enregistrée, la précédente reste. Vous pouvez supprimer une session à tout moment.",
+              "Avec Jax Pro (ou son essai gratuit), chaque session que vous enregistrez est conservée aussi longtemps que vous le souhaitez. Si un abonnement prend fin, ces sessions ne sont pas supprimées : elles restent dans votre historique avec le badge Jax Pro et se rouvrent quand vous vous abonnez. Les sessions enregistrées avant cette règle sont conservées de la même façon. Si JMD ne peut pas confirmer votre statut d’abonnement, rien n’est supprimé."
             ]
           },
           {
@@ -1357,9 +1355,9 @@ const GUIDES = {
           }
         ],
         access: {
-          free: ["Cada sesión se guarda; el guardado nunca se bloquea", "Todas tus sesiones en la lista, con estadísticas de todas ellas", "Tu sesión más reciente completa, con momentos clave, historial de vueltas, repetición y trazas", "El detalle de cada sesión se conserva 32 días; después, su resultado y su resumen"],
-          pro: ["Cada sesión anterior se abre completa", "El detalle se conserva el tiempo que quieras"],
-          note: "Las sesiones más antiguas siguen en la lista con la insignia Jax Pro. Sin Jax Pro, las vueltas, la repetición, las trazas y los reglajes de una sesión se conservan 32 días; después conserva su resultado y su resumen, y sigue contando en tus estadísticas. Cuando termina una suscripción, no se borra nada durante 32 días."
+          free: ["Cada sesión se guarda; el guardado nunca se bloquea", "Tu última sesión completa, con momentos clave, historial de vueltas, repetición y trazas", "Cada sesión nueva sustituye a la anterior", "Las sesiones grabadas con Jax Pro siguen en la lista, con tus estadísticas"],
+          pro: ["Cada sesión que grabas se conserva y se abre completa", "Conservada el tiempo que quieras"],
+          note: "Sin Jax Pro, JMD guarda tu última sesión: cuando se guarda una sesión nueva, la anterior se elimina, con sus vueltas, su repetición, sus trazas y sus reglajes, y deja de contar en tus estadísticas. Las sesiones grabadas con Jax Pro o su prueba siguen en tu historial cuando termina la suscripción, con la insignia Jax Pro, y se vuelven a abrir cuando te suscribes. Las sesiones guardadas antes de esta regla se conservan."
         },
         related: ["leagues-and-seasons", "traces", "setups"]
       },
@@ -1443,8 +1441,8 @@ const GUIDES = {
           }
         ],
         access: {
-          free: ["Tus reglajes de los últimos 32 días, en la lista por juego y después por circuito, nombre, valoración y sesión", "Cada reglaje nuevo se guarda con su sesión"],
-          pro: ["Abrir los valores de un reglaje, compararlos, renombrarlos, valorarlos y anotar la cámara", "Cada reglaje se conserva el tiempo que quieras"]
+          free: ["Los reglajes de las sesiones de tu iPhone, en la lista por juego y después por circuito, nombre, valoración y sesión", "Cada reglaje nuevo se guarda con su sesión"],
+          pro: ["Abrir los valores de un reglaje, compararlos, renombrarlos, valorarlos y anotar la cámara", "Los reglajes de cada sesión grabada con Jax Pro, conservados el tiempo que quieras"]
         },
         related: ["session-history", "prepare-for-session", "pit-wall"]
       },
@@ -1536,9 +1534,9 @@ const GUIDES = {
               "Muro de boxes: toda la CLASIFICACIÓN del TIMING para cada piloto, GAME, ME, y SETUP con tus reglajes por nombre",
               "Preparar la sesión → Acerca de: la vista general del circuito — mapa con la línea de salida/meta, longitud, curvas, zonas DRS y reglas 2026",
               "El guardado de cada sesión; nunca se bloquea",
-              "Historial de sesiones: todas tus sesiones en la lista, con estadísticas de todas ellas",
-              "Tu sesión más reciente completa: momentos clave, clasificación, historial de vueltas, trazas y repetición",
-              "Biblioteca de reglajes: todos los reglajes que has usado, en la lista",
+              "Tu última sesión completa: momentos clave, clasificación, historial de vueltas, trazas y repetición; cada sesión nueva la sustituye",
+              "Historial de sesiones: las sesiones grabadas con Jax Pro siguen en la lista, con tus estadísticas",
+              "Biblioteca de reglajes: los reglajes de las sesiones de tu iPhone, en la lista",
               "Jax: los avisos urgentes de seguridad — coche de seguridad, VSC, banderas roja, amarilla y azul, una penalización que te imponen, un coche parado delante, el tráfico al salir de boxes — además de los recordatorios del límite de velocidad en la calle de boxes, tu vuelta rápida, tu posición final y tu vuelta en la línea (número de vuelta, tiempo y, en carrera, la diferencia con el coche de delante)",
               "El cronometraje en directo y el registro de vueltas en contrarreloj",
               "Los consejos de pilotaje, las demos integradas, los ajustes, la privacidad, el soporte y la copia de seguridad en iCloud"
@@ -1549,7 +1547,7 @@ const GUIDES = {
             list: [
               "Jax, tu ingeniero de carrera completo: coches que se acercan, tráfico, neumáticos, combustible, energía, ventanas de parada, daños, clima y ritmo",
               "Muro de boxes: TIMING EN VIVO, COCHE, MAP y TRACE (con comparación de dos vueltas)",
-              "Todas tus sesiones anteriores completas: detalles, momentos clave, historial de vueltas, trazas y repetición",
+              "Cada sesión grabada con Jax Pro conservada y abierta completa: detalles, momentos clave, historial de vueltas, trazas y repetición",
               "Los valores de tus reglajes, sus comparaciones, nombres y valoraciones, allí donde aparezcan",
               "Preparar la sesión: curvas, prioridades de reglaje, neumáticos, pérdida en boxes y análisis del circuito, Mis datos, y tu plan de sesión"
             ]
@@ -1567,11 +1565,10 @@ const GUIDES = {
             p: ["Cada función bloqueada abre la pantalla de suscripción con una frase sobre lo que desbloquea, los planes y la restauración de compras (<strong>¿Ya suscrito? Restaurar</strong>). En cuanto te suscribes, vas directamente a lo que tocaste, sin reiniciar. La tarjeta Jax Pro de los ajustes muestra tu estado."]
           },
           {
-            h: "Qué conserva la versión gratuita, y durante cuánto tiempo",
+            h: "Qué conserva la versión gratuita",
             p: [
-              "Gratis nunca limita lo que se graba. Cada sesión se guarda y aparece en la lista, sean cuantas sean, y tus estadísticas las cuentan todas. Una sesión nueva pasa a ser la que puedes abrir completa; la anterior conserva su lugar en la lista. Puedes borrar una sesión en cualquier momento.",
-              "Sin Jax Pro, el detalle de una sesión (vueltas, repetición, trazas y reglajes) se conserva 32 días. Después, la sesión conserva su resultado y su resumen en tu historial y tus estadísticas, y el detalle se borra de tu iPhone. Tu sesión más reciente siempre conserva su detalle. Con Jax Pro, tú eliges cuánto tiempo se conserva todo.",
-              "Si termina una suscripción, no se borra nada durante 32 días, así que una renovación tardía no pierde nada. Después se aplica la regla de los 32 días."
+              "Gratis nunca limita lo que se graba: cada sesión se guarda, sean cuantas sean. Sin Jax Pro, JMD guarda tu última sesión, completa. Cuando se ha guardado una sesión nueva, la anterior se elimina de tu iPhone, con sus vueltas, su repetición, sus trazas y sus reglajes, y deja de contar en tus estadísticas. Si una sesión no se pudo guardar, la anterior se queda. Puedes borrar una sesión en cualquier momento.",
+              "Con Jax Pro (o su prueba gratuita), cada sesión que grabas se conserva el tiempo que quieras. Si termina una suscripción, esas sesiones no se eliminan: siguen en tu historial con la insignia Jax Pro y se vuelven a abrir cuando te suscribes. Las sesiones guardadas antes de esta regla se conservan igual. Si JMD no puede confirmar el estado de tu suscripción, no se elimina nada."
             ]
           },
           {
