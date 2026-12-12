@@ -156,7 +156,7 @@ const copy = {
     },
     home: {
       titleLines: ["Your Race Engineer.", "Your Pit Wall.", "Your Race Memory."],
-      lead: "Your phone becomes your live dashboard, or the pit wall beside your cockpit. Jax Max Delta turns live F1 telemetry into on-track assistance — and keeps a race memory of every session, using it to prepare you for the next one.",
+      lead: "Your phone becomes your live dashboard, or the pit wall beside your cockpit. Jax Max Delta turns live F1 telemetry into on-track assistance — and keeps a race memory of your sessions, using it to prepare you for the next one.",
       reelLabel: "Jax Max Delta in action",
       reelPause: "Pause the previews",
       reelPlay: "Play the previews",
@@ -167,7 +167,7 @@ const copy = {
       phases: [
         ["Before", "Prepare", "Choose the circuit and car, then study the layout, corners, tyres, setup notes and your own history there.", "#prepare"],
         ["During", "Race", "A live dashboard, Jax on the radio and a full pit wall — readable at a glance on your phone.", "#race"],
-        ["After", "Review", "Every session saved on your device: results, setups, conditions, lap traces — and a replay of how the race unfolded.", "#review"]
+        ["After", "Review", "Your sessions saved on your device: results, setups, conditions, lap traces — and a replay of how the race unfolded.", "#review"]
       ],
       prepare: {
         kicker: "Before · Prepare for Session",
@@ -366,14 +366,14 @@ const copy = {
           id: "session-history",
           phase: "After",
           title: "Session History",
-          body: "Every completed session is saved on your device. Each review is shaped by the session type, so practice, qualifying, Time Trial and races each show what matters for them.",
+          body: "Completed sessions are saved on your device: with Jax Pro, every one you record; without it, your latest, with lap detail for laps 1 to 10. Each review is shaped by the session type, so practice, qualifying, Time Trial and races each show what matters for them.",
           items: [
             "Outcome, race results and full-field classification",
             "Lap and sector times with tyres and stints",
             "Setups used during the session",
             "Weather and session conditions",
             "Highlights, penalties and race events",
-            "Career statistics across your saved sessions"
+            "Career statistics from every session you record, even after you delete one"
           ],
           note: "Not every session contains every field. JMD reconstructs what it reliably can and shows missing data as missing.",
           shots: ["sessionHistory", "raceResults"]
@@ -412,6 +412,7 @@ const copy = {
           items: [
             "Session history, traces and setups stored on your device",
             "Optional iCloud Backup of session history to your own private iCloud container",
+            "With Jax Pro, archive sessions to your own iCloud to free space on your iPhone",
             "Export your session history through the iOS share sheet",
             "Choose how long lap traces and race history are kept",
             "Delete individual sessions or all of them at any time"
@@ -530,7 +531,7 @@ const copy = {
         ["Is this only a telemetry dashboard?", "No. The live dashboard is one part. JMD also helps you prepare for a session, gives you Jax's voice calls and a full pit wall while you drive, and keeps your session history, setups, lap traces and Race Replay afterwards."],
         ["Why is there no Race Replay for some sessions?", "Race Replay is for races and sprint races that were captured in enough detail. Practice, qualifying and Time Trial sessions have their own review, focused on pace."],
         ["Where is my data stored?", "On your device. Session history, race history, lap traces and setups live in the app's private storage, and none of it is published or shared with other drivers. If iCloud is available, the app can also back up your session history, leagues and race history into your own private iCloud container, which we cannot read; lap traces stay on your device unless you archive a session there with Jax Pro. See the privacy policy for details."],
-        ["What is included with Free and Jax Pro?", "Free includes the full Dashboard, the full timing classification, Pit Wall GAME, ME and SETUP, the track overview in Prepare for Session, every session saved, your latest session in full (each new session replaces it), Jax's urgent safety calls and lap-line callouts, Racing Tips and iCloud Backup. Jax Pro adds the complete Jax race engineer, LIVE timing, Pit Wall CAR, MAP and TRACE, every session you record with it kept and open in full, as long as you choose, your setups' values and management, and personalised preparation: circuit analysis, My Data and the Session plan."],
+        ["What is included with Free and Jax Pro?", "Free includes the full Dashboard, the full timing classification, Pit Wall GAME, ME and SETUP, the track overview in Prepare for Session, every session saved, your latest session with lap detail for laps 1 to 10 (each new session replaces it), statistics over every session, Jax's urgent safety calls and lap-line callouts, Racing Tips and iCloud Backup. Jax Pro adds the complete Jax race engineer, LIVE timing, Pit Wall CAR, MAP and TRACE, every session you record with it kept and open in full, as long as you choose, your setups' values and management, and personalised preparation: circuit analysis, My Data and the Session plan."],
         ["How do the trial and subscriptions work?", "The app describes a 14-day introductory trial on its monthly and annual Jax Pro plans. Eligibility, localized prices and the exact offer shown by Apple can vary; review the Apple purchase sheet before confirming. Apple bills and renews the subscription unless it is cancelled in your Apple Account subscription settings. Purchases can be restored in JMD."],
         ["How do I cancel or request a refund?", "Manage or cancel Jax Pro in your Apple Account subscription settings. Cancellation stops future renewal but does not normally reverse an existing charge. Apple controls App Store billing and refund decisions; use Apple's purchase support for refund requests, or contact support@jaxmaxdelta.com for JMD help."],
         ["Where can I download it?", "Jax Max Delta is preparing for its App Store release. The download link will appear on this site as soon as it is available."],
@@ -585,7 +586,7 @@ const copy = {
         ["Clarity", "Short, useful calls at the right moment, and screens you can read at a glance, at speed."],
         ["Simplicity", "Your iPhone and the game's own telemetry. No PC, no extra hardware, no account to create."],
         ["Usability", "Designed for the cockpit, and for drivers who race in English, French or Spanish."],
-        ["Respect for your data", "Your racing data stays on your iPhone, and in your own iCloud if you keep backup on. We never receive it."]
+        ["Respect for your data", "Your racing data stays on your iPhone, and in your own iCloud if you keep backup on or archive sessions. We never receive it."]
       ],
       valuesNote: "These are Camilore's values too.",
       parentKicker: "Part of Camilore Inc.",
@@ -753,20 +754,21 @@ const copy = {
     terms: {
       title: "Terms of Use",
       intro: "These terms govern your use of Jax Max Delta and its Free and Jax Pro capabilities.",
-      updated: "Last updated: December 11, 2026",
+      updated: "Last updated: December 12, 2026",
       sections: [
         ["Operator and acceptance", "Jax Max Delta is a product owned and operated by <strong>Camilore Inc.</strong> Subject to completion of the applicable transfer documentation, Camilore Inc. assumed ownership and operation on October 8, 2026. By downloading or using JMD, you agree to these terms and Apple's applicable App Store terms. Your licence to the app is governed by Apple's standard Licensed Application End User License Agreement; these terms supplement it. If you do not agree, do not use the app."],
         ["Independent product and trademarks", "Jax Max Delta is an independent telemetry companion. It is not affiliated with, sponsored by or endorsed by Formula 1, FIA, EA, Codemasters, any team, Sony, Microsoft, Xbox, PlayStation, Fanatec or another referenced rights holder. Names and marks belong to their respective owners and are used only to identify compatible games, platforms or equipment."],
         ["Permitted use", "Camilore grants you a limited, personal, non-exclusive, non-transferable and revocable right to use JMD on supported devices under these terms and the App Store rules. Do not copy, resell, sublicense, reverse engineer where prohibited, interfere with security or service operation, or use JMD unlawfully. Use second-screen telemetry and audio guidance only where allowed by your event, league, platform, game and local rules."],
-        ["Free and Jax Pro", "JMD provides free capabilities and optional Jax Pro capabilities. Free includes the full Dashboard and classification, Jax's urgent safety calls and lap-line callouts, selected Pit Wall and preparation views, iCloud Backup and your latest session in full; each new session replaces the previous one. Jax Pro adds the complete Jax race engineer, deeper live views, planning, the setup library and every session recorded with it, kept as long as you choose. Features may evolve; the purchase screen controls the offer you are buying."],
+        ["Free and Jax Pro", "JMD provides free capabilities and optional Jax Pro capabilities. Free includes the full Dashboard and classification, Jax's urgent safety calls and lap-line callouts, selected Pit Wall and preparation views, iCloud Backup, your latest session with lap detail for laps 1 to 10 (each new session replaces the previous one) and statistics over every session. Jax Pro adds the complete Jax race engineer, deeper live views, planning, the setup library, every session recorded with it, kept as long as you choose, with lap detail for the session types you choose, the iCloud session archive and career performance. Features may evolve; the purchase screen controls the offer you are buying."],
         ["Subscriptions and trial", "Jax Pro is offered through monthly and annual auto-renewing App Store subscriptions. The app currently describes a 14-day introductory trial on both plans, but eligibility and the actual Apple offer may vary by account or territory. The Apple purchase sheet shows the current localized price, billing period and trial before confirmation. Do not rely on a price not displayed there."],
         ["Renewal, cancellation, restoration and refunds", "Apple charges your Apple Account and subscriptions renew automatically unless cancelled through your Apple Account subscription settings within Apple's required time. Cancellation stops future renewal and access continues as Apple specifies. Use Restore Purchases in JMD for an eligible purchase on the same Apple Account. Apple controls billing and refund decisions; request refunds through Apple. For JMD assistance, contact support@jaxmaxdelta.com."],
         ["Saved data after subscription", "Ending Jax Pro does not delete the sessions or setups recorded with it. They stay listed with their summary; opening their detail needs Jax Pro again, and renewing restores access. Sessions recorded without Jax Pro follow the Free rule: the latest is kept and each new session replaces it. Your own deletions, device storage, retention settings and platform behavior may still affect what remains."],
-        ["Telemetry, safety and results", "JMD depends on supported game packets, device and network conditions. Data may be delayed, incomplete or unavailable. Jax provides information and reminders, not professional driving, safety or strategy advice, and does not guarantee a result. You remain responsible for driving, race decisions, equipment and compliance with applicable rules. Do not interact with the app when unsafe."],
+        ["Telemetry, safety and results", "JMD depends on supported game packets, device and network conditions. Data, Jax's calls, statistics, session records and replays may be delayed, incomplete, unavailable or wrong, and are only as good as what the game sends. Jax provides information and reminders, not professional driving, safety or strategy advice, and does not guarantee a result. You alone are responsible for your driving, your race decisions and their outcomes — positions, lap times, penalties, incidents, league standings and eligibility — and for your equipment and compliance with the rules of your game, league, event and platform. Camilore is not responsible for your performance or results, or for any decision you make using JMD. JMD is for sim racing only: never use it while driving a real vehicle, and do not interact with the app when it is unsafe to do so."],
+        ["Your data and backups", "Your sessions are stored on your device and, if you use them, in your own iCloud backup and archive, which Apple provides. Devices, iCloud, the game and the app can fail, and data can be lost. Archiving a session moves its detail off your device; if your iCloud data is deleted or unavailable, that detail cannot be recovered. Keep an export of anything that matters to you. To the extent permitted by law, Camilore is not responsible for lost, deleted or corrupted data."],
         ["Intellectual property", "JMD, its software, original content, design and Jax Max Delta branding are owned by or licensed to Camilore Inc. These terms do not transfer ownership. Third-party games, platforms, data formats, names and marks remain the property of their respective owners."],
-        ["Availability and changes", "Compatibility and features depend on supported games, telemetry formats, local networks, devices, operating systems and third-party services. Camilore may maintain, change or discontinue capabilities, subject to applicable law and any App Store subscription commitments. Roadmap statements are directions, not promises or release dates."],
+        ["Availability and changes", "Compatibility and features depend on supported games, telemetry formats, local networks, devices, operating systems and third-party services. Camilore may maintain, change or discontinue capabilities, subject to applicable law and any App Store subscription commitments. Roadmap statements are directions, not promises or release dates. Apple, RevenueCat, Google Firebase, GitHub and your game's publisher provide services JMD relies on; Camilore does not control them and is not responsible for them."],
         ["Disclaimer", "To the extent permitted by law, JMD is provided “as is” and “as available,” without warranties beyond those that cannot legally be excluded. Camilore does not warrant uninterrupted or error-free operation, complete telemetry, compatibility with every setup, or any race outcome."],
-        ["Limitation of liability", "To the extent permitted by law, Camilore Inc. is not liable for indirect, incidental, special, consequential or punitive loss, lost data, lost profits or lost opportunities arising from JMD. Nothing in these terms limits liability or consumer rights that applicable law does not allow us to exclude or limit."],
+        ["Limitation of liability", "To the extent permitted by law, Camilore Inc. is not liable for indirect, incidental, special, consequential or punitive loss, lost data, lost profits or lost opportunities arising from JMD, and its total liability for any claim relating to JMD is limited to the amount you paid for Jax Pro in the twelve months before the claim. Nothing in these terms limits liability or consumer rights that applicable law does not allow us to exclude or limit."],
         ["Governing law and consumer rights", "These terms are governed by the laws of Quebec and the federal laws of Canada applicable there, without overriding mandatory consumer protections or jurisdiction rights that apply where you live. If a provision conflicts with a non-waivable right, that right prevails to the required extent."],
         ["Contact", "Questions about these terms, subscriptions or JMD support: <a href=\"mailto:support@jaxmaxdelta.com\">support@jaxmaxdelta.com</a>."]
       ]
@@ -891,7 +893,7 @@ const copy = {
     },
     home: {
       titleLines: ["Votre ingénieur de course.", "Votre mur des stands.", "Votre mémoire de course."],
-      lead: "Votre téléphone devient votre tableau de bord en direct, ou le mur des stands à côté de votre cockpit. Jax Max Delta transforme la télémétrie F1 en direct en assistance en piste — et garde la mémoire de chaque session pour mieux vous préparer à la suivante.",
+      lead: "Votre téléphone devient votre tableau de bord en direct, ou le mur des stands à côté de votre cockpit. Jax Max Delta transforme la télémétrie F1 en direct en assistance en piste — et garde la mémoire de vos sessions pour mieux vous préparer à la suivante.",
       reelLabel: "Jax Max Delta en action",
       reelPause: "Mettre les aperçus en pause",
       reelPlay: "Lire les aperçus",
@@ -902,7 +904,7 @@ const copy = {
       phases: [
         ["Avant", "Préparer", "Choisissez le circuit et la voiture, puis étudiez le tracé, les virages, les pneus, les notes de réglages et votre propre historique.", "#prepare"],
         ["Pendant", "Piloter", "Un tableau de bord en direct, Jax à la radio et un mur des stands complet — lisibles d'un coup d'œil sur votre téléphone.", "#race"],
-        ["Après", "Analyser", "Chaque session enregistrée sur votre appareil : résultats, réglages, conditions, traces de tour — et la reprise de votre course.", "#review"]
+        ["Après", "Analyser", "Vos sessions enregistrées sur votre appareil : résultats, réglages, conditions, traces de tour — et la reprise de votre course.", "#review"]
       ],
       prepare: {
         kicker: "Avant · Préparer la session",
@@ -1101,14 +1103,14 @@ const copy = {
           id: "session-history",
           phase: "Après",
           title: "Historique des sessions",
-          body: "Chaque session terminée est enregistrée sur votre appareil. Chaque analyse s'adapte au type de session : essais, qualifications, contre-la-montre et courses montrent chacun ce qui compte pour eux.",
+          body: "Les sessions terminées sont enregistrées sur votre appareil : avec Jax Pro, chacune de celles que vous enregistrez; sans Jax Pro, la dernière, avec le détail des tours 1 à 10. Chaque analyse s'adapte au type de session : essais, qualifications, contre-la-montre et courses montrent chacun ce qui compte pour eux.",
           items: [
             "Issue de la session, résultats de course et classement complet",
             "Temps au tour et par secteur, avec pneus et relais",
             "Réglages utilisés pendant la session",
             "Météo et conditions de session",
             "Faits saillants, pénalités et événements de course",
-            "Statistiques de carrière sur l'ensemble de vos sessions"
+            "Statistiques de carrière sur chaque session enregistrée, même après sa suppression"
           ],
           note: "Une session ne contient pas toujours tous les champs. JMD reconstruit ce qu'il peut de façon fiable et affiche les données manquantes comme manquantes.",
           shots: ["sessionHistory", "raceResults"]
@@ -1147,6 +1149,7 @@ const copy = {
           items: [
             "Historique des sessions, traces et réglages stockés sur votre appareil",
             "Sauvegarde iCloud facultative de l'historique des sessions dans votre propre conteneur iCloud privé",
+            "Avec Jax Pro, archivage des sessions dans votre propre iCloud pour libérer de l'espace sur votre iPhone",
             "Exportation de l'historique des sessions avec la feuille de partage iOS",
             "Choix de la durée de conservation des traces de tour et de l'historique de course",
             "Suppression d'une session ou de toutes les sessions en tout temps"
@@ -1265,7 +1268,7 @@ const copy = {
         ["Est-ce seulement un tableau de bord de télémétrie?", "Non. Le tableau de bord en direct n'en est qu'une partie. JMD vous aide aussi à préparer une session, vous offre les annonces vocales de Jax et un mur des stands complet pendant que vous pilotez, puis conserve votre historique, vos réglages, vos traces de tour et Race Replay après la session."],
         ["Pourquoi n'y a-t-il pas de Race Replay pour certaines sessions?", "Race Replay est offert pour les courses et les courses sprint captées avec assez de détails. Les essais, les qualifications et le contre-la-montre ont leur propre analyse, axée sur le rythme."],
         ["Où sont stockées mes données?", "Sur votre appareil. L'historique des sessions, l'historique de course, les traces de tour et les réglages restent dans le stockage privé de l'app, et rien n'est publié ni partagé avec d'autres pilotes. Si iCloud est disponible, l'app peut aussi sauvegarder votre historique de sessions, vos ligues et votre historique de course dans votre propre conteneur iCloud privé, que nous ne pouvons pas lire; les traces de tour restent sur votre appareil, sauf si vous y archivez une session avec Jax Pro. Consultez la politique de confidentialité pour les détails."],
-        ["Que comprennent les versions gratuite et Jax Pro?", "La version gratuite comprend le tableau de bord complet, le classement complet, les onglets GAME, ME et SETUP du mur des stands, l'aperçu du circuit dans Préparer la session, chaque session enregistrée, votre dernière session en entier (chaque nouvelle session la remplace), les alertes de sécurité urgentes de Jax et votre tour à la ligne, les conseils de course et la sauvegarde iCloud. Jax Pro ajoute l'ingénieur de course Jax complet, le chronométrage EN DIRECT, les onglets AUTO, MAP et TRACE, chaque session enregistrée avec Jax Pro conservée et ouverte en entier, aussi longtemps que vous le souhaitez, les valeurs et la gestion de vos réglages, et une préparation personnalisée : analyse du circuit, Mes données et plan de séance."],
+        ["Que comprennent les versions gratuite et Jax Pro?", "La version gratuite comprend le tableau de bord complet, le classement complet, les onglets GAME, ME et SETUP du mur des stands, l'aperçu du circuit dans Préparer la session, chaque session enregistrée, votre dernière session avec le détail des tours 1 à 10 (chaque nouvelle session la remplace), des statistiques sur toutes vos sessions, les alertes de sécurité urgentes de Jax et votre tour à la ligne, les conseils de course et la sauvegarde iCloud. Jax Pro ajoute l'ingénieur de course Jax complet, le chronométrage EN DIRECT, les onglets AUTO, MAP et TRACE, chaque session enregistrée avec Jax Pro conservée et ouverte en entier, aussi longtemps que vous le souhaitez, les valeurs et la gestion de vos réglages, et une préparation personnalisée : analyse du circuit, Mes données et plan de séance."],
         ["Comment fonctionnent l'essai et les abonnements?", "L'app décrit un essai de lancement de 14 jours pour les forfaits mensuel et annuel Jax Pro. L'admissibilité, les prix locaux et l'offre exacte affichée par Apple peuvent varier; vérifiez la feuille d'achat Apple avant de confirmer. Apple facture et renouvelle l'abonnement sauf annulation dans les réglages d'abonnements de votre compte Apple. Les achats peuvent être restaurés dans JMD."],
         ["Comment annuler ou demander un remboursement?", "Gérez ou annulez Jax Pro dans les réglages d'abonnements de votre compte Apple. L'annulation met fin au prochain renouvellement, mais n'annule normalement pas un débit existant. Apple contrôle la facturation et les remboursements de l'App Store; utilisez l'assistance aux achats Apple pour une demande de remboursement, ou écrivez à support@jaxmaxdelta.com pour obtenir de l'aide sur JMD."],
         ["Où puis-je le télécharger?", "Jax Max Delta se prépare à sa sortie sur l'App Store. Le lien de téléchargement apparaîtra sur ce site dès qu'il sera disponible."],
@@ -1320,7 +1323,7 @@ const copy = {
         ["Clarté", "Des appels courts et utiles au bon moment, et des écrans qui se lisent d'un coup d'œil, à pleine vitesse."],
         ["Simplicité", "Votre iPhone et la télémétrie du jeu. Pas de PC, pas de matériel de plus, pas de compte à créer."],
         ["Facilité d'utilisation", "Pensé pour le cockpit, et pour les pilotes qui courent en français, en anglais ou en espagnol."],
-        ["Respect de vos données", "Vos données de course restent sur votre iPhone, et dans votre propre iCloud si la sauvegarde est activée. Nous ne les recevons jamais."]
+        ["Respect de vos données", "Vos données de course restent sur votre iPhone, et dans votre propre iCloud si la sauvegarde est activée ou si vous archivez des sessions. Nous ne les recevons jamais."]
       ],
       valuesNote: "Ce sont aussi les valeurs de Camilore.",
       parentKicker: "Une marque de Camilore Inc.",
@@ -1524,7 +1527,7 @@ const copy = {
     },
     home: {
       titleLines: ["Tu ingeniero de carrera.", "Tu muro de boxes.", "Tu memoria de carrera."],
-      lead: "Tu teléfono se convierte en tu panel en vivo, o en el muro de boxes junto a tu cockpit. Jax Max Delta transforma la telemetría de F1 en vivo en asistencia en pista — y guarda la memoria de cada sesión para prepararte mejor para la siguiente.",
+      lead: "Tu teléfono se convierte en tu panel en vivo, o en el muro de boxes junto a tu cockpit. Jax Max Delta transforma la telemetría de F1 en vivo en asistencia en pista — y guarda la memoria de tus sesiones para prepararte mejor para la siguiente.",
       reelLabel: "Jax Max Delta en acción",
       reelPause: "Pausar las vistas previas",
       reelPlay: "Reproducir las vistas previas",
@@ -1535,7 +1538,7 @@ const copy = {
       phases: [
         ["Antes", "Preparar", "Elige el circuito y el coche, y estudia el trazado, las curvas, los neumáticos, las notas de reglaje y tu propio historial allí.", "#prepare"],
         ["Durante", "Competir", "Un panel en vivo, Jax por radio y un muro de boxes completo — legibles de un vistazo en tu teléfono.", "#race"],
-        ["Después", "Analizar", "Cada sesión guardada en tu dispositivo: resultados, reglajes, condiciones, trazas de vuelta — y la repetición de cómo se desarrolló la carrera.", "#review"]
+        ["Después", "Analizar", "Tus sesiones guardadas en tu dispositivo: resultados, reglajes, condiciones, trazas de vuelta — y la repetición de cómo se desarrolló la carrera.", "#review"]
       ],
       prepare: {
         kicker: "Antes · Preparar sesión",
@@ -1734,14 +1737,14 @@ const copy = {
           id: "session-history",
           phase: "Después",
           title: "Historial de sesiones",
-          body: "Cada sesión completada se guarda en tu dispositivo. Cada análisis se adapta al tipo de sesión: libres, clasificación, contrarreloj y carreras muestran lo que importa en cada caso.",
+          body: "Las sesiones completadas se guardan en tu dispositivo: con Jax Pro, todas las que grabas; sin Jax Pro, la última, con el detalle de las vueltas 1 a 10. Cada análisis se adapta al tipo de sesión: libres, clasificación, contrarreloj y carreras muestran lo que importa en cada caso.",
           items: [
             "Desenlace, resultados de carrera y clasificación completa",
             "Tiempos por vuelta y sector, con neumáticos y stints",
             "Reglajes usados durante la sesión",
             "Clima y condiciones de la sesión",
             "Momentos destacados, penalizaciones y eventos de carrera",
-            "Estadísticas de carrera deportiva de todas tus sesiones"
+            "Estadísticas de tu trayectoria con cada sesión grabada, incluso después de borrarla"
           ],
           note: "No todas las sesiones contienen todos los campos. JMD reconstruye lo que puede de forma fiable y muestra como faltantes los datos que faltan.",
           shots: ["sessionHistory", "raceResults"]
@@ -1780,6 +1783,7 @@ const copy = {
           items: [
             "Historial de sesiones, trazas y reglajes guardados en tu dispositivo",
             "Copia de seguridad opcional en iCloud del historial de sesiones, en tu propio contenedor privado",
+            "Con Jax Pro, archiva sesiones en tu propio iCloud para liberar espacio en tu iPhone",
             "Exporta tu historial de sesiones con la hoja de compartir de iOS",
             "Elige cuánto tiempo se conservan las trazas de vuelta y el historial de carrera",
             "Borra sesiones individuales o todas en cualquier momento"
@@ -1898,7 +1902,7 @@ const copy = {
         ["¿Es solo un panel de telemetría?", "No. El panel en vivo es una parte. JMD también te ayuda a preparar la sesión, te da los mensajes de voz de Jax y un muro de boxes completo mientras conduces, y guarda tu historial, reglajes, trazas de vuelta y Race Replay después."],
         ["¿Por qué algunas sesiones no tienen Race Replay?", "Race Replay es para carreras y sprints captados con suficiente detalle. Libres, clasificación y contrarreloj tienen su propio análisis centrado en el ritmo."],
         ["¿Dónde se guardan mis datos?", "En tu dispositivo. El historial de sesiones, el historial de carrera, las trazas de vuelta y los reglajes viven en el almacenamiento privado de la app, y nada se publica ni se comparte con otros pilotos. Si iCloud está disponible, la app también puede respaldar tu historial de sesiones, tus ligas y tu historial de carrera en tu propio contenedor privado de iCloud, que nosotros no podemos leer; las trazas de vuelta se quedan en tu dispositivo, salvo si archivas allí una sesión con Jax Pro. Consulta la política de privacidad para más detalles."],
-        ["¿Qué incluyen Gratis y Jax Pro?", "Gratis incluye el Panel completo, la clasificación completa, las pestañas GAME, ME y SETUP del muro de boxes, la vista general del circuito en Preparar sesión, cada sesión guardada, tu última sesión completa (cada sesión nueva la sustituye), los avisos urgentes de seguridad de Jax y tu vuelta en la línea, Consejos de carrera y la copia en iCloud. Jax Pro añade el ingeniero de carrera Jax completo, tiempos EN VIVO, las pestañas COCHE, MAP y TRACE, cada sesión grabada con Jax Pro conservada y abierta completa, el tiempo que quieras, los valores y la gestión de tus reglajes, y una preparación personalizada: análisis del circuito, Mis datos y el plan de sesión."],
+        ["¿Qué incluyen Gratis y Jax Pro?", "Gratis incluye el Panel completo, la clasificación completa, las pestañas GAME, ME y SETUP del muro de boxes, la vista general del circuito en Preparar sesión, cada sesión guardada, tu última sesión con el detalle de las vueltas 1 a 10 (cada sesión nueva la sustituye), estadísticas de todas tus sesiones, los avisos urgentes de seguridad de Jax y tu vuelta en la línea, Consejos de carrera y la copia en iCloud. Jax Pro añade el ingeniero de carrera Jax completo, tiempos EN VIVO, las pestañas COCHE, MAP y TRACE, cada sesión grabada con Jax Pro conservada y abierta completa, el tiempo que quieras, los valores y la gestión de tus reglajes, y una preparación personalizada: análisis del circuito, Mis datos y el plan de sesión."],
         ["¿Cómo funcionan la prueba y las suscripciones?", "La app describe una prueba introductoria de 14 días en los planes mensual y anual de Jax Pro. La elegibilidad, los precios locales y la oferta exacta que muestra Apple pueden variar; revisa la hoja de compra de Apple antes de confirmar. Apple factura y renueva la suscripción salvo que la canceles en los ajustes de suscripciones de tu cuenta de Apple. Puedes restaurar compras en JMD."],
         ["¿Cómo cancelo o solicito un reembolso?", "Gestiona o cancela Jax Pro en los ajustes de suscripciones de tu cuenta de Apple. La cancelación detiene la próxima renovación, pero normalmente no revierte un cobro existente. Apple controla la facturación y los reembolsos del App Store; usa el soporte de compras de Apple para solicitar un reembolso o escribe a support@jaxmaxdelta.com para obtener ayuda con JMD."],
         ["¿Dónde puedo descargarlo?", "Jax Max Delta se prepara para su lanzamiento en el App Store. El enlace de descarga aparecerá en este sitio en cuanto esté disponible."],
@@ -1953,7 +1957,7 @@ const copy = {
         ["Claridad", "Avisos cortos y útiles en el momento justo, y pantallas que se leen de un vistazo, a toda velocidad."],
         ["Sencillez", "Tu iPhone y la telemetría del propio juego. Sin PC, sin hardware adicional, sin cuenta que crear."],
         ["Facilidad de uso", "Pensado para el cockpit, y para pilotos que corren en español, inglés o francés."],
-        ["Respeto por tus datos", "Tus datos de carrera se quedan en tu iPhone, y en tu propio iCloud si mantienes activada la copia de seguridad. Nunca los recibimos."]
+        ["Respeto por tus datos", "Tus datos de carrera se quedan en tu iPhone, y en tu propio iCloud si mantienes activada la copia de seguridad o archivas sesiones. Nunca los recibimos."]
       ],
       valuesNote: "Son también los valores de Camilore.",
       parentKicker: "Parte de Camilore Inc.",
@@ -2124,7 +2128,7 @@ const BLOG_POSTS = {
         ]],
         ["That's Jax", [
           "Jax reads the telemetry the game already sends over my home network to my iPhone, mounted on the rig, and talks to me in English, French or Spanish. After the race, every session is saved on my phone with my setups, so I can see where the race was won or lost.",
-          "Your racing data stays on your iPhone, and in your own iCloud if you keep backup on. It never comes to me. Like any app, a few things do go out: purchases are handled by Apple and RevenueCat, and crash reports go to Firebase Crashlytics. The <a href=\"../privacy.html\">privacy policy</a> explains each one."
+          "Your racing data stays on your iPhone, and in your own iCloud if you keep backup on or archive sessions. It never comes to me. Like any app, a few things do go out: purchases are handled by Apple and RevenueCat, and crash reports go to Firebase Crashlytics. The <a href=\"../privacy.html\">privacy policy</a> explains each one."
         ]],
         ["Tested in real races", [
           "I race every week in a league on Xbox. We meet on Discord to have fun and race, and I'm always in the cockpit: no chase cam, no T-cam. It's the closest thing to sitting in the car.",
@@ -2180,7 +2184,7 @@ const BLOG_POSTS = {
         ]],
         ["Voici Jax", [
           "Jax lit la télémétrie que le jeu envoie déjà sur mon réseau à la maison vers mon iPhone, fixé au simulateur, et me parle en français, en anglais ou en espagnol. Après la course, chaque session est enregistrée sur mon téléphone avec mes réglages, pour que je voie où la course s'est gagnée ou perdue.",
-          "Vos données de course restent sur votre iPhone, et dans votre propre iCloud si la sauvegarde est activée. Elles ne me parviennent jamais. Comme pour toute app, quelques éléments sortent quand même : les achats passent par Apple et RevenueCat, et les rapports de plantage vont à Firebase Crashlytics. La <a href=\"../privacy.html\">politique de confidentialité</a> explique chacun d'eux."
+          "Vos données de course restent sur votre iPhone, et dans votre propre iCloud si la sauvegarde est activée ou si vous archivez des sessions. Elles ne me parviennent jamais. Comme pour toute app, quelques éléments sortent quand même : les achats passent par Apple et RevenueCat, et les rapports de plantage vont à Firebase Crashlytics. La <a href=\"../privacy.html\">politique de confidentialité</a> explique chacun d'eux."
         ]],
         ["Testé en vraies courses", [
           "Je cours chaque semaine dans une ligue sur Xbox. On se retrouve sur Discord pour avoir du plaisir et courir, et je suis toujours en cockpit : pas de vue poursuite, pas de T-cam. C'est ce qui se rapproche le plus d'être assis dans la voiture.",
@@ -2236,7 +2240,7 @@ const BLOG_POSTS = {
         ]],
         ["Así nació Jax", [
           "Jax lee la telemetría que el juego ya envía por la red de mi casa a mi iPhone, montado en el simulador, y me habla en español, inglés o francés. Después de la carrera, cada sesión queda guardada en mi teléfono con mis reglajes, para ver dónde se ganó o se perdió la carrera.",
-          "Tus datos de carrera se quedan en tu iPhone, y en tu propio iCloud si mantienes activada la copia de seguridad. Nunca me llegan. Como en cualquier app, algunas cosas sí salen: las compras las gestionan Apple y RevenueCat, y los informes de fallos van a Firebase Crashlytics. La <a href=\"../privacy.html\">política de privacidad</a> explica cada caso."
+          "Tus datos de carrera se quedan en tu iPhone, y en tu propio iCloud si mantienes activada la copia de seguridad o archivas sesiones. Nunca me llegan. Como en cualquier app, algunas cosas sí salen: las compras las gestionan Apple y RevenueCat, y los informes de fallos van a Firebase Crashlytics. La <a href=\"../privacy.html\">política de privacidad</a> explica cada caso."
         ]],
         ["Probado en carreras reales", [
           "Corro cada semana en una liga en Xbox. Nos juntamos en Discord para divertirnos y competir, y siempre voy en vista cockpit: sin cámara de persecución, sin T-cam. Es lo más parecido a estar sentado en el coche.",
@@ -2288,14 +2292,14 @@ function cloneLocalizedLegal(lang, source) {
     return {
       title: "Conditions d'utilisation",
       intro: "Ces conditions régissent votre utilisation de Jax Max Delta et de ses fonctions gratuites et Jax Pro.",
-      updated: "Dernière mise à jour : 11 décembre 2026",
+      updated: "Dernière mise à jour : 12 décembre 2026",
       sections: termsSections("fr")
     };
   }
   return {
     title: "Términos de uso",
     intro: "Estos términos rigen el uso de Jax Max Delta y sus funciones Gratis y Jax Pro.",
-    updated: "Última actualización: 11 de diciembre de 2026",
+    updated: "Última actualización: 12 de diciembre de 2026",
     sections: termsSections("es")
   };
 }
@@ -2446,15 +2450,16 @@ function termsSections(lang) {
     ["Exploitant et acceptation", "Jax Max Delta est un produit détenu et exploité par <strong>Camilore Inc.</strong> Sous réserve de la signature des documents de transfert applicables, Camilore Inc. en a assumé la propriété et l'exploitation le 8 octobre 2026. En téléchargeant ou en utilisant JMD, vous acceptez ces conditions et les conditions applicables de l'App Store. Votre licence d'utilisation de l'app est régie par le contrat de licence d'utilisateur final standard d'Apple (Licensed Application End User License Agreement); ces conditions le complètent."],
     ["Produit indépendant et marques", "Jax Max Delta est un compagnon de télémétrie indépendant. Il n'est ni affilié, ni commandité, ni approuvé par Formula 1, la FIA, EA, Codemasters, une écurie ou tout autre titulaire de droits mentionné. Les noms et marques appartiennent à leurs propriétaires respectifs."],
     ["Utilisation permise", "Camilore vous accorde un droit limité, personnel, non exclusif, non transférable et révocable d'utiliser JMD sur des appareils compatibles. N'utilisez pas l'app illégalement, n'en contournez pas la sécurité et respectez les règles de votre ligue, événement, plateforme et jeu."],
-    ["Version gratuite et Jax Pro", "La version gratuite comprend le tableau de bord et le classement complets, les alertes de sécurité urgentes de Jax et votre tour à la ligne, certaines vues du mur des stands et de préparation, la sauvegarde iCloud et votre dernière session en entier; chaque nouvelle session remplace la précédente. Jax Pro ajoute l'ingénieur de course Jax complet, des vues en direct, la planification, la bibliothèque de réglages et chaque session enregistrée avec Jax Pro, conservée aussi longtemps que vous le souhaitez. L'écran d'achat décrit l'offre achetée."],
+    ["Version gratuite et Jax Pro", "La version gratuite comprend le tableau de bord et le classement complets, les alertes de sécurité urgentes de Jax et votre tour à la ligne, certaines vues du mur des stands et de préparation, la sauvegarde iCloud, votre dernière session avec le détail des tours 1 à 10 (chaque nouvelle session remplace la précédente) et des statistiques sur toutes vos sessions. Jax Pro ajoute l'ingénieur de course Jax complet, des vues en direct, la planification, la bibliothèque de réglages, chaque session enregistrée avec Jax Pro, conservée aussi longtemps que vous le souhaitez, avec le détail des tours pour les types de session que vous choisissez, l'archive iCloud des sessions et les performances de carrière. L'écran d'achat décrit l'offre achetée."],
     ["Abonnements et essai", "Jax Pro est offert par abonnements mensuel et annuel à renouvellement automatique. L'app décrit actuellement un essai de lancement de 14 jours pour les deux forfaits; l'admissibilité et l'offre réelle peuvent varier. La feuille d'achat Apple affiche le prix local, la période et l'essai avant confirmation."],
     ["Renouvellement, annulation, restauration et remboursements", "Apple facture votre compte et renouvelle l'abonnement sauf annulation dans les réglages d'abonnements de votre compte Apple. Utilisez Restaurer les achats dans JMD pour un achat admissible. Apple contrôle la facturation et les remboursements. Pour l'aide JMD : support@jaxmaxdelta.com."],
     ["Données après l'abonnement", "La fin de Jax Pro ne supprime pas les sessions ni les réglages enregistrés avec Jax Pro. Ils restent listés avec leur résumé; ouvrir leur détail demande de nouveau Jax Pro, et le renouvellement en rétablit l'accès. Les sessions enregistrées sans Jax Pro suivent la règle gratuite : la dernière est conservée et chaque nouvelle session la remplace."],
-    ["Télémétrie, sécurité et résultats", "JMD dépend des paquets du jeu, de l'appareil et du réseau. Les données peuvent être retardées, incomplètes ou absentes. Jax fournit des renseignements et rappels, sans garantir un résultat. Vous restez responsable de la conduite et de vos décisions. N'interagissez pas avec l'app lorsque cela est dangereux."],
+    ["Télémétrie, sécurité et résultats", "JMD dépend des paquets du jeu, de l'appareil et du réseau. Les données, les messages de Jax, les statistiques, les fiches de session et les replays peuvent être retardés, incomplets, absents ou erronés, et ne valent que ce que le jeu envoie. Jax fournit des renseignements et des rappels, et non des conseils professionnels de pilotage, de sécurité ou de stratégie, et ne garantit aucun résultat. Vous êtes seul responsable de votre pilotage, de vos décisions de course et de leurs conséquences — positions, temps au tour, pénalités, incidents, classements de ligue et admissibilité — ainsi que de votre équipement et du respect des règles de votre jeu, ligue, événement et plateforme. Camilore n'est pas responsable de vos performances ni de vos résultats, ni d'aucune décision prise à l'aide de JMD. JMD sert uniquement à la course virtuelle : ne l'utilisez jamais en conduisant un vrai véhicule, et n'interagissez pas avec l'app lorsque cela est dangereux."],
+    ["Vos données et sauvegardes", "Vos sessions sont stockées sur votre appareil et, si vous les utilisez, dans votre propre sauvegarde et archive iCloud, fournies par Apple. Les appareils, iCloud, le jeu et l'app peuvent faire défaut, et des données peuvent être perdues. Archiver une session retire son détail de votre appareil; si vos données iCloud sont supprimées ou indisponibles, ce détail ne peut pas être récupéré. Conservez une exportation de ce qui compte pour vous. Dans la mesure permise par la loi, Camilore n'est pas responsable des données perdues, supprimées ou corrompues."],
     ["Propriété intellectuelle", "JMD, son logiciel, son contenu original, sa conception et la marque Jax Max Delta appartiennent à Camilore Inc. ou lui sont concédés sous licence. Les jeux, plateformes, formats, noms et marques de tiers restent la propriété de leurs titulaires."],
-    ["Disponibilité et changements", "La compatibilité dépend des jeux, formats de télémétrie, réseaux, appareils, systèmes et services tiers. Camilore peut maintenir, modifier ou retirer des fonctions sous réserve du droit applicable. La feuille de route n'est pas une promesse de livraison."],
+    ["Disponibilité et changements", "La compatibilité dépend des jeux, formats de télémétrie, réseaux, appareils, systèmes et services tiers. Camilore peut maintenir, modifier ou retirer des fonctions sous réserve du droit applicable. La feuille de route n'est pas une promesse de livraison. Apple, RevenueCat, Google Firebase, GitHub et l'éditeur de votre jeu fournissent des services dont JMD dépend; Camilore ne les contrôle pas et n'en est pas responsable."],
     ["Exclusion de garanties", "Dans la mesure permise par la loi, JMD est fourni « tel quel » et « selon disponibilité », sans garanties autres que celles qui ne peuvent être exclues. Camilore ne garantit pas un fonctionnement ininterrompu, une télémétrie complète ni un résultat de course."],
-    ["Limitation de responsabilité", "Dans la mesure permise par la loi, Camilore Inc. n'est pas responsable des pertes indirectes, accessoires, spéciales ou consécutives, ni des pertes de données, profits ou occasions. Rien ne limite les droits du consommateur ou une responsabilité que la loi interdit d'exclure."],
+    ["Limitation de responsabilité", "Dans la mesure permise par la loi, Camilore Inc. n'est pas responsable des pertes indirectes, accessoires, spéciales ou consécutives, ni des pertes de données, profits ou occasions, et sa responsabilité totale pour toute réclamation liée à JMD se limite au montant que vous avez payé pour Jax Pro au cours des douze mois précédant la réclamation. Rien ne limite les droits du consommateur ou une responsabilité que la loi interdit d'exclure."],
     ["Droit applicable et droits du consommateur", "Ces conditions sont régies par les lois du Québec et les lois fédérales du Canada qui s'y appliquent, sans écarter les protections obligatoires dont vous bénéficiez là où vous vivez."],
     ["Contact", "Questions sur ces conditions, les abonnements ou JMD : <a href=\"mailto:support@jaxmaxdelta.com\">support@jaxmaxdelta.com</a>."]
   ];
@@ -2462,15 +2467,16 @@ function termsSections(lang) {
     ["Operador y aceptación", "Jax Max Delta es un producto propiedad de <strong>Camilore Inc.</strong> y operado por esta empresa. Sujeto a la firma de la documentación de transferencia aplicable, Camilore Inc. asumió la propiedad y operación el 8 de octubre de 2026. Al descargar o usar JMD, aceptas estos términos y los términos aplicables del App Store. Tu licencia de uso de la app se rige por el contrato de licencia de usuario final estándar de Apple (Licensed Application End User License Agreement); estos términos lo complementan."],
     ["Producto independiente y marcas", "Jax Max Delta es un compañero de telemetría independiente. No está afiliado, patrocinado ni respaldado por Formula 1, FIA, EA, Codemasters, ningún equipo ni otro titular de derechos mencionado. Los nombres y marcas pertenecen a sus respectivos propietarios."],
     ["Uso permitido", "Camilore te concede un derecho limitado, personal, no exclusivo, intransferible y revocable para usar JMD en dispositivos compatibles. No uses la app ilegalmente ni eludas su seguridad, y respeta las reglas de tu liga, evento, plataforma y juego."],
-    ["Gratis y Jax Pro", "Gratis incluye el Panel y la clasificación completos, los avisos urgentes de seguridad de Jax y tu vuelta en la línea, algunas vistas del muro de boxes y de preparación, copia en iCloud y tu última sesión completa; cada sesión nueva sustituye a la anterior. Jax Pro añade el ingeniero de carrera Jax completo, vistas en vivo, planificación, la biblioteca de reglajes y cada sesión grabada con Jax Pro, conservada el tiempo que quieras. La pantalla de compra describe la oferta que compras."],
+    ["Gratis y Jax Pro", "Gratis incluye el Panel y la clasificación completos, los avisos urgentes de seguridad de Jax y tu vuelta en la línea, algunas vistas del muro de boxes y de preparación, copia en iCloud, tu última sesión con el detalle de las vueltas 1 a 10 (cada sesión nueva sustituye a la anterior) y estadísticas de todas tus sesiones. Jax Pro añade el ingeniero de carrera Jax completo, vistas en vivo, planificación, la biblioteca de reglajes, cada sesión grabada con Jax Pro, conservada el tiempo que quieras, con el detalle de las vueltas para los tipos de sesión que elijas, el archivo de sesiones en iCloud y el rendimiento de tu trayectoria. La pantalla de compra describe la oferta que compras."],
     ["Suscripciones y prueba", "Jax Pro se ofrece mediante suscripciones mensuales y anuales con renovación automática. La app describe actualmente una prueba introductoria de 14 días en ambos planes; la elegibilidad y la oferta real pueden variar. La hoja de compra de Apple muestra el precio local, periodo y prueba antes de confirmar."],
     ["Renovación, cancelación, restauración y reembolsos", "Apple cobra a tu cuenta y renueva la suscripción salvo que la canceles en los ajustes de suscripciones de tu cuenta de Apple. Usa Restaurar compras en JMD para una compra elegible. Apple controla la facturación y los reembolsos. Para ayuda con JMD: support@jaxmaxdelta.com."],
     ["Datos después de la suscripción", "Terminar Jax Pro no elimina las sesiones ni los reglajes grabados con Jax Pro. Siguen en la lista con su resumen; abrir su detalle requiere Jax Pro de nuevo, y renovar restaura el acceso. Las sesiones grabadas sin Jax Pro siguen la regla gratuita: se conserva la última y cada sesión nueva la sustituye."],
-    ["Telemetría, seguridad y resultados", "JMD depende de los paquetes del juego, el dispositivo y la red. Los datos pueden llegar tarde, incompletos o no estar disponibles. Jax da información y recordatorios, sin garantizar un resultado. Tú eres responsable de la conducción y tus decisiones. No interactúes con la app cuando sea peligroso."],
+    ["Telemetría, seguridad y resultados", "JMD depende de los paquetes del juego, el dispositivo y la red. Los datos, los mensajes de Jax, las estadísticas, los registros de sesión y las repeticiones pueden llegar tarde o estar incompletos, no disponibles o equivocados, y solo valen lo que envía el juego. Jax da información y recordatorios, no consejos profesionales de pilotaje, seguridad o estrategia, y no garantiza ningún resultado. Solo tú eres responsable de tu pilotaje, tus decisiones de carrera y sus consecuencias — posiciones, tiempos por vuelta, sanciones, incidentes, clasificaciones de liga y elegibilidad —, así como de tu equipo y del cumplimiento de las reglas de tu juego, liga, evento y plataforma. Camilore no es responsable de tu rendimiento ni de tus resultados, ni de ninguna decisión que tomes usando JMD. JMD es solo para carreras virtuales: nunca lo uses mientras conduces un vehículo real, y no interactúes con la app cuando sea peligroso."],
+    ["Tus datos y copias de seguridad", "Tus sesiones se guardan en tu dispositivo y, si los usas, en tu propia copia y archivo de iCloud, que proporciona Apple. Los dispositivos, iCloud, el juego y la app pueden fallar, y se pueden perder datos. Archivar una sesión saca su detalle de tu dispositivo; si tus datos de iCloud se borran o no están disponibles, ese detalle no se puede recuperar. Guarda una exportación de lo que te importe. En la medida permitida por la ley, Camilore no es responsable de datos perdidos, borrados o dañados."],
     ["Propiedad intelectual", "JMD, su software, contenido original, diseño y la marca Jax Max Delta pertenecen a Camilore Inc. o se usan bajo licencia. Los juegos, plataformas, formatos, nombres y marcas de terceros siguen perteneciendo a sus respectivos titulares."],
-    ["Disponibilidad y cambios", "La compatibilidad depende de juegos, formatos de telemetría, redes, dispositivos, sistemas y servicios de terceros. Camilore puede mantener, cambiar o retirar funciones, sujeto a la ley aplicable. La hoja de ruta no es una promesa de lanzamiento."],
+    ["Disponibilidad y cambios", "La compatibilidad depende de juegos, formatos de telemetría, redes, dispositivos, sistemas y servicios de terceros. Camilore puede mantener, cambiar o retirar funciones, sujeto a la ley aplicable. La hoja de ruta no es una promesa de lanzamiento. Apple, RevenueCat, Google Firebase, GitHub y el editor de tu juego prestan servicios de los que depende JMD; Camilore no los controla y no es responsable de ellos."],
     ["Exclusión de garantías", "En la medida permitida por la ley, JMD se ofrece «tal cual» y «según disponibilidad», sin garantías adicionales a las que no puedan excluirse. Camilore no garantiza funcionamiento ininterrumpido, telemetría completa ni ningún resultado de carrera."],
-    ["Limitación de responsabilidad", "En la medida permitida por la ley, Camilore Inc. no responde por pérdidas indirectas, incidentales, especiales o consecuentes, ni por datos, beneficios u oportunidades perdidos. Nada limita derechos del consumidor o responsabilidades que la ley no permita excluir."],
+    ["Limitación de responsabilidad", "En la medida permitida por la ley, Camilore Inc. no responde por pérdidas indirectas, incidentales, especiales o consecuentes, ni por datos, beneficios u oportunidades perdidos, y su responsabilidad total por cualquier reclamación relacionada con JMD se limita al importe que pagaste por Jax Pro en los doce meses anteriores a la reclamación. Nada limita derechos del consumidor o responsabilidades que la ley no permita excluir."],
     ["Ley aplicable y derechos del consumidor", "Estos términos se rigen por las leyes de Quebec y las leyes federales de Canadá aplicables allí, sin desplazar las protecciones obligatorias que correspondan donde vives."],
     ["Contacto", "Preguntas sobre estos términos, suscripciones o JMD: <a href=\"mailto:support@jaxmaxdelta.com\">support@jaxmaxdelta.com</a>."]
   ];
