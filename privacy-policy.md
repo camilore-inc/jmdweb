@@ -2,7 +2,7 @@
 
 **Original effective date:** August 17, 2026
 
-**Last updated:** December 11, 2026
+**Last updated:** December 12, 2026
 
 Jax Max Delta ("the app") is a product owned and operated by Camilore Inc.
 ("Camilore", "we", "us"). Subject to completion of the applicable transfer
@@ -20,10 +20,10 @@ not to be survived.
 - We do not sell or rent your data, and we do not use it for advertising. Limited
   third-party processing is described below.
 - Information leaves your device only through **crash diagnostics**, **purchase and
-  subscription processing**, support messages or exports you initiate, and — only if
-  your device has iCloud available and iCloud Backup is on — a **backup of your session
-  history and race history in your own private iCloud container**, which Camilore
-  cannot read. Checking for new Racing Tips contacts GitHub but sends nothing about
+  subscription processing**, support messages or exports you initiate, and your own
+  private iCloud container, which Camilore cannot read: a **backup of your session
+  history and race history**, only if your device has iCloud available and iCloud
+  Backup is on, and, with Jax Pro, the **sessions you archive** there (see 4.3). Checking for new Racing Tips contacts GitHub but sends nothing about
   you (see 4.6).
 - You can delete the data on your device at any time from inside the app, or by deleting
   the app. iCloud backups are removed separately (see 4.3).
@@ -50,6 +50,10 @@ The following stay in the app's private storage on your device:
   race events, as broadcast by the game);
 - lap traces (throttle, brake, steering, speed, gear, ERS, DRS samples);
 - car setups captured from your sessions, and your ratings of them;
+- your activity history: one short record per session (date and time, game, track, car
+  class, session type, laps completed, best lap, result, grid and finishing positions,
+  and the weather the game reported during the session), from which your statistics
+  are computed;
 - your app preferences: connection host and port, game selection, language, units,
   the optional name you ask Jax to use, Jax voice and audio-guidance settings,
   and the data-retention setting.
@@ -59,6 +63,15 @@ You control how long the heavier data — lap traces and race history — is kep
 months, or 1 week). Choosing a shorter period asks before anything is deleted. Session
 results, laps and positions are not affected by that setting. You can delete individual
 sessions or all of them at any time.
+
+Without a Jax Pro subscription, lap detail (lap and sector times, events, lap traces and
+race history) is saved for laps 1 to 10 of each session; its result, best lap,
+positions, classification and setups are saved in full. With Jax Pro you choose which
+session types save lap detail in **Settings → SETUP → Recording & Storage**.
+
+Your activity history stays when a session is deleted, replaced or archived, so your
+statistics keep counting it, until you erase it in **Settings → SETUP → Export & Import
+→ Erase activity history**.
 
 ## 4. What leaves your device
 
@@ -92,13 +105,14 @@ iCloud Backup is on by default; you can turn it off in **Settings → SETUP → 
 Tracking & iCloud Backup**. This is a real, shipped feature and this policy states it
 plainly.
 
-- The backup contains your session records, leagues and the race history used for
-  Race Replay (one file per race). It does **not** contain lap traces (your throttle,
-  brake and steering samples), which remain only on the device that captured them.
+- The backup contains your session records, leagues, activity history and the race
+  history used for Race Replay (one file per race). It does **not** contain lap traces
+  (your throttle, brake and steering samples), which remain only on the device that
+  captured them unless you archive the session.
 - The race history in iCloud mirrors your device. When a session's race history is
   deleted on the device — by you, or by the "Keep race data for" setting — its copy is
-  removed from iCloud at the next backup. Session records remain in the dated backup
-  copies until those copies are replaced.
+  removed from iCloud at the next backup, except for archived sessions. Session records
+  remain in the dated backup copies until those copies are replaced.
 - The container belongs to your Apple Account. Apple provides the storage. **We have no
   access to it** — we cannot read, list or recover your backups.
 - The app keeps the most recent backup plus up to five dated copies, and prunes older
@@ -106,17 +120,32 @@ plainly.
 - Before restoring, the app writes a local safety copy on your device so a restore can
   be undone.
 - Restoring never overwrites a session already on the device.
-- To remove these backups, delete the app's data from iCloud in iOS Settings. Deleting
-  the app removes the data stored on the device; it is not the way to remove the iCloud
-  backups.
+- To remove these backups, delete the app's data from iCloud in iOS Settings; this also
+  deletes your archived sessions' detail, which can then no longer be downloaded.
+  Deleting the app removes the data stored on the device; it is not the way to remove
+  the iCloud backups.
+
+**Session archive (Jax Pro).** You can archive a session to the same container, by hand
+or with **Automatic archiving** (off unless you turn it on, in **Settings → SETUP →
+Recording & Storage**); this needs iCloud to be available, not iCloud Backup.
+
+- The archive holds the session's laps, events, lap trace and race history, with
+  checksums.
+- The app removes that detail from your device only after iCloud reports the copy
+  uploaded and the app has read it back and checked it. The session's summary, result
+  and setups stay on your device, and you can download the detail again.
+- An archive belongs to the iCloud account that wrote it.
+- Deleting the session in the app deletes its archive; neither the backup's pruning nor
+  "Keep race data for" removes it.
 
 Apple's handling of iCloud data is governed by Apple's privacy policy.
 
 ### 4.4 Exports you initiate
 
-In **Settings → SETUP → Export & Import** you can export your session history, leagues
-and race history to a single file and share it through the iOS share sheet (Files,
-AirDrop, Messages, and so on). Lap traces are not included. This happens only when you
+In **Settings → SETUP → Export & Import** you can export your session history, leagues,
+race history and activity history to a single file and share it through the iOS share
+sheet (Files, AirDrop, Messages, and so on). Lap traces are not included, and neither is
+the detail of a session archived in iCloud. This happens only when you
 ask for it, the file goes wherever you send it, and it does not pass through us. You can
 import such a file on any device; importing never overwrites a session already there.
 
@@ -174,6 +203,10 @@ decision-making that produces legal effects.
 - iCloud backups are kept in your own container until you delete them; the app itself
   keeps the latest plus five dated copies, and removes the race history of sessions no
   longer on your device.
+- Archived sessions stay in your iCloud container until you delete them in the app or
+  delete the app's data from iCloud.
+- Your activity history is kept until you erase it in the app, even for sessions you
+  have deleted.
 - Crash reports are retained by Firebase according to Google's published Crashlytics
   retention periods.
 - Purchase records are retained by Apple and RevenueCat under their own policies.
