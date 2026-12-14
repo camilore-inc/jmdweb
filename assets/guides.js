@@ -19,7 +19,7 @@ const GUIDE_ORDER = [
   "dashboard",
   "pit-wall",
   "traces",
-  "prepare-for-session",
+  "review-track",
   "session-history",
   "leagues-and-seasons",
   "setups",
@@ -244,44 +244,50 @@ const GUIDES = {
         related: ["pit-wall", "session-history", "dashboard"]
       },
 
-      "prepare-for-session": {
-        title: "Prepare for Session",
-        summary: "Learn the circuit with About, then build a plan for practice, qualifying or the race with Session.",
+      "review-track": {
+        title: "Review Track",
+        summary: "Study any circuit's map and zones for free. With Jax Pro, review its corners, your setups and races there, and the suggested setups and strategies.",
         sections: [
           {
             h: "Choose the game, circuit and car",
             p: [
-              "Open <strong>Prepare for Session</strong> from the Home screen and tap the circuit at the top. Pick the game first (F1 26, F1 25 or F1 24), then a circuit from that game. The list is alphabetical and searchable, and also finds other names such as “Spielberg” or “COTA”. A small book icon marks the circuits that have a full circuit reference. The car selector only offers supported game and formula combinations.",
-              "JMD remembers your choice for next time. As you scroll, the selectors shrink into one line that you can still tap."
+              "Open <strong>Review Track</strong> from the Home screen and tap the circuit at the top. Pick the game first (F1 26, F1 25 or F1 24), then a circuit from that game. The list is alphabetical and searchable, and also finds other names such as “Spielberg” or “COTA”. The car selector only offers supported game and formula combinations: earlier F1 cars, 2026-regulation F1 cars and F2.",
+              "JMD remembers your choice for next time. While the game is running, JMD shows the circuit and car it is reporting instead, with one tap back to your own choice."
             ]
           },
           {
-            h: "About: learn the circuit",
-            p: ["<strong>About</strong> is the default view. Its sections open and close independently:"],
-            list: [
-              "<strong>Overview</strong>: the circuit map with numbered corners, the key facts and, for 2026 cars, the Straight Mode and Overtake zones.",
-              "<strong>Corners to prepare</strong>: the corners that matter most.",
-              "<strong>Setup considerations</strong>: what to think about, with a link to your setups for this track.",
-              "<strong>Tyres</strong>: what to expect from the tyres here.",
-              "<strong>My Data</strong>: what your own sessions at this circuit tell you."
-            ]
+            h: "The map comes first, free",
+            p: [
+              "The circuit map opens the screen, with its length and numbered corners. For F1 24 and F1 25 cars it draws the DRS zones; for 2026 cars, the Straight Mode zones and Overtake points the FIA published, never DRS. A legend names exactly what is drawn.",
+              "The zones are the published real-world layout: JMD has not confirmed each one in the game, which can differ. Where a circuit's 2026 information isn't published yet, or a zone doesn't apply, JMD says so instead of drawing one."
+            ],
+            shot: "prepare"
           },
           {
             h: "Explore the map",
-            p: ["Tap the map to open the full-screen viewer. Pinch to zoom (up to 6×), drag to pan, rotate with two fingers, and double tap to reset. The map can't get lost off screen, whatever you do."]
+            p: ["Tap the expand control to open the full-screen viewer. Pinch to zoom (up to 6×), drag to pan, rotate with two fingers or the rotate button, and double tap to reset. The map can't get lost off screen, whatever you do."]
           },
           {
-            h: "Session: build your plan",
+            h: "Four Jax Pro sections",
+            p: ["Under the map, four sections open and close independently:"],
+            list: [
+              "<strong>Corners</strong>: corner-by-corner notes, then what the circuit asks of the car — engineering facts, takeaways, its character and comparable circuits.",
+              "<strong>Setups</strong>: the setups you used here with this game and car, each with its session, date, rating and conditions and a link to the session; a suggested starting point from the JMD team where one has been published, compared with your latest; and what the circuit asks of a setup.",
+              "<strong>Fuel &amp; Tyres</strong>: choose a 25%, 35% or 50% race and dry, wet or mixed conditions. Your last comparable race — set by set, its stops, what was recorded during it and how it ended — sits beside a suggested strategy where one exists. Then pit loss, pit-lane risk and the tyre profile.",
+              "<strong>My Data</strong>: every session you recorded at this circuit, labelled this game and car, game or car unknown, or other game or car. Tap one to open it."
+            ]
+          },
+          {
+            h: "What Review Track doesn't do",
             p: [
-              "Switch to <strong>Session</strong> and tell JMD what you're about to do: the occasion (a race weekend, a rehearsal, a standalone session or Time Trial), the session, your intent (compete, rehearse, or learn and test) and, where it applies, the length.",
-              "JMD builds a structured plan: <strong>YOUR PLAN</strong> lists the steps in order, and <strong>WHERE TO FOCUS</strong> follows."
-            ],
-            shot: "prepare"
+              "It doesn't plan or optimise your race. A suggestion is a starting point for the settings it states, shown only for the exact game, car, circuit, conditions and distance it was made for — a dry suggestion is never shown for a wet race. Suggestions are being added circuit by circuit; where there's none yet, JMD says so rather than filling one in.",
+              "Practice, qualifying and Time Trial are not race strategies, so they never appear as one. Fuel use isn't recorded lap by lap, so your history doesn't show it."
+            ]
           }
         ],
         access: {
-          free: ["About: the track overview — map, length, corners, DRS zones and 2026 rules", "The full-screen map viewer", "My Data: how many of your sessions JMD holds for the circuit"],
-          pro: ["About: corners to prepare, setup considerations, tyres, pit loss and circuit analysis", "Session: your full preparation plan", "My Data: what your own sessions at this circuit tell you"]
+          free: ["The circuit map: length, numbered corners, DRS or 2026 zones with their legend", "The full-screen map viewer, with zoom, pan and rotate"],
+          pro: ["Corners: corner-by-corner notes and circuit analysis", "Setups: yours beside a suggested starting point", "Fuel & Tyres: your last comparable race beside a suggested strategy", "My Data: every session you recorded here, one tap from its review"]
         },
         related: ["setups", "session-history", "racing-tips"]
       },
@@ -384,7 +390,7 @@ const GUIDES = {
         sections: [
           {
             h: "Captured for you",
-            p: ["You never type a setup in. JMD records the setup you drive in each session and builds your setup library from them. Open it from the Home screen with <strong>View Setups</strong>, from the Pit Wall's SETUP tab, or from Prepare for Session's setup section."],
+            p: ["You never type a setup in. JMD records the setup you drive in each session and builds your setup library from them. Open it from the Home screen with <strong>View Setups</strong>, from the Pit Wall's SETUP tab, or from the Setups section of Review Track."],
             shot: "setupLibrary"
           },
           {
@@ -410,7 +416,7 @@ const GUIDES = {
           free: ["The setups of the sessions on your iPhone, listed by game, then by track, name, rating and session", "Every new setup captured with its session"],
           pro: ["Opening a setup's values, comparing, renaming, rating and camera notes", "The setups of every session recorded with Jax Pro, kept as long as you choose"]
         },
-        related: ["session-history", "prepare-for-session", "pit-wall"]
+        related: ["session-history", "review-track", "pit-wall"]
       },
 
       "racing-tips": {
@@ -447,7 +453,7 @@ const GUIDES = {
           }
         ],
         allFree: true,
-        related: ["prepare-for-session", "dashboard", "jax"]
+        related: ["review-track", "dashboard", "jax"]
       },
 
       jax: {
@@ -498,7 +504,7 @@ const GUIDES = {
             list: [
               "The whole Dashboard, including its full-screen live trace",
               "Pit Wall: the full TIMING CLASSIFICATION for every driver, GAME, ME, and SETUP with your setups by name",
-              "Prepare for Session → About: the track overview — map with the start/finish line, length, corners, DRS zones and 2026 rules",
+              "Review Track: the circuit map with the start/finish line, length, numbered corners, DRS or 2026 zones with their legend, and the full-screen viewer",
               "Saving every session; saving is never blocked",
               "Your latest session: its result and summary in full, and its highlights, lap histories, traces and replay for laps 1 to 10; each new session replaces it",
               "Session History: sessions recorded with Jax Pro stay listed, with your statistics",
@@ -518,7 +524,7 @@ const GUIDES = {
               "Your iCloud session archive, by hand or automatically, to free space on your iPhone",
               "Career performance: average start and finish, weather, and where your sessions are",
               "Your setups' values, comparisons, names and ratings, wherever they appear",
-              "Prepare for Session: corners, setup priorities, tyres, pit loss and circuit analysis, My Data, and your session plan"
+              "Review Track: corners and circuit analysis, your setups beside a suggested starting point, fuel & tyre history beside a suggested strategy, and My Data"
             ]
           },
           {
@@ -545,7 +551,7 @@ const GUIDES = {
             p: ["The built-in demos (Settings → SUPPORT → Explore JMD Demos) show every Jax Pro view and the complete race engineer with sample data, so you can see what you'd get before deciding. A demo never grants or records a subscription."]
           }
         ],
-        related: ["pit-wall", "session-history", "prepare-for-session"]
+        related: ["pit-wall", "session-history", "review-track"]
       }
     }
   },
@@ -764,44 +770,50 @@ const GUIDES = {
         related: ["pit-wall", "session-history", "dashboard"]
       },
 
-      "prepare-for-session": {
-        title: "Préparer la session",
-        summary: "Apprenez le circuit avec À propos, puis bâtissez un plan pour les essais, la qualification ou la course avec Séance.",
+      "review-track": {
+        title: "Réviser le circuit",
+        summary: "Révisez gratuitement la carte et les zones de chaque circuit. Avec Jax Pro, passez en revue ses virages, vos réglages et vos courses sur place, et les réglages et stratégies suggérés.",
         sections: [
           {
             h: "Choisir le jeu, le circuit et la voiture",
             p: [
-              "Ouvrez <strong>Préparer la session</strong> depuis l’écran d’accueil et touchez le circuit en haut. Choisissez d’abord le jeu (F1 26, F1 25 ou F1 24), puis un circuit de ce jeu. La liste est alphabétique et se recherche ; elle trouve aussi d’autres noms comme « Spielberg » ou « COTA ». Une petite icône de livre signale les circuits qui ont une fiche de référence complète. Le sélecteur de voiture ne propose que les combinaisons de jeu et de formule prises en charge.",
-              "JMD retient votre choix pour la prochaine fois. Quand vous faites défiler, les sélecteurs se réduisent en une seule ligne, toujours touchable."
+              "Ouvrez <strong>Réviser le circuit</strong> depuis l’écran d’accueil et touchez le circuit en haut. Choisissez d’abord le jeu (F1 26, F1 25 ou F1 24), puis un circuit de ce jeu. La liste est alphabétique et se recherche ; elle trouve aussi d’autres noms comme « Spielberg » ou « COTA ». Le sélecteur de voiture ne propose que les combinaisons prises en charge : les F1 précédentes, les F1 de la réglementation 2026 et la F2.",
+              "JMD retient votre choix pour la prochaine fois. Pendant que le jeu tourne, JMD affiche plutôt le circuit et la voiture qu’il signale, et un toucher vous ramène à votre choix."
             ]
           },
           {
-            h: "À propos : apprendre le circuit",
-            p: ["<strong>À propos</strong> est la vue par défaut. Ses sections s’ouvrent et se ferment indépendamment :"],
-            list: [
-              "<strong>Aperçu</strong> : la carte du circuit avec les virages numérotés, les faits essentiels et, pour les voitures 2026, les zones Straight Mode et Overtake.",
-              "<strong>Virages à préparer</strong> : les virages qui comptent le plus.",
-              "<strong>Pistes de réglage</strong> : à quoi penser, avec un lien vers vos réglages pour ce circuit.",
-              "<strong>Pneumatiques</strong> : ce qu’on peut attendre des pneus ici.",
-              "<strong>Mes données</strong> : ce que vos propres sessions sur ce circuit vous apprennent."
-            ]
+            h: "La carte d’abord, gratuite",
+            p: [
+              "La carte du circuit ouvre l’écran, avec sa longueur et ses virages numérotés. Pour les voitures de F1 24 et F1 25, elle trace les zones DRS ; pour les voitures 2026, les zones du mode Ligne droite et les points du mode Dépassement publiés par la FIA, jamais le DRS. Une légende nomme exactement ce qui est tracé.",
+              "Les zones reprennent le tracé réel publié : JMD ne les a pas toutes vérifiées dans le jeu, qui peut différer. Quand les informations 2026 d’un circuit ne sont pas encore publiées, ou qu’une zone ne s’applique pas, JMD le dit au lieu d’en dessiner une."
+            ],
+            shot: "prepare"
           },
           {
             h: "Explorer la carte",
-            p: ["Touchez la carte pour ouvrir la visionneuse plein écran. Pincez pour zoomer (jusqu’à 6×), glissez pour vous déplacer, tournez avec deux doigts et touchez deux fois pour tout réinitialiser. La carte ne peut jamais se perdre hors de l’écran."]
+            p: ["Touchez le bouton d’agrandissement pour ouvrir la visionneuse plein écran. Pincez pour zoomer (jusqu’à 6×), glissez pour vous déplacer, tournez avec deux doigts ou le bouton de rotation, et touchez deux fois pour tout réinitialiser. La carte ne peut jamais se perdre hors de l’écran."]
           },
           {
-            h: "Séance : bâtir votre plan",
+            h: "Quatre sections Jax Pro",
+            p: ["Sous la carte, quatre sections s’ouvrent et se ferment indépendamment :"],
+            list: [
+              "<strong>Virages</strong> : des notes virage par virage, puis ce que le circuit demande à la voiture — données techniques, points clés, caractère et circuits comparables.",
+              "<strong>Réglages</strong> : les réglages que vous avez utilisés ici avec ce jeu et cette voiture, chacun avec sa session, sa date, sa note et ses conditions, et un lien vers la session ; un point de départ suggéré par l’équipe JMD quand il a été publié, comparé à votre dernier réglage ; et ce que le circuit demande au réglage.",
+              "<strong>Carburant et pneus</strong> : choisissez une course à 25 %, 35 % ou 50 % et des conditions sèches, pluvieuses ou mixtes. Votre dernière course comparable — train par train, ses arrêts, ce qui a été enregistré pendant la course et son résultat — se place à côté d’une stratégie suggérée quand elle existe. Puis la perte aux stands, le risque dans la voie des stands et le profil pneus.",
+              "<strong>Mes données</strong> : chaque session enregistrée sur ce circuit, marquée ce jeu et cette voiture, jeu ou voiture inconnus, ou autre jeu ou voiture. Touchez-en une pour l’ouvrir."
+            ]
+          },
+          {
+            h: "Ce que Réviser le circuit ne fait pas",
             p: [
-              "Passez à <strong>Séance</strong> et dites à JMD ce que vous allez faire : l’occasion (un week-end de course, une répétition, une séance isolée ou le contre-la-montre), la séance, votre intention (performer, répéter, ou apprendre et tester) et, s’il y a lieu, la durée.",
-              "JMD bâtit un plan structuré : <strong>Votre plan</strong> liste les étapes dans l’ordre, puis vient <strong>Où porter l’attention</strong>."
-            ],
-            shot: "prepare"
+              "Il ne planifie ni n’optimise votre course. Une suggestion est un point de départ pour les réglages de jeu qu’elle indique, affichée seulement pour le jeu, la voiture, le circuit, les conditions et la distance exacts pour lesquels elle a été faite — une suggestion pour le sec n’est jamais affichée pour une course sous la pluie. Les suggestions s’ajoutent circuit par circuit ; quand il n’y en a pas encore, JMD le dit au lieu d’en inventer une.",
+              "Les essais, la qualification et le contre-la-montre ne sont pas des stratégies de course : ils n’apparaissent jamais comme telles. La consommation n’est pas enregistrée tour par tour, donc votre historique ne l’affiche pas."
+            ]
           }
         ],
         access: {
-          free: ["À propos : l’aperçu du circuit — carte, longueur, virages, zones DRS et règles 2026", "La visionneuse de carte plein écran", "Mes données : le nombre de vos sessions sur ce circuit"],
-          pro: ["À propos : virages à préparer, pistes de réglage, pneumatiques, perte aux stands et analyse du circuit", "Séance : votre plan de préparation complet", "Mes données : ce que vos propres sessions sur ce circuit vous apprennent"]
+          free: ["La carte du circuit : longueur, virages numérotés, zones DRS ou 2026 avec leur légende", "La visionneuse plein écran, avec zoom, déplacement et rotation"],
+          pro: ["Virages : notes virage par virage et analyse du circuit", "Réglages : les vôtres à côté d’un point de départ suggéré", "Carburant et pneus : votre dernière course comparable à côté d’une stratégie suggérée", "Mes données : chaque session enregistrée ici, à un toucher de son analyse"]
         },
         related: ["setups", "session-history", "racing-tips"]
       },
@@ -904,7 +916,7 @@ const GUIDES = {
         sections: [
           {
             h: "Saisis pour vous",
-            p: ["Vous ne tapez jamais un réglage. JMD enregistre le réglage utilisé à chaque session et en bâtit votre bibliothèque. Ouvrez-la depuis l’écran d’accueil avec <strong>Voir les réglages</strong>, depuis l’onglet SETUP du mur des stands, ou depuis la section des réglages de Préparer la session."],
+            p: ["Vous ne tapez jamais un réglage. JMD enregistre le réglage utilisé à chaque session et en bâtit votre bibliothèque. Ouvrez-la depuis l’écran d’accueil avec <strong>Voir les réglages</strong>, depuis l’onglet SETUP du mur des stands, ou depuis la section Réglages de Réviser le circuit."],
             shot: "setupLibrary"
           },
           {
@@ -930,7 +942,7 @@ const GUIDES = {
           free: ["Les réglages des sessions de votre iPhone, listés par jeu, puis par circuit, nom, note et session", "Chaque nouveau réglage enregistré avec sa session"],
           pro: ["Ouvrir les valeurs d’un réglage, comparer, renommer, noter et noter la caméra", "Les réglages de chaque session enregistrée avec Jax Pro, conservés aussi longtemps que vous le souhaitez"]
         },
-        related: ["session-history", "prepare-for-session", "pit-wall"]
+        related: ["session-history", "review-track", "pit-wall"]
       },
 
       "racing-tips": {
@@ -967,7 +979,7 @@ const GUIDES = {
           }
         ],
         allFree: true,
-        related: ["prepare-for-session", "dashboard", "jax"]
+        related: ["review-track", "dashboard", "jax"]
       },
 
       jax: {
@@ -1018,7 +1030,7 @@ const GUIDES = {
             list: [
               "Tout le tableau de bord, y compris son tracé en direct plein écran",
               "Mur des stands : tout le CLASSEMENT du TIMING pour chaque pilote, GAME, ME, et SETUP avec vos réglages par nom",
-              "Préparer la session → À propos : l’aperçu du circuit — carte avec la ligne de départ/arrivée, longueur, virages, zones DRS et règles 2026",
+              "Réviser le circuit : la carte avec la ligne de départ/arrivée, la longueur, les virages numérotés, les zones DRS ou 2026 avec leur légende, et la visionneuse plein écran",
               "L’enregistrement de chaque session ; il n’est jamais bloqué",
               "Votre dernière session : son résultat et son résumé en entier, et ses faits marquants, historique des tours, tracés et replay pour les tours 1 à 10 ; chaque nouvelle session la remplace",
               "Historique des sessions : les sessions enregistrées avec Jax Pro restent listées, avec vos statistiques",
@@ -1038,7 +1050,7 @@ const GUIDES = {
               "Votre archive iCloud des sessions, vous-même ou automatiquement, pour libérer de l’espace sur votre iPhone",
               "Les performances de carrière : départ et arrivée moyens, météo, et où se trouvent vos sessions",
               "Les valeurs de vos réglages, leurs comparaisons, noms et notes, partout où ils apparaissent",
-              "Préparer la session : virages, priorités de réglage, pneumatiques, perte aux stands et analyse du circuit, Mes données, et votre plan de séance"
+              "Réviser le circuit : virages et analyse du circuit, vos réglages à côté d’un point de départ suggéré, l’historique carburant et pneus à côté d’une stratégie suggérée, et Mes données"
             ]
           },
           {
@@ -1065,7 +1077,7 @@ const GUIDES = {
             p: ["Les démos intégrées (Paramètres → ASSISTANCE → Découvrir les démos JMD) montrent chaque vue Jax Pro et l’ingénieur de course complet avec des données d’exemple, pour voir ce que vous obtiendriez avant de décider. Une démo n’accorde ni n’enregistre jamais d’abonnement."]
           }
         ],
-        related: ["pit-wall", "session-history", "prepare-for-session"]
+        related: ["pit-wall", "session-history", "review-track"]
       }
     }
   },
@@ -1284,44 +1296,50 @@ const GUIDES = {
         related: ["pit-wall", "session-history", "dashboard"]
       },
 
-      "prepare-for-session": {
-        title: "Preparar sesión",
-        summary: "Aprende el circuito con Acerca de y crea un plan para libres, clasificación o carrera con Sesión.",
+      "review-track": {
+        title: "Repasar el circuito",
+        summary: "Repasa gratis el mapa y las zonas de cada circuito. Con Jax Pro, repasa sus curvas, tus reglajes y carreras allí, y los reglajes y estrategias sugeridos.",
         sections: [
           {
             h: "Elegir juego, circuito y coche",
             p: [
-              "Abre <strong>Preparar sesión</strong> desde la pantalla de inicio y toca el circuito arriba. Elige primero el juego (F1 26, F1 25 o F1 24) y después un circuito de ese juego. La lista es alfabética y se puede buscar; también encuentra otros nombres, como «Spielberg» o «COTA». Un pequeño icono de libro marca los circuitos con una ficha de referencia completa. El selector de coche solo ofrece combinaciones de juego y fórmula compatibles.",
-              "JMD recuerda tu elección para la próxima vez. Al desplazarte, los selectores se reducen a una sola línea que puedes seguir tocando."
+              "Abre <strong>Repasar el circuito</strong> desde la pantalla de inicio y toca el circuito arriba. Elige primero el juego (F1 26, F1 25 o F1 24) y después un circuito de ese juego. La lista es alfabética y se puede buscar; también encuentra otros nombres, como «Spielberg» o «COTA». El selector de coche solo ofrece combinaciones compatibles: los F1 anteriores, los F1 del reglamento 2026 y el F2.",
+              "JMD recuerda tu elección para la próxima vez. Mientras el juego está en marcha, JMD muestra el circuito y el coche que informa el juego, y un toque te devuelve a tu elección."
             ]
           },
           {
-            h: "Acerca de: aprender el circuito",
-            p: ["<strong>Acerca de</strong> es la vista por defecto. Sus secciones se abren y cierran por separado:"],
-            list: [
-              "<strong>Resumen</strong>: el mapa del circuito con las curvas numeradas, los datos clave y, para los coches de 2026, las zonas de Straight Mode y Overtake.",
-              "<strong>Curvas a preparar</strong>: las curvas que más importan.",
-              "<strong>Prioridades de reglaje</strong>: en qué pensar, con un enlace a tus reglajes para este circuito.",
-              "<strong>Neumáticos</strong>: qué esperar de los neumáticos aquí.",
-              "<strong>Mis datos</strong>: lo que te enseñan tus propias sesiones en este circuito."
-            ]
+            h: "Primero el mapa, gratis",
+            p: [
+              "El mapa del circuito abre la pantalla, con su longitud y las curvas numeradas. Para los coches de F1 24 y F1 25 dibuja las zonas DRS; para los coches de 2026, las zonas del Modo Recta y los puntos del modo Adelantamiento publicados por la FIA, nunca el DRS. Una leyenda nombra exactamente lo que se dibuja.",
+              "Las zonas son el trazado real publicado: JMD no las ha comprobado todas en el juego, que puede ser distinto. Cuando la información 2026 de un circuito aún no se ha publicado, o una zona no aplica, JMD lo dice en vez de dibujarla."
+            ],
+            shot: "prepare"
           },
           {
             h: "Explorar el mapa",
-            p: ["Toca el mapa para abrir el visor a pantalla completa. Pellizca para hacer zoom (hasta 6×), arrastra para desplazarte, gira con dos dedos y toca dos veces para restablecerlo todo. El mapa nunca se pierde fuera de la pantalla."]
+            p: ["Toca el botón de ampliar para abrir el visor a pantalla completa. Pellizca para hacer zoom (hasta 6×), arrastra para desplazarte, gira con dos dedos o con el botón de giro, y toca dos veces para restablecerlo todo. El mapa nunca se pierde fuera de la pantalla."]
           },
           {
-            h: "Sesión: crea tu plan",
+            h: "Cuatro secciones Jax Pro",
+            p: ["Bajo el mapa, cuatro secciones se abren y cierran por separado:"],
+            list: [
+              "<strong>Curvas</strong>: notas curva a curva y, después, lo que el circuito pide al coche — datos técnicos, claves, su carácter y circuitos comparables.",
+              "<strong>Reglajes</strong>: los reglajes que usaste aquí con este juego y este coche, cada uno con su sesión, fecha, valoración y condiciones y un enlace a la sesión; un punto de partida sugerido por el equipo de JMD cuando se ha publicado, comparado con tu último reglaje; y lo que el circuito pide a un reglaje.",
+              "<strong>Combustible y neumáticos</strong>: elige una carrera al 25 %, 35 % o 50 % y condiciones de seco, lluvia o mixtas. Tu última carrera comparable — juego a juego, sus paradas, lo que se registró durante ella y cómo terminó — aparece junto a una estrategia sugerida cuando existe. Después, la pérdida en boxes, el riesgo en el pit lane y el perfil de neumáticos.",
+              "<strong>Mis datos</strong>: cada sesión que grabaste en este circuito, marcada este juego y este coche, juego o coche desconocido, u otro juego o coche. Toca una para abrirla."
+            ]
+          },
+          {
+            h: "Lo que Repasar el circuito no hace",
             p: [
-              "Cambia a <strong>Sesión</strong> y cuéntale a JMD qué vas a hacer: la ocasión (un fin de semana de carrera, un ensayo, una sesión suelta o Contrarreloj), la sesión, tu intención (competir, ensayar, o aprender y probar) y, cuando aplica, la duración.",
-              "JMD crea un plan estructurado: <strong>Tu plan</strong> enumera los pasos en orden y después viene <strong>Dónde centrarte</strong>."
-            ],
-            shot: "prepare"
+              "No planifica ni optimiza tu carrera. Una sugerencia es un punto de partida para los ajustes que indica, y solo se muestra para el juego, coche, circuito, condiciones y distancia exactos para los que se hizo: una sugerencia de seco nunca se muestra para una carrera en lluvia. Las sugerencias se añaden circuito a circuito; donde aún no hay ninguna, JMD lo dice en vez de inventarla.",
+              "Los libres, la clasificación y la contrarreloj no son estrategias de carrera, así que nunca aparecen como tales. El consumo no se registra vuelta a vuelta, así que tu historial no lo muestra."
+            ]
           }
         ],
         access: {
-          free: ["Acerca de: la vista general del circuito — mapa, longitud, curvas, zonas DRS y reglas 2026", "El visor de mapa a pantalla completa", "Mis datos: cuántas sesiones tuyas tiene JMD en este circuito"],
-          pro: ["Acerca de: curvas a preparar, prioridades de reglaje, neumáticos, pérdida en boxes y análisis del circuito", "Sesión: tu plan de preparación completo", "Mis datos: lo que te enseñan tus propias sesiones en este circuito"]
+          free: ["El mapa del circuito: longitud, curvas numeradas, zonas DRS o 2026 con su leyenda", "El visor a pantalla completa, con zoom, desplazamiento y giro"],
+          pro: ["Curvas: notas curva a curva y análisis del circuito", "Reglajes: los tuyos junto a un punto de partida sugerido", "Combustible y neumáticos: tu última carrera comparable junto a una estrategia sugerida", "Mis datos: cada sesión grabada aquí, a un toque de su análisis"]
         },
         related: ["setups", "session-history", "racing-tips"]
       },
@@ -1424,7 +1442,7 @@ const GUIDES = {
         sections: [
           {
             h: "Capturados por ti",
-            p: ["Nunca escribes un reglaje. JMD registra el reglaje que usas en cada sesión y con ellos crea tu biblioteca. Ábrela desde la pantalla de inicio con <strong>Ver reglajes</strong>, desde la pestaña SETUP del muro de boxes o desde la sección de reglajes de Preparar sesión."],
+            p: ["Nunca escribes un reglaje. JMD registra el reglaje que usas en cada sesión y con ellos crea tu biblioteca. Ábrela desde la pantalla de inicio con <strong>Ver reglajes</strong>, desde la pestaña SETUP del muro de boxes o desde la sección Reglajes de Repasar el circuito."],
             shot: "setupLibrary"
           },
           {
@@ -1450,7 +1468,7 @@ const GUIDES = {
           free: ["Los reglajes de las sesiones de tu iPhone, en la lista por juego y después por circuito, nombre, valoración y sesión", "Cada reglaje nuevo se guarda con su sesión"],
           pro: ["Abrir los valores de un reglaje, compararlos, renombrarlos, valorarlos y anotar la cámara", "Los reglajes de cada sesión grabada con Jax Pro, conservados el tiempo que quieras"]
         },
-        related: ["session-history", "prepare-for-session", "pit-wall"]
+        related: ["session-history", "review-track", "pit-wall"]
       },
 
       "racing-tips": {
@@ -1487,7 +1505,7 @@ const GUIDES = {
           }
         ],
         allFree: true,
-        related: ["prepare-for-session", "dashboard", "jax"]
+        related: ["review-track", "dashboard", "jax"]
       },
 
       jax: {
@@ -1538,7 +1556,7 @@ const GUIDES = {
             list: [
               "Todo el panel, incluida su traza en vivo a pantalla completa",
               "Muro de boxes: toda la CLASIFICACIÓN del TIMING para cada piloto, GAME, ME, y SETUP con tus reglajes por nombre",
-              "Preparar la sesión → Acerca de: la vista general del circuito — mapa con la línea de salida/meta, longitud, curvas, zonas DRS y reglas 2026",
+              "Repasar el circuito: el mapa con la línea de salida/meta, la longitud, las curvas numeradas, las zonas DRS o 2026 con su leyenda, y el visor a pantalla completa",
               "El guardado de cada sesión; nunca se bloquea",
               "Tu última sesión: su resultado y su resumen completos, y sus momentos clave, historial de vueltas, trazas y repetición para las vueltas 1 a 10; cada sesión nueva la sustituye",
               "Historial de sesiones: las sesiones grabadas con Jax Pro siguen en la lista, con tus estadísticas",
@@ -1558,7 +1576,7 @@ const GUIDES = {
               "Tu archivo de sesiones en iCloud, tú mismo o automáticamente, para liberar espacio en tu iPhone",
               "Rendimiento de tu trayectoria: salida y llegada medias, meteorología, y dónde están tus sesiones",
               "Los valores de tus reglajes, sus comparaciones, nombres y valoraciones, allí donde aparezcan",
-              "Preparar la sesión: curvas, prioridades de reglaje, neumáticos, pérdida en boxes y análisis del circuito, Mis datos, y tu plan de sesión"
+              "Repasar el circuito: curvas y análisis del circuito, tus reglajes junto a un punto de partida sugerido, el historial de combustible y neumáticos junto a una estrategia sugerida, y Mis datos"
             ]
           },
           {
@@ -1585,7 +1603,7 @@ const GUIDES = {
             p: ["Las demos integradas (Ajustes → SOPORTE → Explorar las demos de JMD) muestran cada vista de Jax Pro y el ingeniero de carrera completo con datos de ejemplo, para que veas lo que obtendrías antes de decidir. Una demo nunca concede ni registra una suscripción."]
           }
         ],
-        related: ["pit-wall", "session-history", "prepare-for-session"]
+        related: ["pit-wall", "session-history", "review-track"]
       }
     }
   }

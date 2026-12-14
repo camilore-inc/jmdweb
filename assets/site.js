@@ -125,9 +125,9 @@ const copy = {
     },
     shots: {
       home: "Home screen",
-      prepare: "Prepare for Session at Spa — map, then corner by corner",
-      prepareMap: "Prepare for Session — the circuit map, every corner numbered",
-      prepareCorners: "Corner notes — gear, braking and apex for each key turn",
+      prepare: "Review Track at Spa — the map first, then corner by corner",
+      prepareMap: "Review Track — the circuit map, every corner numbered, free",
+      prepareCorners: "Corner notes with Jax Pro — gear, braking and apex for each key turn",
       dashboard: "Live Dashboard",
       dashboardVideo: "Live Dashboard during a race",
       qualifying: "Dashboard in qualifying",
@@ -165,24 +165,23 @@ const copy = {
       phasesTitle: "One companion for the whole session.",
       phasesIntro: "Jax Max Delta follows the full arc of a session: what to know before you leave the garage, what matters while you drive, and what actually happened once it's over.",
       phases: [
-        ["Before", "Prepare", "Choose the circuit and car, then study the layout, corners, tyres, setup notes and your own history there.", "#prepare"],
+        ["Before", "Review", "Choose the circuit and car, then study the map and zones, its corners, your setups and your last races there.", "#prepare"],
         ["During", "Race", "A live dashboard, Jax on the radio and a full pit wall — readable at a glance on your phone.", "#race"],
         ["After", "Review", "Your sessions saved on your device: results, setups, conditions, lap traces — and a replay of how the race unfolded.", "#review"]
       ],
       prepare: {
-        kicker: "Before · Prepare for Session",
+        kicker: "Before · Review Track",
         title: "Know the circuit before you turn a wheel.",
-        body: "Prepare for Session brings circuit knowledge and your own history together. Choose the track and the car, then review what matters for the session ahead — practice, qualifying, sprint or race.",
+        body: "Review Track puts the circuit and your own history side by side. Choose the track and the car: the map, its zones and the full-screen viewer are free. Jax Pro adds the corners, your setups and races there, and suggested setups and strategies where the JMD team has published them.",
         items: [
-          "Interactive circuit map with numbered corners",
-          "Corner notes — gear, speed, braking and apex context where data exists",
-          "Pit lane, speed trap, DRS and energy-management context",
-          "Tyre and setup considerations for the chosen car",
-          "Race length, weather and Safety Car context",
-          "Your previous sessions and setups at that circuit",
+          "Free: an interactive circuit map with numbered corners, DRS or 2026 Straight Mode and Overtake zones, and a legend",
+          "Jax Pro · Corners: gear, speed, braking and apex notes where data exists",
+          "Jax Pro · Setups: the setups you used here, beside a suggested starting point",
+          "Jax Pro · Fuel & Tyres: your last comparable race beside a suggested strategy, for 25%, 35% or 50% races",
+          "Jax Pro · My Data: every session you recorded at the circuit, one tap from its review",
           "Racing Tips — braking, racecraft, strategy and setup, free to read any time"
         ],
-        note: "Preparation data varies by circuit and car. JMD shows what it holds for the combination you choose, and tells you when something isn't available."
+        note: "Coverage varies by circuit and car. JMD shows what it holds for the combination you choose and says when something isn't available. Suggestions are starting points, not an optimised plan."
       },
       race: {
         kicker: "During · Live Dashboard",
@@ -283,18 +282,17 @@ const copy = {
         {
           id: "prepare",
           phase: "Before",
-          title: "Prepare for Session",
-          body: "Arrive at every session already knowing the circuit. Choose a circuit and a car, then plan the session ahead with circuit knowledge and your own history side by side.",
+          title: "Review Track",
+          body: "Arrive at every session already knowing the circuit. Choose a circuit and a car, then review it with circuit knowledge and your own history side by side.",
           items: [
-            "Circuit overview with an interactive, numbered circuit map",
-            "Corner-by-corner notes: gear, speed, braking and apex context where data exists",
-            "Pit lane, speed trap, DRS zones and energy-management context",
-            "Tyre and setup considerations for the selected car",
-            "Race length, weather and Safety Car / VSC context",
-            "Practice, qualifying and race guidance for the session you're planning",
-            "Your previous sessions and setups at that circuit"
+            "Free: an interactive, numbered circuit map with its length, a full-screen viewer with zoom, pan and rotate",
+            "Free: DRS zones for earlier cars; Straight Mode zones and Overtake points for 2026 cars, never relabelled",
+            "Jax Pro · Corners: corner-by-corner notes and circuit analysis",
+            "Jax Pro · Setups: your setups here with their session, rating and conditions, beside a suggested starting point",
+            "Jax Pro · Fuel & Tyres: your last comparable race — sets, stops, incidents and result — beside a suggested strategy",
+            "Jax Pro · My Data: every session at that circuit, labelled by how comparable it is"
           ],
-          note: "Coverage varies by circuit and car; missing information is labelled rather than guessed.",
+          note: "Coverage varies by circuit and car; missing information is labelled rather than guessed, and nothing is invented to fill a gap.",
           shots: ["prepareMap", "prepareCorners"]
         },
         {
@@ -460,8 +458,8 @@ const copy = {
         },
         {
           phase: "before",
-          title: "Prepare for the session",
-          body: "Optional, but worth it. Open Prepare for Session from the Home screen, choose the circuit and car, and review the track — or switch to the session view to plan practice, qualifying or the race.",
+          title: "Review the track",
+          body: "Optional, but worth it. Open Review Track from the Home screen, choose the circuit and car, and study the map. With Jax Pro, open Corners, Setups, Fuel & Tyres and My Data below it.",
           shot: "prepare"
         },
         {
@@ -531,7 +529,7 @@ const copy = {
         ["Is this only a telemetry dashboard?", "No. The live dashboard is one part. JMD also helps you prepare for a session, gives you Jax's voice calls and a full pit wall while you drive, and keeps your session history, setups, lap traces and Race Replay afterwards."],
         ["Why is there no Race Replay for some sessions?", "Race Replay is for races and sprint races that were captured in enough detail. Practice, qualifying and Time Trial sessions have their own review, focused on pace."],
         ["Where is my data stored?", "On your device. Session history, race history, lap traces and setups live in the app's private storage, and none of it is published or shared with other drivers. If iCloud is available, the app can also back up your session history, leagues and race history into your own private iCloud container, which we cannot read; lap traces stay on your device unless you archive a session there with Jax Pro. See the privacy policy for details."],
-        ["What is included with Free and Jax Pro?", "Free includes the full Dashboard, the full timing classification, Pit Wall GAME, ME and SETUP, the track overview in Prepare for Session, every session saved, your latest session with lap detail for laps 1 to 10 (each new session replaces it), statistics over every session, Jax's urgent safety calls and lap-line callouts, Racing Tips and iCloud Backup. Jax Pro adds the complete Jax race engineer, LIVE timing, Pit Wall CAR, MAP and TRACE, every session you record with it kept and open in full, as long as you choose, your setups' values and management, and personalised preparation: circuit analysis, My Data and the Session plan."],
+        ["What is included with Free and Jax Pro?", "Free includes the full Dashboard, the full timing classification, Pit Wall GAME, ME and SETUP, the circuit map and zones in Review Track, every session saved, your latest session with lap detail for laps 1 to 10 (each new session replaces it), statistics over every session, Jax's urgent safety calls and lap-line callouts, Racing Tips and iCloud Backup. Jax Pro adds the complete Jax race engineer, LIVE timing, Pit Wall CAR, MAP and TRACE, every session you record with it kept and open in full, as long as you choose, your setups' values and management, and the rest of Review Track: corners, your setups and races beside the suggested ones, and My Data."],
         ["How do the trial and subscriptions work?", "The app describes a 14-day introductory trial on its monthly and annual Jax Pro plans. Eligibility, localized prices and the exact offer shown by Apple can vary; review the Apple purchase sheet before confirming. Apple bills and renews the subscription unless it is cancelled in your Apple Account subscription settings. Purchases can be restored in JMD."],
         ["How do I cancel or request a refund?", "Manage or cancel Jax Pro in your Apple Account subscription settings. Cancellation stops future renewal but does not normally reverse an existing charge. Apple controls App Store billing and refund decisions; use Apple's purchase support for refund requests, or contact support@jaxmaxdelta.com for JMD help."],
         ["Where can I download it?", "Jax Max Delta is preparing for its App Store release. The download link will appear on this site as soon as it is available."],
@@ -683,7 +681,7 @@ const copy = {
       suggest: "Have an idea? Suggest a feature",
       groups: [
         ["Available now · R1", [
-          "Prepare for Session: circuit map, corners, tyres, setup and session context",
+          "Review Track: circuit map and zones, corners, setups, fuel & tyres and your own sessions",
           "Live Dashboard",
           "Jax voice calls and contextual coaching, with Quick Jax",
           "Pit Wall: timing, live map, car health, lap traces, setups and game/session details",
@@ -754,12 +752,12 @@ const copy = {
     terms: {
       title: "Terms of Use",
       intro: "These terms govern your use of Jax Max Delta and its Free and Jax Pro capabilities.",
-      updated: "Last updated: December 12, 2026",
+      updated: "Last updated: December 13, 2026",
       sections: [
         ["Operator and acceptance", "Jax Max Delta is a product owned and operated by <strong>Camilore Inc.</strong> Subject to completion of the applicable transfer documentation, Camilore Inc. assumed ownership and operation on October 8, 2026. By downloading or using JMD, you agree to these terms and Apple's applicable App Store terms. Your licence to the app is governed by Apple's standard Licensed Application End User License Agreement; these terms supplement it. If you do not agree, do not use the app."],
         ["Independent product and trademarks", "Jax Max Delta is an independent telemetry companion. It is not affiliated with, sponsored by or endorsed by Formula 1, FIA, EA, Codemasters, any team, Sony, Microsoft, Xbox, PlayStation, Fanatec or another referenced rights holder. Names and marks belong to their respective owners and are used only to identify compatible games, platforms or equipment."],
         ["Permitted use", "Camilore grants you a limited, personal, non-exclusive, non-transferable and revocable right to use JMD on supported devices under these terms and the App Store rules. Do not copy, resell, sublicense, reverse engineer where prohibited, interfere with security or service operation, or use JMD unlawfully. Use second-screen telemetry and audio guidance only where allowed by your event, league, platform, game and local rules."],
-        ["Free and Jax Pro", "JMD provides free capabilities and optional Jax Pro capabilities. Free includes the full Dashboard and classification, Jax's urgent safety calls and lap-line callouts, selected Pit Wall and preparation views, iCloud Backup, your latest session with lap detail for laps 1 to 10 (each new session replaces the previous one) and statistics over every session. Jax Pro adds the complete Jax race engineer, deeper live views, planning, the setup library, every session recorded with it, kept as long as you choose, with lap detail for the session types you choose, the iCloud session archive and career performance. Features may evolve; the purchase screen controls the offer you are buying."],
+        ["Free and Jax Pro", "JMD provides free capabilities and optional Jax Pro capabilities. Free includes the full Dashboard and classification, Jax's urgent safety calls and lap-line callouts, selected Pit Wall views, the circuit map and its zones in Review Track (nothing else in Review Track), Racing Tips, iCloud Backup, your latest session with lap detail for laps 1 to 10 (each new session replaces the previous one) and statistics over every session. Jax Pro adds the complete Jax race engineer, deeper live views, everything else in Review Track (Corners, Setups, Fuel & Tyres and My Data, built from your past races at the circuit, with suggested setups and strategies where JMD has published them), your setups' values and comparisons, every session recorded with it, kept as long as you choose, with lap detail for the session types you choose, the iCloud session archive and career performance. Suggested setups and strategies are starting points for the conditions they state, not a plan or a guaranteed result. Features may evolve; the purchase screen controls the offer you are buying."],
         ["Subscriptions and trial", "Jax Pro is offered through monthly and annual auto-renewing App Store subscriptions. The app currently describes a 14-day introductory trial on both plans, but eligibility and the actual Apple offer may vary by account or territory. The Apple purchase sheet shows the current localized price, billing period and trial before confirmation. Do not rely on a price not displayed there."],
         ["Renewal, cancellation, restoration and refunds", "Apple charges your Apple Account and subscriptions renew automatically unless cancelled through your Apple Account subscription settings within Apple's required time. Cancellation stops future renewal and access continues as Apple specifies. Use Restore Purchases in JMD for an eligible purchase on the same Apple Account. Apple controls billing and refund decisions; request refunds through Apple. For JMD assistance, contact support@jaxmaxdelta.com."],
         ["Saved data after subscription", "Ending Jax Pro does not delete the sessions or setups recorded with it. They stay listed with their summary; opening their detail needs Jax Pro again, and renewing restores access. Sessions recorded without Jax Pro follow the Free rule: the latest is kept and each new session replaces it. Your own deletions, device storage, retention settings and platform behavior may still affect what remains."],
@@ -862,9 +860,9 @@ const copy = {
     },
     shots: {
       home: "Accueil",
-      prepare: "Préparer la session à Spa — la carte, puis virage par virage",
-      prepareMap: "Préparer la session — la carte du circuit, chaque virage numéroté",
-      prepareCorners: "Notes par virage — rapport, freinage et corde des virages clés",
+      prepare: "Réviser le circuit à Spa — la carte d’abord, puis virage par virage",
+      prepareMap: "Réviser le circuit — la carte, chaque virage numéroté, gratuite",
+      prepareCorners: "Notes par virage avec Jax Pro — rapport, freinage et corde des virages clés",
       dashboard: "Tableau de bord en direct",
       dashboardVideo: "Le tableau de bord pendant une course",
       qualifying: "Le tableau de bord en qualification",
@@ -902,24 +900,23 @@ const copy = {
       phasesTitle: "Un seul compagnon, du début à la fin.",
       phasesIntro: "Jax Max Delta vous suit tout au long de la session : ce qu'il faut savoir avant de quitter le garage, ce qui compte pendant que vous pilotez, et ce qui s'est vraiment passé une fois la course terminée.",
       phases: [
-        ["Avant", "Préparer", "Choisissez le circuit et la voiture, puis étudiez le tracé, les virages, les pneus, les notes de réglages et votre propre historique.", "#prepare"],
+        ["Avant", "Réviser", "Choisissez le circuit et la voiture, puis révisez la carte et ses zones, les virages, vos réglages et vos dernières courses sur place.", "#prepare"],
         ["Pendant", "Piloter", "Un tableau de bord en direct, Jax à la radio et un mur des stands complet — lisibles d'un coup d'œil sur votre téléphone.", "#race"],
         ["Après", "Analyser", "Vos sessions enregistrées sur votre appareil : résultats, réglages, conditions, traces de tour — et la reprise de votre course.", "#review"]
       ],
       prepare: {
-        kicker: "Avant · Préparer la session",
+        kicker: "Avant · Réviser le circuit",
         title: "Connaissez le circuit avant de prendre la piste.",
-        body: "Préparer la session réunit la connaissance du circuit et votre propre historique. Choisissez la piste et la voiture, puis passez en revue ce qui compte pour la session à venir — essais, qualifications, sprint ou course.",
+        body: "Réviser le circuit place le circuit et votre propre historique côte à côte. Choisissez la piste et la voiture : la carte, ses zones et la visionneuse plein écran sont gratuites. Jax Pro ajoute les virages, vos réglages et vos courses sur place, et les réglages et stratégies suggérés là où l’équipe JMD les a publiés.",
         items: [
-          "Carte interactive du circuit avec virages numérotés",
-          "Notes par virage — rapport, vitesse, freinage et point de corde lorsque les données existent",
-          "Contexte de la voie des stands, du radar de vitesse, du DRS et de la gestion de l'énergie",
-          "Pneus et réglages à considérer pour la voiture choisie",
-          "Longueur de course, météo et contexte voiture de sécurité",
-          "Vos sessions et réglages précédents sur ce circuit",
+          "Gratuit : une carte interactive avec virages numérotés, zones DRS ou zones 2026 du mode Ligne droite et du mode Dépassement, et une légende",
+          "Jax Pro · Virages : rapport, vitesse, freinage et point de corde lorsque les données existent",
+          "Jax Pro · Réglages : ceux que vous avez utilisés ici, à côté d’un point de départ suggéré",
+          "Jax Pro · Carburant et pneus : votre dernière course comparable à côté d’une stratégie suggérée, pour des courses à 25 %, 35 % ou 50 %",
+          "Jax Pro · Mes données : chaque session enregistrée sur ce circuit, à un toucher de son analyse",
           "Conseils de course — freinage, sens de la course, stratégie et réglages, en accès libre"
         ],
-        note: "Les données de préparation varient selon le circuit et la voiture. JMD affiche ce qu'il possède pour la combinaison choisie et vous indique ce qui n'est pas disponible."
+        note: "La couverture varie selon le circuit et la voiture. JMD affiche ce qu'il possède pour la combinaison choisie et indique ce qui n'est pas disponible. Les suggestions sont des points de départ, pas un plan optimisé."
       },
       race: {
         kicker: "Pendant · Tableau de bord en direct",
@@ -1020,18 +1017,17 @@ const copy = {
         {
           id: "prepare",
           phase: "Avant",
-          title: "Préparer la session",
-          body: "Arrivez à chaque session en connaissant déjà le circuit. Choisissez un circuit et une voiture, puis planifiez la session à venir avec la connaissance du circuit et votre propre historique, côte à côte.",
+          title: "Réviser le circuit",
+          body: "Arrivez à chaque session en connaissant déjà le circuit. Choisissez un circuit et une voiture, puis révisez-le avec la connaissance du circuit et votre propre historique, côte à côte.",
           items: [
-            "Aperçu du circuit avec une carte interactive et des virages numérotés",
-            "Notes virage par virage : rapport, vitesse, freinage et point de corde lorsque les données existent",
-            "Voie des stands, radar de vitesse, zones DRS et gestion de l'énergie",
-            "Pneus et réglages à considérer pour la voiture choisie",
-            "Longueur de course, météo et contexte voiture de sécurité / VSC",
-            "Repères pour les essais, les qualifications et la course selon la session planifiée",
-            "Vos sessions et réglages précédents sur ce circuit"
+            "Gratuit : une carte interactive numérotée avec sa longueur, et une visionneuse plein écran avec zoom, déplacement et rotation",
+            "Gratuit : les zones DRS des voitures précédentes; les zones du mode Ligne droite et les points du mode Dépassement des voitures 2026, jamais renommés",
+            "Jax Pro · Virages : notes virage par virage et analyse du circuit",
+            "Jax Pro · Réglages : vos réglages sur place avec leur session, leur note et leurs conditions, à côté d’un point de départ suggéré",
+            "Jax Pro · Carburant et pneus : votre dernière course comparable — trains, arrêts, incidents et résultat — à côté d’une stratégie suggérée",
+            "Jax Pro · Mes données : chaque session sur ce circuit, marquée selon sa comparabilité"
           ],
-          note: "La couverture varie selon le circuit et la voiture; l'information manquante est signalée plutôt que devinée.",
+          note: "La couverture varie selon le circuit et la voiture; l'information manquante est signalée plutôt que devinée, et rien n'est inventé pour combler un vide.",
           shots: ["prepareMap", "prepareCorners"]
         },
         {
@@ -1197,8 +1193,8 @@ const copy = {
         },
         {
           phase: "before",
-          title: "Préparer la session",
-          body: "Facultatif, mais utile. Ouvrez Préparer la session depuis l'accueil, choisissez le circuit et la voiture, puis étudiez la piste — ou passez à la vue session pour planifier les essais, les qualifications ou la course.",
+          title: "Réviser le circuit",
+          body: "Facultatif, mais utile. Ouvrez Réviser le circuit depuis l'accueil, choisissez le circuit et la voiture, et révisez la carte. Avec Jax Pro, ouvrez en dessous Virages, Réglages, Carburant et pneus et Mes données.",
           shot: "prepare"
         },
         {
@@ -1268,7 +1264,7 @@ const copy = {
         ["Est-ce seulement un tableau de bord de télémétrie?", "Non. Le tableau de bord en direct n'en est qu'une partie. JMD vous aide aussi à préparer une session, vous offre les annonces vocales de Jax et un mur des stands complet pendant que vous pilotez, puis conserve votre historique, vos réglages, vos traces de tour et Race Replay après la session."],
         ["Pourquoi n'y a-t-il pas de Race Replay pour certaines sessions?", "Race Replay est offert pour les courses et les courses sprint captées avec assez de détails. Les essais, les qualifications et le contre-la-montre ont leur propre analyse, axée sur le rythme."],
         ["Où sont stockées mes données?", "Sur votre appareil. L'historique des sessions, l'historique de course, les traces de tour et les réglages restent dans le stockage privé de l'app, et rien n'est publié ni partagé avec d'autres pilotes. Si iCloud est disponible, l'app peut aussi sauvegarder votre historique de sessions, vos ligues et votre historique de course dans votre propre conteneur iCloud privé, que nous ne pouvons pas lire; les traces de tour restent sur votre appareil, sauf si vous y archivez une session avec Jax Pro. Consultez la politique de confidentialité pour les détails."],
-        ["Que comprennent les versions gratuite et Jax Pro?", "La version gratuite comprend le tableau de bord complet, le classement complet, les onglets GAME, ME et SETUP du mur des stands, l'aperçu du circuit dans Préparer la session, chaque session enregistrée, votre dernière session avec le détail des tours 1 à 10 (chaque nouvelle session la remplace), des statistiques sur toutes vos sessions, les alertes de sécurité urgentes de Jax et votre tour à la ligne, les conseils de course et la sauvegarde iCloud. Jax Pro ajoute l'ingénieur de course Jax complet, le chronométrage EN DIRECT, les onglets AUTO, MAP et TRACE, chaque session enregistrée avec Jax Pro conservée et ouverte en entier, aussi longtemps que vous le souhaitez, les valeurs et la gestion de vos réglages, et une préparation personnalisée : analyse du circuit, Mes données et plan de séance."],
+        ["Que comprennent les versions gratuite et Jax Pro?", "La version gratuite comprend le tableau de bord complet, le classement complet, les onglets GAME, ME et SETUP du mur des stands, la carte du circuit et ses zones dans Réviser le circuit, chaque session enregistrée, votre dernière session avec le détail des tours 1 à 10 (chaque nouvelle session la remplace), des statistiques sur toutes vos sessions, les alertes de sécurité urgentes de Jax et votre tour à la ligne, les conseils de course et la sauvegarde iCloud. Jax Pro ajoute l'ingénieur de course Jax complet, le chronométrage EN DIRECT, les onglets AUTO, MAP et TRACE, chaque session enregistrée avec Jax Pro conservée et ouverte en entier, aussi longtemps que vous le souhaitez, les valeurs et la gestion de vos réglages, et le reste de Réviser le circuit : les virages, vos réglages et vos courses à côté des suggestions, et Mes données."],
         ["Comment fonctionnent l'essai et les abonnements?", "L'app décrit un essai de lancement de 14 jours pour les forfaits mensuel et annuel Jax Pro. L'admissibilité, les prix locaux et l'offre exacte affichée par Apple peuvent varier; vérifiez la feuille d'achat Apple avant de confirmer. Apple facture et renouvelle l'abonnement sauf annulation dans les réglages d'abonnements de votre compte Apple. Les achats peuvent être restaurés dans JMD."],
         ["Comment annuler ou demander un remboursement?", "Gérez ou annulez Jax Pro dans les réglages d'abonnements de votre compte Apple. L'annulation met fin au prochain renouvellement, mais n'annule normalement pas un débit existant. Apple contrôle la facturation et les remboursements de l'App Store; utilisez l'assistance aux achats Apple pour une demande de remboursement, ou écrivez à support@jaxmaxdelta.com pour obtenir de l'aide sur JMD."],
         ["Où puis-je le télécharger?", "Jax Max Delta se prépare à sa sortie sur l'App Store. Le lien de téléchargement apparaîtra sur ce site dès qu'il sera disponible."],
@@ -1420,7 +1416,7 @@ const copy = {
       suggest: "Une idée? Suggérez une fonction",
       groups: [
         ["Disponible maintenant · R1", [
-          "Préparer la session : carte du circuit, virages, pneus, réglages et contexte de session",
+          "Réviser le circuit : carte et zones, virages, réglages, carburant et pneus, et vos propres sessions",
           "Tableau de bord en direct",
           "Annonces vocales et coaching contextuel de Jax, réglables en pleine session",
           "Mur des stands : chronos, carte en direct, état de la voiture, traces de tour, réglages et détails du jeu et de la session",
@@ -1496,9 +1492,9 @@ const copy = {
     },
     shots: {
       home: "Inicio",
-      prepare: "Preparar sesión en Spa — el mapa y luego curva a curva",
-      prepareMap: "Preparar sesión — el mapa del circuito, cada curva numerada",
-      prepareCorners: "Notas por curva — marcha, frenada y vértice de las curvas clave",
+      prepare: "Repasar el circuito en Spa — primero el mapa, luego curva a curva",
+      prepareMap: "Repasar el circuito — el mapa, cada curva numerada, gratis",
+      prepareCorners: "Notas por curva con Jax Pro — marcha, frenada y vértice de las curvas clave",
       dashboard: "Panel en vivo",
       dashboardVideo: "El panel durante una carrera",
       qualifying: "El panel en clasificación",
@@ -1536,24 +1532,23 @@ const copy = {
       phasesTitle: "Un solo compañero para toda la sesión.",
       phasesIntro: "Jax Max Delta te acompaña de principio a fin: lo que debes saber antes de salir del garaje, lo que importa mientras conduces y lo que realmente pasó cuando todo termina.",
       phases: [
-        ["Antes", "Preparar", "Elige el circuito y el coche, y estudia el trazado, las curvas, los neumáticos, las notas de reglaje y tu propio historial allí.", "#prepare"],
+        ["Antes", "Repasar", "Elige el circuito y el coche, y repasa el mapa y sus zonas, las curvas, tus reglajes y tus últimas carreras allí.", "#prepare"],
         ["Durante", "Competir", "Un panel en vivo, Jax por radio y un muro de boxes completo — legibles de un vistazo en tu teléfono.", "#race"],
         ["Después", "Analizar", "Tus sesiones guardadas en tu dispositivo: resultados, reglajes, condiciones, trazas de vuelta — y la repetición de cómo se desarrolló la carrera.", "#review"]
       ],
       prepare: {
-        kicker: "Antes · Preparar sesión",
+        kicker: "Antes · Repasar el circuito",
         title: "Conoce el circuito antes de salir a pista.",
-        body: "Preparar sesión reúne el conocimiento del circuito y tu propio historial. Elige la pista y el coche, y repasa lo que importa para la próxima sesión — libres, clasificación, sprint o carrera.",
+        body: "Repasar el circuito pone el circuito y tu propio historial lado a lado. Elige la pista y el coche: el mapa, sus zonas y el visor a pantalla completa son gratis. Jax Pro añade las curvas, tus reglajes y carreras allí, y reglajes y estrategias sugeridos donde el equipo de JMD los ha publicado.",
         items: [
-          "Mapa interactivo del circuito con curvas numeradas",
-          "Notas por curva — marcha, velocidad, frenada y vértice cuando hay datos",
-          "Contexto del pit lane, speed trap, DRS y gestión de energía",
-          "Neumáticos y reglajes a tener en cuenta para el coche elegido",
-          "Duración de carrera, clima y contexto de Safety Car",
-          "Tus sesiones y reglajes anteriores en ese circuito",
+          "Gratis: un mapa interactivo con curvas numeradas, zonas DRS o zonas 2026 del Modo Recta y del modo Adelantamiento, y una leyenda",
+          "Jax Pro · Curvas: marcha, velocidad, frenada y vértice cuando hay datos",
+          "Jax Pro · Reglajes: los que usaste aquí, junto a un punto de partida sugerido",
+          "Jax Pro · Combustible y neumáticos: tu última carrera comparable junto a una estrategia sugerida, para carreras al 25 %, 35 % o 50 %",
+          "Jax Pro · Mis datos: cada sesión grabada en el circuito, a un toque de su análisis",
           "Consejos de carrera — frenada, oficio en pista, estrategia y reglajes, de lectura libre"
         ],
-        note: "Los datos de preparación varían según el circuito y el coche. JMD muestra lo que tiene para la combinación que elijas y te avisa cuando algo no está disponible."
+        note: "La cobertura varía según el circuito y el coche. JMD muestra lo que tiene para la combinación que elijas y avisa cuando algo no está disponible. Las sugerencias son puntos de partida, no un plan optimizado."
       },
       race: {
         kicker: "Durante · Panel en vivo",
@@ -1654,18 +1649,17 @@ const copy = {
         {
           id: "prepare",
           phase: "Antes",
-          title: "Preparar sesión",
-          body: "Llega a cada sesión conociendo ya el circuito. Elige un circuito y un coche y planifica la próxima sesión con el conocimiento del circuito y tu propio historial, lado a lado.",
+          title: "Repasar el circuito",
+          body: "Llega a cada sesión conociendo ya el circuito. Elige un circuito y un coche y estúdialo con el conocimiento del circuito y tu propio historial, lado a lado.",
           items: [
-            "Vista general del circuito con un mapa interactivo y curvas numeradas",
-            "Notas curva a curva: marcha, velocidad, frenada y vértice cuando hay datos",
-            "Pit lane, speed trap, zonas DRS y gestión de energía",
-            "Neumáticos y reglajes a considerar para el coche elegido",
-            "Duración de carrera, clima y contexto de Safety Car / VSC",
-            "Pautas para libres, clasificación y carrera según la sesión que planificas",
-            "Tus sesiones y reglajes anteriores en ese circuito"
+            "Gratis: un mapa interactivo numerado con su longitud, y un visor a pantalla completa con zoom, desplazamiento y giro",
+            "Gratis: las zonas DRS de los coches anteriores; las zonas del Modo Recta y los puntos del modo Adelantamiento de los coches 2026, nunca renombrados",
+            "Jax Pro · Curvas: notas curva a curva y análisis del circuito",
+            "Jax Pro · Reglajes: tus reglajes aquí con su sesión, valoración y condiciones, junto a un punto de partida sugerido",
+            "Jax Pro · Combustible y neumáticos: tu última carrera comparable — juegos, paradas, incidentes y resultado — junto a una estrategia sugerida",
+            "Jax Pro · Mis datos: cada sesión en ese circuito, marcada según lo comparable que sea"
           ],
-          note: "La cobertura varía según el circuito y el coche; la información que falta se indica en lugar de suponerse.",
+          note: "La cobertura varía según el circuito y el coche; la información que falta se indica en lugar de suponerse, y nada se inventa para llenar un hueco.",
           shots: ["prepareMap", "prepareCorners"]
         },
         {
@@ -1831,8 +1825,8 @@ const copy = {
         },
         {
           phase: "before",
-          title: "Prepara la sesión",
-          body: "Opcional, pero vale la pena. Abre Preparar sesión desde Inicio, elige circuito y coche, y repasa la pista — o cambia a la vista de sesión para planificar libres, clasificación o carrera.",
+          title: "Repasa el circuito",
+          body: "Opcional, pero vale la pena. Abre Repasar el circuito desde Inicio, elige circuito y coche, y repasa el mapa. Con Jax Pro, abre debajo Curvas, Reglajes, Combustible y neumáticos y Mis datos.",
           shot: "prepare"
         },
         {
@@ -1902,7 +1896,7 @@ const copy = {
         ["¿Es solo un panel de telemetría?", "No. El panel en vivo es una parte. JMD también te ayuda a preparar la sesión, te da los mensajes de voz de Jax y un muro de boxes completo mientras conduces, y guarda tu historial, reglajes, trazas de vuelta y Race Replay después."],
         ["¿Por qué algunas sesiones no tienen Race Replay?", "Race Replay es para carreras y sprints captados con suficiente detalle. Libres, clasificación y contrarreloj tienen su propio análisis centrado en el ritmo."],
         ["¿Dónde se guardan mis datos?", "En tu dispositivo. El historial de sesiones, el historial de carrera, las trazas de vuelta y los reglajes viven en el almacenamiento privado de la app, y nada se publica ni se comparte con otros pilotos. Si iCloud está disponible, la app también puede respaldar tu historial de sesiones, tus ligas y tu historial de carrera en tu propio contenedor privado de iCloud, que nosotros no podemos leer; las trazas de vuelta se quedan en tu dispositivo, salvo si archivas allí una sesión con Jax Pro. Consulta la política de privacidad para más detalles."],
-        ["¿Qué incluyen Gratis y Jax Pro?", "Gratis incluye el Panel completo, la clasificación completa, las pestañas GAME, ME y SETUP del muro de boxes, la vista general del circuito en Preparar sesión, cada sesión guardada, tu última sesión con el detalle de las vueltas 1 a 10 (cada sesión nueva la sustituye), estadísticas de todas tus sesiones, los avisos urgentes de seguridad de Jax y tu vuelta en la línea, Consejos de carrera y la copia en iCloud. Jax Pro añade el ingeniero de carrera Jax completo, tiempos EN VIVO, las pestañas COCHE, MAP y TRACE, cada sesión grabada con Jax Pro conservada y abierta completa, el tiempo que quieras, los valores y la gestión de tus reglajes, y una preparación personalizada: análisis del circuito, Mis datos y el plan de sesión."],
+        ["¿Qué incluyen Gratis y Jax Pro?", "Gratis incluye el Panel completo, la clasificación completa, las pestañas GAME, ME y SETUP del muro de boxes, el mapa del circuito y sus zonas en Repasar el circuito, cada sesión guardada, tu última sesión con el detalle de las vueltas 1 a 10 (cada sesión nueva la sustituye), estadísticas de todas tus sesiones, los avisos urgentes de seguridad de Jax y tu vuelta en la línea, Consejos de carrera y la copia en iCloud. Jax Pro añade el ingeniero de carrera Jax completo, tiempos EN VIVO, las pestañas COCHE, MAP y TRACE, cada sesión grabada con Jax Pro conservada y abierta completa, el tiempo que quieras, los valores y la gestión de tus reglajes, y el resto de Repasar el circuito: las curvas, tus reglajes y carreras junto a las sugerencias, y Mis datos."],
         ["¿Cómo funcionan la prueba y las suscripciones?", "La app describe una prueba introductoria de 14 días en los planes mensual y anual de Jax Pro. La elegibilidad, los precios locales y la oferta exacta que muestra Apple pueden variar; revisa la hoja de compra de Apple antes de confirmar. Apple factura y renueva la suscripción salvo que la canceles en los ajustes de suscripciones de tu cuenta de Apple. Puedes restaurar compras en JMD."],
         ["¿Cómo cancelo o solicito un reembolso?", "Gestiona o cancela Jax Pro en los ajustes de suscripciones de tu cuenta de Apple. La cancelación detiene la próxima renovación, pero normalmente no revierte un cobro existente. Apple controla la facturación y los reembolsos del App Store; usa el soporte de compras de Apple para solicitar un reembolso o escribe a support@jaxmaxdelta.com para obtener ayuda con JMD."],
         ["¿Dónde puedo descargarlo?", "Jax Max Delta se prepara para su lanzamiento en el App Store. El enlace de descarga aparecerá en este sitio en cuanto esté disponible."],
@@ -2054,7 +2048,7 @@ const copy = {
       suggest: "¿Tienes una idea? Sugiere una función",
       groups: [
         ["Disponible ahora · R1", [
-          "Preparar sesión: mapa del circuito, curvas, neumáticos, reglajes y contexto de sesión",
+          "Repasar el circuito: mapa y zonas, curvas, reglajes, combustible y neumáticos y tus propias sesiones",
           "Panel en vivo",
           "Mensajes de voz y coaching contextual de Jax, ajustables en plena sesión",
           "Muro de boxes: tiempos, mapa en vivo, estado del coche, trazas de vuelta, reglajes y detalles del juego y la sesión",
@@ -2292,14 +2286,14 @@ function cloneLocalizedLegal(lang, source) {
     return {
       title: "Conditions d'utilisation",
       intro: "Ces conditions régissent votre utilisation de Jax Max Delta et de ses fonctions gratuites et Jax Pro.",
-      updated: "Dernière mise à jour : 12 décembre 2026",
+      updated: "Dernière mise à jour : 13 décembre 2026",
       sections: termsSections("fr")
     };
   }
   return {
     title: "Términos de uso",
     intro: "Estos términos rigen el uso de Jax Max Delta y sus funciones Gratis y Jax Pro.",
-    updated: "Última actualización: 12 de diciembre de 2026",
+    updated: "Última actualización: 13 de diciembre de 2026",
     sections: termsSections("es")
   };
 }
@@ -2450,7 +2444,7 @@ function termsSections(lang) {
     ["Exploitant et acceptation", "Jax Max Delta est un produit détenu et exploité par <strong>Camilore Inc.</strong> Sous réserve de la signature des documents de transfert applicables, Camilore Inc. en a assumé la propriété et l'exploitation le 8 octobre 2026. En téléchargeant ou en utilisant JMD, vous acceptez ces conditions et les conditions applicables de l'App Store. Votre licence d'utilisation de l'app est régie par le contrat de licence d'utilisateur final standard d'Apple (Licensed Application End User License Agreement); ces conditions le complètent."],
     ["Produit indépendant et marques", "Jax Max Delta est un compagnon de télémétrie indépendant. Il n'est ni affilié, ni commandité, ni approuvé par Formula 1, la FIA, EA, Codemasters, une écurie ou tout autre titulaire de droits mentionné. Les noms et marques appartiennent à leurs propriétaires respectifs."],
     ["Utilisation permise", "Camilore vous accorde un droit limité, personnel, non exclusif, non transférable et révocable d'utiliser JMD sur des appareils compatibles. N'utilisez pas l'app illégalement, n'en contournez pas la sécurité et respectez les règles de votre ligue, événement, plateforme et jeu."],
-    ["Version gratuite et Jax Pro", "La version gratuite comprend le tableau de bord et le classement complets, les alertes de sécurité urgentes de Jax et votre tour à la ligne, certaines vues du mur des stands et de préparation, la sauvegarde iCloud, votre dernière session avec le détail des tours 1 à 10 (chaque nouvelle session remplace la précédente) et des statistiques sur toutes vos sessions. Jax Pro ajoute l'ingénieur de course Jax complet, des vues en direct, la planification, la bibliothèque de réglages, chaque session enregistrée avec Jax Pro, conservée aussi longtemps que vous le souhaitez, avec le détail des tours pour les types de session que vous choisissez, l'archive iCloud des sessions et les performances de carrière. L'écran d'achat décrit l'offre achetée."],
+    ["Version gratuite et Jax Pro", "La version gratuite comprend le tableau de bord et le classement complets, les alertes de sécurité urgentes de Jax et votre tour à la ligne, certaines vues du mur des stands, la carte du circuit et ses zones dans Réviser le circuit (rien d'autre dans Réviser le circuit), les conseils de course, la sauvegarde iCloud, votre dernière session avec le détail des tours 1 à 10 (chaque nouvelle session remplace la précédente) et des statistiques sur toutes vos sessions. Jax Pro ajoute l'ingénieur de course Jax complet, des vues en direct, tout le reste de Réviser le circuit (Virages, Réglages, Carburant et pneus, Mes données, à partir de vos courses passées sur le circuit, avec les réglages et stratégies suggérés là où JMD les a publiés), les valeurs et comparaisons de vos réglages, chaque session enregistrée avec Jax Pro, conservée aussi longtemps que vous le souhaitez, avec le détail des tours pour les types de session que vous choisissez, l'archive iCloud des sessions et les performances de carrière. Les réglages et stratégies suggérés sont des points de départ pour les conditions qu'ils indiquent, et non un plan ni un résultat garanti. L'écran d'achat décrit l'offre achetée."],
     ["Abonnements et essai", "Jax Pro est offert par abonnements mensuel et annuel à renouvellement automatique. L'app décrit actuellement un essai de lancement de 14 jours pour les deux forfaits; l'admissibilité et l'offre réelle peuvent varier. La feuille d'achat Apple affiche le prix local, la période et l'essai avant confirmation."],
     ["Renouvellement, annulation, restauration et remboursements", "Apple facture votre compte et renouvelle l'abonnement sauf annulation dans les réglages d'abonnements de votre compte Apple. Utilisez Restaurer les achats dans JMD pour un achat admissible. Apple contrôle la facturation et les remboursements. Pour l'aide JMD : support@jaxmaxdelta.com."],
     ["Données après l'abonnement", "La fin de Jax Pro ne supprime pas les sessions ni les réglages enregistrés avec Jax Pro. Ils restent listés avec leur résumé; ouvrir leur détail demande de nouveau Jax Pro, et le renouvellement en rétablit l'accès. Les sessions enregistrées sans Jax Pro suivent la règle gratuite : la dernière est conservée et chaque nouvelle session la remplace."],
@@ -2467,7 +2461,7 @@ function termsSections(lang) {
     ["Operador y aceptación", "Jax Max Delta es un producto propiedad de <strong>Camilore Inc.</strong> y operado por esta empresa. Sujeto a la firma de la documentación de transferencia aplicable, Camilore Inc. asumió la propiedad y operación el 8 de octubre de 2026. Al descargar o usar JMD, aceptas estos términos y los términos aplicables del App Store. Tu licencia de uso de la app se rige por el contrato de licencia de usuario final estándar de Apple (Licensed Application End User License Agreement); estos términos lo complementan."],
     ["Producto independiente y marcas", "Jax Max Delta es un compañero de telemetría independiente. No está afiliado, patrocinado ni respaldado por Formula 1, FIA, EA, Codemasters, ningún equipo ni otro titular de derechos mencionado. Los nombres y marcas pertenecen a sus respectivos propietarios."],
     ["Uso permitido", "Camilore te concede un derecho limitado, personal, no exclusivo, intransferible y revocable para usar JMD en dispositivos compatibles. No uses la app ilegalmente ni eludas su seguridad, y respeta las reglas de tu liga, evento, plataforma y juego."],
-    ["Gratis y Jax Pro", "Gratis incluye el Panel y la clasificación completos, los avisos urgentes de seguridad de Jax y tu vuelta en la línea, algunas vistas del muro de boxes y de preparación, copia en iCloud, tu última sesión con el detalle de las vueltas 1 a 10 (cada sesión nueva sustituye a la anterior) y estadísticas de todas tus sesiones. Jax Pro añade el ingeniero de carrera Jax completo, vistas en vivo, planificación, la biblioteca de reglajes, cada sesión grabada con Jax Pro, conservada el tiempo que quieras, con el detalle de las vueltas para los tipos de sesión que elijas, el archivo de sesiones en iCloud y el rendimiento de tu trayectoria. La pantalla de compra describe la oferta que compras."],
+    ["Gratis y Jax Pro", "Gratis incluye el Panel y la clasificación completos, los avisos urgentes de seguridad de Jax y tu vuelta en la línea, algunas vistas del muro de boxes, el mapa del circuito y sus zonas en Repasar el circuito (nada más de Repasar el circuito), Consejos de carrera, copia en iCloud, tu última sesión con el detalle de las vueltas 1 a 10 (cada sesión nueva sustituye a la anterior) y estadísticas de todas tus sesiones. Jax Pro añade el ingeniero de carrera Jax completo, vistas en vivo, todo lo demás de Repasar el circuito (Curvas, Reglajes, Combustible y neumáticos, Mis datos, a partir de tus carreras pasadas en el circuito, con los reglajes y estrategias sugeridos donde JMD los ha publicado), los valores y comparaciones de tus reglajes, cada sesión grabada con Jax Pro, conservada el tiempo que quieras, con el detalle de las vueltas para los tipos de sesión que elijas, el archivo de sesiones en iCloud y el rendimiento de tu trayectoria. Los reglajes y estrategias sugeridos son puntos de partida para las condiciones que indican, no un plan ni un resultado garantizado. La pantalla de compra describe la oferta que compras."],
     ["Suscripciones y prueba", "Jax Pro se ofrece mediante suscripciones mensuales y anuales con renovación automática. La app describe actualmente una prueba introductoria de 14 días en ambos planes; la elegibilidad y la oferta real pueden variar. La hoja de compra de Apple muestra el precio local, periodo y prueba antes de confirmar."],
     ["Renovación, cancelación, restauración y reembolsos", "Apple cobra a tu cuenta y renueva la suscripción salvo que la canceles en los ajustes de suscripciones de tu cuenta de Apple. Usa Restaurar compras en JMD para una compra elegible. Apple controla la facturación y los reembolsos. Para ayuda con JMD: support@jaxmaxdelta.com."],
     ["Datos después de la suscripción", "Terminar Jax Pro no elimina las sesiones ni los reglajes grabados con Jax Pro. Siguen en la lista con su resumen; abrir su detalle requiere Jax Pro de nuevo, y renovar restaura el acceso. Las sesiones grabadas sin Jax Pro siguen la regla gratuita: se conserva la última y cada sesión nueva la sustituye."],
@@ -3088,7 +3082,7 @@ function featureGroup(g, t, lang, index) {
 
 // The guide each How It Works step links to, by step position. Parallel to
 // copy.<lang>.how.steps, which has the same order in every language.
-const STEP_GUIDES = [null, null, "prepare-for-session", null, "dashboard", "jax", "pit-wall", null, "session-history", "session-history", null];
+const STEP_GUIDES = [null, null, "review-track", null, "dashboard", "jax", "pit-wall", null, "session-history", "session-history", null];
 // Screenshots for steps whose copy names none, by the same step position.
 const STEP_SHOTS = ["home", "settingsSetup", null, null, null, "quickJax", null, null, null, null, "settingsSupport"];
 
