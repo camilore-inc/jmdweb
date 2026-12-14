@@ -413,8 +413,8 @@ const GUIDES = {
           }
         ],
         access: {
-          free: ["The setups of the sessions on your iPhone, listed by game, then by track, name, rating and session", "Every new setup captured with its session"],
-          pro: ["Opening a setup's values, comparing, renaming, rating and camera notes", "The setups of every session recorded with Jax Pro, kept as long as you choose"]
+          free: ["The setups of the sessions on your iPhone, listed by game, then by track, name, rating and session", "Your most recent setup opens with its values", "Every new setup captured with its session"],
+          pro: ["Opening every other setup's values, comparing, renaming, rating and camera notes", "The setups of every session recorded with Jax Pro, kept as long as you choose"]
         },
         related: ["session-history", "review-track", "pit-wall"]
       },
@@ -509,7 +509,7 @@ const GUIDES = {
               "Your latest session: its result and summary in full, and its highlights, lap histories, traces and replay for laps 1 to 10; each new session replaces it",
               "Session History: sessions recorded with Jax Pro stay listed, with your statistics",
               "Your career: sessions, laps, results and activity by game, car class, track, session type and date, over every session you record",
-              "Setup library: the setups of the sessions on your iPhone, listed",
+              "Setup library: the setups of the sessions on your iPhone, listed, and your most recent setup opened with its values",
               "Jax: urgent safety calls — Safety Car, VSC, red, yellow and blue flags, a penalty given to you, a stopped car ahead, traffic as you leave the pits — plus pit-lane speed limit reminders, your own fastest lap, your finishing position, and your lap at the line (lap number, lap time and, in a race, the gap to the car ahead)",
               "Time Trial live timing and lap recording",
               "Racing Tips, the built-in demos, settings, privacy, support and iCloud Backup"
@@ -523,7 +523,7 @@ const GUIDES = {
               "Every session you record with Jax Pro kept: details, highlights, lap histories, traces and replay, with every lap for the session types you choose",
               "Your iCloud session archive, by hand or automatically, to free space on your iPhone",
               "Career performance: average start and finish, weather, and where your sessions are",
-              "Your setups' values, comparisons, names and ratings, wherever they appear",
+              "Every setup's values beyond your most recent one, comparisons, names and ratings, wherever they appear",
               "Review Track: corners and circuit analysis, your setups beside a suggested starting point, fuel & tyre history beside a suggested strategy, and My Data"
             ]
           },
@@ -939,8 +939,8 @@ const GUIDES = {
           }
         ],
         access: {
-          free: ["Les réglages des sessions de votre iPhone, listés par jeu, puis par circuit, nom, note et session", "Chaque nouveau réglage enregistré avec sa session"],
-          pro: ["Ouvrir les valeurs d’un réglage, comparer, renommer, noter et noter la caméra", "Les réglages de chaque session enregistrée avec Jax Pro, conservés aussi longtemps que vous le souhaitez"]
+          free: ["Les réglages des sessions de votre iPhone, listés par jeu, puis par circuit, nom, note et session", "Votre réglage le plus récent s’ouvre avec ses valeurs", "Chaque nouveau réglage enregistré avec sa session"],
+          pro: ["Ouvrir les valeurs de tous les autres réglages, comparer, renommer, noter et noter la caméra", "Les réglages de chaque session enregistrée avec Jax Pro, conservés aussi longtemps que vous le souhaitez"]
         },
         related: ["session-history", "review-track", "pit-wall"]
       },
@@ -1035,7 +1035,7 @@ const GUIDES = {
               "Votre dernière session : son résultat et son résumé en entier, et ses faits marquants, historique des tours, tracés et replay pour les tours 1 à 10 ; chaque nouvelle session la remplace",
               "Historique des sessions : les sessions enregistrées avec Jax Pro restent listées, avec vos statistiques",
               "Votre carrière : sessions, tours, résultats et activité par jeu, catégorie de voiture, circuit, type de session et date, sur chaque session enregistrée",
-              "Bibliothèque de réglages : les réglages des sessions de votre iPhone, listés",
+              "Bibliothèque de réglages : les réglages des sessions de votre iPhone, listés, et votre réglage le plus récent ouvert avec ses valeurs",
               "Jax : les alertes de sécurité urgentes — voiture de sécurité, VSC, drapeaux rouge, jaune et bleu, une pénalité qui vous est infligée, une voiture arrêtée devant, le trafic à la sortie des stands — ainsi que les rappels de limite de vitesse dans la voie des stands, votre meilleur tour, votre position à l’arrivée, et votre tour à la ligne (numéro du tour, temps et, en course, l’écart avec la voiture devant)",
               "Le chronométrage en direct et l’enregistrement des tours en contre-la-montre",
               "Les conseils de course, les démos intégrées, les paramètres, la confidentialité, l’assistance et la sauvegarde iCloud"
@@ -1049,7 +1049,7 @@ const GUIDES = {
               "Chaque session enregistrée avec Jax Pro conservée : détails, faits marquants, historique des tours, tracés et replay, avec chaque tour pour les types de session que vous choisissez",
               "Votre archive iCloud des sessions, vous-même ou automatiquement, pour libérer de l’espace sur votre iPhone",
               "Les performances de carrière : départ et arrivée moyens, météo, et où se trouvent vos sessions",
-              "Les valeurs de vos réglages, leurs comparaisons, noms et notes, partout où ils apparaissent",
+              "Les valeurs de tous vos réglages au-delà du plus récent, leurs comparaisons, noms et notes, partout où ils apparaissent",
               "Réviser le circuit : virages et analyse du circuit, vos réglages à côté d’un point de départ suggéré, l’historique carburant et pneus à côté d’une stratégie suggérée, et Mes données"
             ]
           },
@@ -1465,8 +1465,8 @@ const GUIDES = {
           }
         ],
         access: {
-          free: ["Los reglajes de las sesiones de tu iPhone, en la lista por juego y después por circuito, nombre, valoración y sesión", "Cada reglaje nuevo se guarda con su sesión"],
-          pro: ["Abrir los valores de un reglaje, compararlos, renombrarlos, valorarlos y anotar la cámara", "Los reglajes de cada sesión grabada con Jax Pro, conservados el tiempo que quieras"]
+          free: ["Los reglajes de las sesiones de tu iPhone, en la lista por juego y después por circuito, nombre, valoración y sesión", "Tu reglaje más reciente se abre con sus valores", "Cada reglaje nuevo se guarda con su sesión"],
+          pro: ["Abrir los valores de todos los demás reglajes, compararlos, renombrarlos, valorarlos y anotar la cámara", "Los reglajes de cada sesión grabada con Jax Pro, conservados el tiempo que quieras"]
         },
         related: ["session-history", "review-track", "pit-wall"]
       },
@@ -1561,7 +1561,7 @@ const GUIDES = {
               "Tu última sesión: su resultado y su resumen completos, y sus momentos clave, historial de vueltas, trazas y repetición para las vueltas 1 a 10; cada sesión nueva la sustituye",
               "Historial de sesiones: las sesiones grabadas con Jax Pro siguen en la lista, con tus estadísticas",
               "Tu trayectoria: sesiones, vueltas, resultados y actividad por juego, categoría de coche, circuito, tipo de sesión y fecha, con cada sesión grabada",
-              "Biblioteca de reglajes: los reglajes de las sesiones de tu iPhone, en la lista",
+              "Biblioteca de reglajes: los reglajes de las sesiones de tu iPhone, en la lista, y tu reglaje más reciente abierto con sus valores",
               "Jax: los avisos urgentes de seguridad — coche de seguridad, VSC, banderas roja, amarilla y azul, una penalización que te imponen, un coche parado delante, el tráfico al salir de boxes — además de los recordatorios del límite de velocidad en la calle de boxes, tu vuelta rápida, tu posición final y tu vuelta en la línea (número de vuelta, tiempo y, en carrera, la diferencia con el coche de delante)",
               "El cronometraje en directo y el registro de vueltas en contrarreloj",
               "Los consejos de pilotaje, las demos integradas, los ajustes, la privacidad, el soporte y la copia de seguridad en iCloud"
@@ -1575,7 +1575,7 @@ const GUIDES = {
               "Cada sesión grabada con Jax Pro conservada: detalles, momentos clave, historial de vueltas, trazas y repetición, con cada vuelta para los tipos de sesión que elijas",
               "Tu archivo de sesiones en iCloud, tú mismo o automáticamente, para liberar espacio en tu iPhone",
               "Rendimiento de tu trayectoria: salida y llegada medias, meteorología, y dónde están tus sesiones",
-              "Los valores de tus reglajes, sus comparaciones, nombres y valoraciones, allí donde aparezcan",
+              "Los valores de todos tus reglajes además del más reciente, sus comparaciones, nombres y valoraciones, allí donde aparezcan",
               "Repasar el circuito: curvas y análisis del circuito, tus reglajes junto a un punto de partida sugerido, el historial de combustible y neumáticos junto a una estrategia sugerida, y Mis datos"
             ]
           },
