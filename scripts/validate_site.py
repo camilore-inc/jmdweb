@@ -245,13 +245,29 @@ for path in prerender.pages():
     check("?prerender" not in source, f"{label}: a ?prerender URL leaked into the markup")
 
 # JMD onboarding and settings link directly to this localized guide section.
+voice_pairs = (("Ava", "Tom"), ("Serena", "Arthur"), ("Audrey", "Thomas"), ("Paulina", "Juan"))
+enhanced_label = {"en": "Enhanced", "fr": "améliorée", "es": "mejorada"}
 for lang in ("en", "fr", "es"):
     label = f"{lang}/how-to/jax.html"
     source = (ROOT / label).read_text(encoding="utf-8")
     anchors = re.findall(r'<section\b[^>]*\bid="enhanced-voices"[^>]*>(.*?)</section>', source, re.S)
     check(len(anchors) == 1, f"{label}: needs exactly one Enhanced Voices deep-link target")
     if anchors:
-        check(len(re.findall(r"<li>", anchors[0])) == 3, f"{label}: needs three voice setup steps")
+        steps = re.search(r'<ol class="sub-steps">(.*?)</ol>', anchors[0], re.S)
+        check(steps is not None, f"{label}: missing ordered voice setup steps")
+        if steps:
+            check(len(re.findall(r"<li>", steps[1])) == 3, f"{label}: needs three voice setup steps")
+            for tier in (enhanced_label[lang], "Premium"):
+                check(f"<strong>{tier}</strong>" in steps[1], f"{label}: missing the {tier} download option")
+        example_list = re.search(r"<ul\b[^>]*>(.*?)</ul>", anchors[0], re.S)
+        examples = re.findall(r"<li>(.*?)</li>", example_list[1], re.S) if example_list else []
+        check(len(examples) == len(voice_pairs), f"{label}: needs four regional voice pairs")
+        for feminine, masculine in voice_pairs:
+            check(
+                any(re.search(rf"\b{feminine}\b", row) and re.search(rf"\b{masculine}\b", row)
+                    for row in examples),
+                f"{label}: missing voice pair {feminine} and {masculine}",
+            )
         check("https://support.apple.com/" in anchors[0], f"{label}: missing Apple voice help link")
 
 if FAILURES:

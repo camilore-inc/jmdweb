@@ -3,6 +3,10 @@
 The website has no version number of its own. Entries are dated and name the
 Jax Max Delta app release the site was checked against.
 
+## 2026-12-15 — Jax voice choices on iPhone
+
+- The English, French and Spanish Jax guides now give paired examples of feminine and masculine voices and explain when to download Premium or Enhanced. The live guide keeps the same `#enhanced-voices` link used by JMD R1 and R2.
+
 ## 2026-12-15 — iPhone Enhanced voice guide
 
 - The Jax guide now explains how to download, select and preview Enhanced iPhone voices in English, French and Spanish. The localized guides share the stable `#enhanced-voices` anchor for in-app links.
