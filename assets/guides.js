@@ -479,14 +479,20 @@ const GUIDES = {
           },
           {
             id: "enhanced-voices",
-            h: "Download an Enhanced voice on iPhone",
-            p: ["Jax isn’t limited to a male voice. You can audition the options for English, French or Spanish and choose the voice you prefer, including a feminine voice where offered."],
+            h: "Download an Enhanced or Premium voice on iPhone",
+            p: ["Choose the voice you want for Jax. iPhone offers both feminine and masculine voices in English, French and Spanish."],
             steps: [
               "Open <strong>Settings → Accessibility → Read &amp; Speak → Voices</strong>. On older iOS versions, look for <strong>Spoken Content</strong> instead of Read &amp; Speak.",
-              "Choose English, French or Spanish and the regional variety you prefer. Preview the available voices and tap the Download button for a voice marked <strong>Enhanced</strong> when available. Examples to look for: Ava (US English), Audrey (French, France) or Paulina (Spanish, Mexico); Arthur (UK English) is another option.",
+              "Choose your language and regional accent, then preview the available voices. Download a <strong>Premium</strong> voice for the highest quality when available, or choose an <strong>Enhanced</strong> voice.",
               "Return to Jax Max Delta → <strong>Settings → JAX → Engineer Voice</strong>. Select the downloaded voice and tap <strong>Test Jax Voice</strong>. If it doesn’t appear, check that the download has finished and reopen the app."
             ],
-            note: "Names, accents and quality options depend on the iOS version, device and locale. JMD only lists supported voices. Update the app if the newer options aren’t listed. You do not need to turn on VoiceOver to use Jax. <a class=\"text-link\" href=\"https://support.apple.com/en-us/111798\">Apple Support: adjust and download voices</a>"
+            list: [
+              "<strong>English (US):</strong> Ava (feminine) or Tom (masculine).",
+              "<strong>English (UK):</strong> Serena (feminine) or Arthur (masculine).",
+              "<strong>French (France):</strong> Audrey (feminine) or Thomas (masculine).",
+              "<strong>Spanish (Mexico):</strong> Paulina (feminine) or Juan (masculine)."
+            ],
+            note: "These are examples. Names, accents and the Enhanced or Premium versions you can download depend on your iPhone and iOS version. JMD only lists supported voices. Update the app if the newer options aren’t listed. You do not need to turn on VoiceOver to use Jax. <a class=\"text-link\" href=\"https://support.apple.com/en-us/111798\">Apple Support: adjust and download voices</a>"
           },
           {
             h: "Change it mid-session",
@@ -1016,14 +1022,20 @@ const GUIDES = {
           },
           {
             id: "enhanced-voices",
-            h: "Télécharger une voix améliorée sur iPhone",
-            p: ["Jax n’est pas limité à une voix masculine. Écoutez les options en anglais, en français ou en espagnol et choisissez celle que vous préférez, y compris une voix féminine si elle est offerte."],
+            h: "Télécharger une voix améliorée ou Premium sur iPhone",
+            p: ["Choisissez la voix de Jax qui vous plaît. L’iPhone propose des voix féminines et masculines en anglais, en français et en espagnol."],
             steps: [
               "Ouvrez <strong>Réglages → Accessibilité → Lire et énoncer → Voix</strong>. Sur les anciennes versions d’iOS, cherchez plutôt <strong>Contenu énoncé</strong>.",
-              "Choisissez l’anglais, le français ou l’espagnol, puis la variante régionale voulue. Écoutez les voix proposées et touchez le bouton de téléchargement d’une voix indiquée comme <strong>améliorée</strong>, si elle est offerte. Exemples à rechercher : Ava (anglais des États-Unis), Audrey (français de France) ou Paulina (espagnol du Mexique); Arthur (anglais du Royaume-Uni) est une autre option.",
+              "Choisissez la langue et l’accent régional, puis écoutez les voix offertes. Téléchargez la version <strong>Premium</strong> pour la meilleure qualité si elle est offerte, ou choisissez une voix <strong>améliorée</strong>.",
               "Retournez dans Jax Max Delta → <strong>Paramètres → JAX → Voix de l’ingénieur</strong>. Sélectionnez la voix téléchargée et touchez <strong>Tester la voix Jax</strong>. Si elle n’apparaît pas, vérifiez que le téléchargement est terminé, puis rouvrez l’application."
             ],
-            note: "Les noms, les accents et les options de qualité varient selon la version d’iOS, l’appareil et la région. JMD n’affiche que les voix compatibles. Mettez l’application à jour si les nouvelles options n’apparaissent pas. Il n’est pas nécessaire d’activer VoiceOver pour utiliser Jax. <a class=\"text-link\" href=\"https://support.apple.com/fr-ca/111798\">Assistance Apple : régler et télécharger des voix</a>"
+            list: [
+              "<strong>Anglais (États-Unis) :</strong> Ava (voix féminine) ou Tom (voix masculine).",
+              "<strong>Anglais (Royaume-Uni) :</strong> Serena (voix féminine) ou Arthur (voix masculine).",
+              "<strong>Français (France) :</strong> Audrey (voix féminine) ou Thomas (voix masculine).",
+              "<strong>Espagnol (Mexique) :</strong> Paulina (voix féminine) ou Juan (voix masculine)."
+            ],
+            note: "Ces voix sont données à titre d’exemple. Les noms, les accents et les versions améliorées ou Premium à télécharger varient selon votre iPhone et votre version d’iOS. JMD n’affiche que les voix compatibles. Mettez l’application à jour si les nouvelles options n’apparaissent pas. Il n’est pas nécessaire d’activer VoiceOver pour utiliser Jax. <a class=\"text-link\" href=\"https://support.apple.com/fr-ca/111798\">Assistance Apple : régler et télécharger des voix</a>"
           },
           {
             h: "Le changer en pleine session",
@@ -1553,14 +1565,20 @@ const GUIDES = {
           },
           {
             id: "enhanced-voices",
-            h: "Descargar una voz mejorada en el iPhone",
-            p: ["Jax no se limita a una voz masculina. Escucha las opciones en inglés, francés o español y elige la que prefieras, incluida una voz femenina si está disponible."],
+            h: "Descargar una voz mejorada o Premium en el iPhone",
+            p: ["Elige la voz que prefieras para Jax. El iPhone ofrece voces femeninas y masculinas en inglés, francés y español."],
             steps: [
               "Abre <strong>Configuración (o Ajustes) → Accesibilidad → Lectura y voz → Voces</strong>. En versiones anteriores de iOS, busca <strong>Contenido leído</strong> o <strong>Contenido hablado</strong> en lugar de Lectura y voz.",
-              "Selecciona inglés, francés o español y la variante regional que prefieras. Escucha las voces disponibles y toca el botón de descarga de una voz marcada como <strong>mejorada</strong> si está disponible. Busca, por ejemplo, Ava (inglés de EE. UU.), Audrey (francés de Francia) o Paulina (español de México); Arthur (inglés del Reino Unido) es otra opción.",
+              "Elige el idioma y el acento regional, y escucha las voces disponibles. Descarga una voz <strong>Premium</strong> para obtener la mejor calidad si está disponible, o elige una voz <strong>mejorada</strong>.",
               "Vuelve a Jax Max Delta → <strong>Ajustes → JAX → Voz del ingeniero</strong>. Selecciona la voz descargada y toca <strong>Probar la voz de Jax</strong>. Si no aparece, comprueba que la descarga haya terminado y vuelve a abrir la app."
             ],
-            note: "Los nombres, los acentos y las opciones de calidad dependen de la versión de iOS, el dispositivo y la región. JMD solo muestra las voces compatibles. Actualiza la app si no aparecen las opciones nuevas. No hace falta activar VoiceOver para usar Jax. <a class=\"text-link\" href=\"https://support.apple.com/es-es/111798\">Soporte de Apple: ajustar y descargar voces</a>"
+            list: [
+              "<strong>Inglés (EE. UU.):</strong> Ava (voz femenina) o Tom (voz masculina).",
+              "<strong>Inglés (Reino Unido):</strong> Serena (voz femenina) o Arthur (voz masculina).",
+              "<strong>Francés (Francia):</strong> Audrey (voz femenina) o Thomas (voz masculina).",
+              "<strong>Español (México):</strong> Paulina (voz femenina) o Juan (voz masculina)."
+            ],
+            note: "Estas voces son ejemplos. Los nombres, los acentos y las versiones mejoradas o Premium que puedes descargar dependen de tu iPhone y de la versión de iOS. JMD solo muestra las voces compatibles. Actualiza la app si no aparecen las opciones nuevas. No hace falta activar VoiceOver para usar Jax. <a class=\"text-link\" href=\"https://support.apple.com/es-es/111798\">Soporte de Apple: ajustar y descargar voces</a>"
           },
           {
             h: "Cambiarlo en plena sesión",
