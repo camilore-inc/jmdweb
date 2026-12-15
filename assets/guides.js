@@ -9,7 +9,7 @@
  * the ARB string files and lib/ui). Keep it that way: if the app changes,
  * change the guide. English is the source; keep fr/es in step.
  *
- * Section fields: h (heading), p (paragraphs), steps (numbered), list
+ * Section fields: id (optional deep-link anchor), h (heading), p (paragraphs), steps (numbered), list
  * (bullets), shot / shots (SHOTS keys from site.js), note (small print).
  * `access` lists what is Free and what is Jax Pro; `allFree` marks a guide
  * whose subject is entirely free.
@@ -476,6 +476,17 @@ const GUIDES = {
               "The <strong>Audio Setup Guide</strong> explains how to hear Jax alongside your game's sound: phone speaker, earbuds, a dual-source headset or a mixer."
             ],
             shot: "settingsJax"
+          },
+          {
+            id: "enhanced-voices",
+            h: "Download an Enhanced voice on iPhone",
+            p: ["Jax isn’t limited to a male voice. You can audition the options for English, French or Spanish and choose the voice you prefer, including a feminine voice where offered."],
+            steps: [
+              "Open <strong>Settings → Accessibility → Read &amp; Speak → Voices</strong>. On older iOS versions, look for <strong>Spoken Content</strong> instead of Read &amp; Speak.",
+              "Choose English, French or Spanish and the regional variety you prefer. Preview the available voices and tap the Download button for a voice marked <strong>Enhanced</strong> when available. Examples to look for: Ava (US English), Audrey (French, France) or Paulina (Spanish, Mexico); Arthur (UK English) is another option.",
+              "Return to Jax Max Delta → <strong>Settings → JAX → Engineer Voice</strong>. Select the downloaded voice and tap <strong>Test Jax Voice</strong>. If it doesn’t appear, check that the download has finished and reopen the app."
+            ],
+            note: "Names, accents and quality options depend on the iOS version, device and locale. JMD only lists supported voices. Update the app if the newer options aren’t listed. You do not need to turn on VoiceOver to use Jax. <a class=\"text-link\" href=\"https://support.apple.com/en-us/111798\">Apple Support: adjust and download voices</a>"
           },
           {
             h: "Change it mid-session",
@@ -1004,6 +1015,17 @@ const GUIDES = {
             shot: "settingsJax"
           },
           {
+            id: "enhanced-voices",
+            h: "Télécharger une voix améliorée sur iPhone",
+            p: ["Jax n’est pas limité à une voix masculine. Écoutez les options en anglais, en français ou en espagnol et choisissez celle que vous préférez, y compris une voix féminine si elle est offerte."],
+            steps: [
+              "Ouvrez <strong>Réglages → Accessibilité → Lire et énoncer → Voix</strong>. Sur les anciennes versions d’iOS, cherchez plutôt <strong>Contenu énoncé</strong>.",
+              "Choisissez l’anglais, le français ou l’espagnol, puis la variante régionale voulue. Écoutez les voix proposées et touchez le bouton de téléchargement d’une voix indiquée comme <strong>améliorée</strong>, si elle est offerte. Exemples à rechercher : Ava (anglais des États-Unis), Audrey (français de France) ou Paulina (espagnol du Mexique); Arthur (anglais du Royaume-Uni) est une autre option.",
+              "Retournez dans Jax Max Delta → <strong>Paramètres → JAX → Voix de l’ingénieur</strong>. Sélectionnez la voix téléchargée et touchez <strong>Tester la voix Jax</strong>. Si elle n’apparaît pas, vérifiez que le téléchargement est terminé, puis rouvrez l’application."
+            ],
+            note: "Les noms, les accents et les options de qualité varient selon la version d’iOS, l’appareil et la région. JMD n’affiche que les voix compatibles. Mettez l’application à jour si les nouvelles options n’apparaissent pas. Il n’est pas nécessaire d’activer VoiceOver pour utiliser Jax. <a class=\"text-link\" href=\"https://support.apple.com/fr-ca/111798\">Assistance Apple : régler et télécharger des voix</a>"
+          },
+          {
             h: "Le changer en pleine session",
             p: ["Sur le mur des stands, touchez le bouton <strong>Jax</strong> : vous y trouvez l’interrupteur <strong>Guidage audio Jax</strong> et les catégories de messages, sans quitter la session."],
             shot: "quickJax"
@@ -1528,6 +1550,17 @@ const GUIDES = {
               "La <strong>Guía de configuración de audio</strong> explica cómo oír a Jax junto al sonido del juego: altavoz del teléfono, auriculares, unos cascos con dos fuentes o un mezclador."
             ],
             shot: "settingsJax"
+          },
+          {
+            id: "enhanced-voices",
+            h: "Descargar una voz mejorada en el iPhone",
+            p: ["Jax no se limita a una voz masculina. Escucha las opciones en inglés, francés o español y elige la que prefieras, incluida una voz femenina si está disponible."],
+            steps: [
+              "Abre <strong>Configuración (o Ajustes) → Accesibilidad → Lectura y voz → Voces</strong>. En versiones anteriores de iOS, busca <strong>Contenido leído</strong> o <strong>Contenido hablado</strong> en lugar de Lectura y voz.",
+              "Selecciona inglés, francés o español y la variante regional que prefieras. Escucha las voces disponibles y toca el botón de descarga de una voz marcada como <strong>mejorada</strong> si está disponible. Busca, por ejemplo, Ava (inglés de EE. UU.), Audrey (francés de Francia) o Paulina (español de México); Arthur (inglés del Reino Unido) es otra opción.",
+              "Vuelve a Jax Max Delta → <strong>Ajustes → JAX → Voz del ingeniero</strong>. Selecciona la voz descargada y toca <strong>Probar la voz de Jax</strong>. Si no aparece, comprueba que la descarga haya terminado y vuelve a abrir la app."
+            ],
+            note: "Los nombres, los acentos y las opciones de calidad dependen de la versión de iOS, el dispositivo y la región. JMD solo muestra las voces compatibles. Actualiza la app si no aparecen las opciones nuevas. No hace falta activar VoiceOver para usar Jax. <a class=\"text-link\" href=\"https://support.apple.com/es-es/111798\">Soporte de Apple: ajustar y descargar voces</a>"
           },
           {
             h: "Cambiarlo en plena sesión",

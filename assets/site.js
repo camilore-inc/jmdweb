@@ -3144,7 +3144,7 @@ function guideSection(sec, t, lang, index) {
     ? `<div class="guide-media${keys.length > 1 ? " guide-media--pair" : ""}">${keys.map((key) => shot(key, t, lang)).join("")}</div>`
     : "";
   return `
-    <section class="section guide-section${index % 2 ? " band" : ""}">
+    <section class="section guide-section${index % 2 ? " band" : ""}"${sec.id ? ` id="${sec.id}"` : ""}>
       <div class="wrap">
         <div class="guide-text">
           <h2>${sec.h}</h2>

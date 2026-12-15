@@ -244,6 +244,16 @@ for path in prerender.pages():
     check(len(re.findall(r"<h1\b", source)) == 1, f"{label}: needs exactly one <h1>")
     check("?prerender" not in source, f"{label}: a ?prerender URL leaked into the markup")
 
+# JMD onboarding and settings link directly to this localized guide section.
+for lang in ("en", "fr", "es"):
+    label = f"{lang}/how-to/jax.html"
+    source = (ROOT / label).read_text(encoding="utf-8")
+    anchors = re.findall(r'<section\b[^>]*\bid="enhanced-voices"[^>]*>(.*?)</section>', source, re.S)
+    check(len(anchors) == 1, f"{label}: needs exactly one Enhanced Voices deep-link target")
+    if anchors:
+        check(len(re.findall(r"<li>", anchors[0])) == 3, f"{label}: needs three voice setup steps")
+        check("https://support.apple.com/" in anchors[0], f"{label}: missing Apple voice help link")
+
 if FAILURES:
     print(f"Site validation failed ({len(FAILURES)}):", file=sys.stderr)
     for failure in FAILURES:
