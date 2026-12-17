@@ -1,4 +1,8 @@
-# Racing Tips feed (read by the Jax Max Delta app)
+# Racing Tips feed (read by Jax Max Delta 1.0.15 and earlier)
+
+> **Frozen since 1.0.16.** New tips are published encrypted to `_content/racing_tips/`
+> from the app repository (see `_content/README.md`). This folder stays as it is
+> (version 2026-11-29.2) so older app versions keep working; do not update it.
 
 This folder is **not part of the website**. GitHub Pages does not publish
 folders whose name starts with `_`, so nothing here appears on
