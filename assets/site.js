@@ -133,7 +133,7 @@ const copy = {
       qualifying: "Dashboard in qualifying",
       vscDelta: "VSC delta popup, with the frame glowing yellow",
       pitWallTiming: "Pit Wall — Timing",
-      pitWallVideo: "Pit Wall — Timing, Map and Car",
+      pitWallVideo: "Pit Wall — Timing, Map, Car and Brief",
       pitWallMap: "Pit Wall — Map",
       pitWallCar: "Pit Wall — Car",
       jaxAudio: "Jax audio guidance demo",
@@ -141,7 +141,7 @@ const copy = {
       sessionHistoryLeague: "Session History filtered to one league",
       sessionLeagueSeason: "A session’s LEAGUE & SEASON tags",
       raceResults: "Race results",
-      pitWallHeader: "Pit Wall — LIVE timing, Jax, Past and Settings",
+      pitWallHeader: "Pit Wall — LIVE timing, Brief, Jax, Past and Settings",
       quickJax: "Quick Jax on the Pit Wall",
       setupRating: "A setup with its star rating",
       settingsSetup: "Settings — SETUP",
@@ -213,7 +213,8 @@ const copy = {
           "Live circuit map with every car",
           "Your lap-by-lap table and car health",
           "Lap traces with inputs, ERS and DRS, and lap comparison",
-          "Session setups and game/session configuration"
+          "Session setups and game/session configuration",
+          "Brief with Jax Pro: this circuit's setups, fuel and tyres, one tap away"
         ]
       },
       replay: {
@@ -868,7 +869,7 @@ const copy = {
       qualifying: "Le tableau de bord en qualification",
       vscDelta: "La fenêtre du delta VSC, cadre allumé en jaune",
       pitWallTiming: "Mur des stands — Timing",
-      pitWallVideo: "Mur des stands — Timing, carte et voiture",
+      pitWallVideo: "Mur des stands — Timing, carte, voiture et Briefing",
       pitWallMap: "Mur des stands — Carte",
       pitWallCar: "Mur des stands — Voiture",
       jaxAudio: "Démo du guidage audio de Jax",
@@ -876,7 +877,7 @@ const copy = {
       sessionHistoryLeague: "Historique filtré sur une ligue",
       sessionLeagueSeason: "La ligue et la saison d’une session",
       raceResults: "Résultats de course",
-      pitWallHeader: "Mur des stands — EN DIRECT, Jax, Passées et Paramètres",
+      pitWallHeader: "Mur des stands — EN DIRECT, Briefing, Jax, Passées et Paramètres",
       quickJax: "La voix de Jax sur le mur des stands",
       setupRating: "Un réglage et sa note en étoiles",
       settingsSetup: "Paramètres — RÉGLAGES",
@@ -948,7 +949,8 @@ const copy = {
           "Carte du circuit en direct avec toutes les voitures",
           "Votre tableau tour par tour et l'état de votre voiture",
           "Traces de tour avec commandes, ERS et DRS, et comparaison de tours",
-          "Réglages de la session et configuration du jeu et de la session"
+          "Réglages de la session et configuration du jeu et de la session",
+          "Briefing avec Jax Pro : réglages, carburant et pneus de ce circuit, à un geste"
         ]
       },
       replay: {
@@ -1500,7 +1502,7 @@ const copy = {
       qualifying: "El panel en clasificación",
       vscDelta: "El aviso del delta VSC, con el marco en amarillo",
       pitWallTiming: "Muro de boxes — Timing",
-      pitWallVideo: "Muro de boxes — Timing, mapa y coche",
+      pitWallVideo: "Muro de boxes — Timing, mapa, coche y Briefing",
       pitWallMap: "Muro de boxes — Mapa",
       pitWallCar: "Muro de boxes — Coche",
       jaxAudio: "Demo de la guía de audio de Jax",
@@ -1508,7 +1510,7 @@ const copy = {
       sessionHistoryLeague: "Historial filtrado por una liga",
       sessionLeagueSeason: "La liga y la temporada de una sesión",
       raceResults: "Resultados de carrera",
-      pitWallHeader: "Muro de boxes — EN VIVO, Jax, Anteriores y Ajustes",
+      pitWallHeader: "Muro de boxes — EN VIVO, Briefing, Jax, Anteriores y Ajustes",
       quickJax: "La voz de Jax en el muro de boxes",
       setupRating: "Un reglaje con su valoración en estrellas",
       settingsSetup: "Ajustes — AJUSTES",
@@ -1580,7 +1582,8 @@ const copy = {
           "Mapa del circuito en vivo con todos los coches",
           "Tu tabla vuelta a vuelta y el estado de tu coche",
           "Trazas de vuelta con mandos, ERS y DRS, y comparación de vueltas",
-          "Reglajes de la sesión y configuración del juego y la sesión"
+          "Reglajes de la sesión y configuración del juego y la sesión",
+          "Briefing con Jax Pro: reglajes, combustible y neumáticos de este circuito, a un toque"
         ]
       },
       replay: {

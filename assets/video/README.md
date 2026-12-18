@@ -7,7 +7,7 @@ which is the 0.32.5 App Store preview (0.32.6 changed nothing it shows).
 | Clip                  | Source                                                        | Used by slot          |
 |-----------------------|---------------------------------------------------------------|-----------------------|
 | `live-race.mp4`       | `source/<lang>/live-race.mp4` (Racing Dashboard demo, Monaco) | `dashboardVideo`      |
-| `pit-wall.mp4`        | `source/<lang>/pit-wall.mp4` (PitWall demo: TIMING → MAP → CAR) | `pitWallVideo`      |
+| `pit-wall.mp4`        | `source/<lang>/pit-wall.mp4` (PitWall demo: TIMING → MAP → CAR → Brief, 1.0.16) | `pitWallVideo`      |
 | `after-the-race.mp4`  | `source/<lang>/after-the-race.mp4` (Session History demo: results → Race Replay → lap comparison) | `raceReplayLandscape` |
 | `prepare-session.mp4` | `source/<lang>/prepare-session.mp4` (Session Preparation demo, Spa: map full screen → Corners) | `prepare` |
 | `vsc-delta.mp4`       | app repository `apps/jax_max_delta/assets/previews/<lang>/04_vsc_delta.mp4` | `vscDelta` |

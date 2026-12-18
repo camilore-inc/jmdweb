@@ -149,6 +149,7 @@ const GUIDES = {
             h: "The header",
             p: ["The header always shows the track, air and track temperatures, the rain forecast, the number of cars on track and the session clock."],
             list: [
+              "<strong>Brief</strong> (Jax Pro) opens Review Track on the circuit you are racing, with Setups and Fuel &amp; Tyres open. In a race, the race distance and dry or wet are set from the session. Back returns to the Pit Wall.",
               "<strong>Jax</strong> opens Quick Jax: switch <strong>Jax Audio Guidance</strong> on or off and choose the message categories without leaving the session.",
               "<strong>Past</strong> opens Session History, already filtered to your current game and car. A <strong>RETURN TO PIT WALL</strong> button brings you back.",
               "The <strong>gear</strong> opens Settings without stopping the session.",
@@ -692,6 +693,7 @@ const GUIDES = {
             h: "L’en-tête",
             p: ["L’en-tête affiche toujours le circuit, les températures de l’air et de la piste, la prévision de pluie, le nombre de voitures en piste et l’horloge de session."],
             list: [
+              "<strong>Briefing</strong> (Jax Pro) ouvre Réviser le circuit sur le circuit de votre course, avec Réglages et Carburant et pneus ouverts. En course, la distance et le sec ou la pluie viennent de la session. Retour ramène au mur des stands.",
               "<strong>Jax</strong> ouvre le panneau <strong>Voix de Jax</strong> : activez ou coupez le <strong>Guidage audio Jax</strong> et choisissez les catégories de messages sans quitter la session.",
               "<strong>Passées</strong> ouvre l’historique des sessions, déjà filtré sur votre jeu et votre voiture. Un bouton <strong>RETOUR AU MUR DES STANDS</strong> vous ramène.",
               "L’<strong>engrenage</strong> ouvre les Paramètres sans interrompre la session.",
@@ -1235,6 +1237,7 @@ const GUIDES = {
             h: "La cabecera",
             p: ["La cabecera muestra siempre el circuito, las temperaturas del aire y de la pista, la previsión de lluvia, el número de coches en pista y el reloj de sesión."],
             list: [
+              "<strong>Briefing</strong> (Jax Pro) abre Repasar el circuito en el circuito de tu carrera, con Reglajes y Combustible y neumáticos abiertos. En carrera, la distancia y seco o lluvia vienen de la sesión. Atrás vuelve al muro de boxes.",
               "<strong>Jax</strong> abre el panel de la voz de Jax: activa o desactiva la <strong>Guía de audio de Jax</strong> y elige las categorías de mensajes sin salir de la sesión.",
               "<strong>Anteriores</strong> abre el historial de sesiones, ya filtrado por tu juego y tu coche. Un botón <strong>VOLVER AL MURO DE BOXES</strong> te trae de vuelta.",
               "El <strong>engranaje</strong> abre Ajustes sin detener la sesión.",
