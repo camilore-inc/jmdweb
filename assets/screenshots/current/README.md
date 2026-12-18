@@ -8,7 +8,9 @@ original only with a new capture of the same screen; never edit one by hand.
 **Current set: Jax Max Delta 0.32.6** (captured 2026-11-16 on the iPhone 17 Pro
 Max simulator, 2868 × 1320 landscape, 1320 × 2868 for the three Settings
 shots). Everything on jaxmaxdelta.com comes from 0.32.6 or from the 0.32.5 App
-Store set, whose race-control screens 0.32.6 did not change.
+Store set, whose race-control screens 0.32.6 did not change. The five Pit Wall
+captures (`04`, `04b`, `12`, `13`, `14`) were retaken on 2026-12-18 from 1.0.16
+on the iPhone 18 Pro Max simulator, so they show the Brief button.
 
 Nothing else belongs in `assets/screenshots/` besides `current/` and `web/`:
 the whole folder is publicly served, and `scripts/validate_site.py` fails on any
@@ -45,7 +47,7 @@ some live-demo stills are frames of the preview recordings.
 | `03a-settings-setup.png` (portrait)  | `settings-setup.webp`         | `settingsSetup`                    | Settings → SETUP |
 | `03b-settings-jax.png` (portrait)    | `settings-jax.webp`           | `settingsJax`                      | Settings → JAX |
 | `03c-settings-support.png` (portrait)| `settings-support.webp`       | `settingsSupport`                  | Settings → SUPPORT |
-| `04-quick-jax.png`                   | `quick-jax.webp`              | `quickJax`                         | PitWall demo, Jax button |
+| `04-quick-jax.png`                   | `quick-jax.webp`              | `quickJax`                         | PitWall demo, LIVE, Jax button |
 | `04b-pit-wall-timing.png`            | `pit-wall-header.webp`        | `pitWallHeader`                    | PitWall demo, LIVE |
 | `05-session-league-season.png`       | `session-league-season.webp`  | `sessionLeagueSeason`              | Saved Spa race, SESSION tab |
 | `06-setup-detail-rating.png`         | `setup-rating.webp`           | `setupRating`                      | Setup Library demo |
