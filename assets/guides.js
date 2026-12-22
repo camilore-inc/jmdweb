@@ -176,7 +176,7 @@ const GUIDES = {
           },
           {
             h: "When a new session starts",
-            p: ["If the game moves on to a new session while you're on the Pit Wall, JMD tells you the previous session ended and was saved, and starts following the new one. Tap OK."]
+            p: ["If the game moves on to a new session while you're on the Pit Wall, JMD tells you the previous session ended and was saved, and starts following the new one. The message goes away by itself, or tap OK."]
           }
         ],
         access: {
@@ -281,7 +281,7 @@ const GUIDES = {
           {
             h: "What Review Track doesn't do",
             p: [
-              "It doesn't plan or optimise your race. A suggestion is a starting point for the settings it states, shown only for the exact game, car, circuit, conditions and distance it was made for — a dry suggestion is never shown for a wet race. Suggestions are being added circuit by circuit; where there's none yet, JMD says so rather than filling one in.",
+              "It doesn't plan or optimise your race. A suggestion is a starting point for the settings it states, shown only for the exact game, car, circuit and conditions it was made for — a dry suggestion is never shown for a wet race. At a race distance it wasn't made for, the stop laps and the setup's fuel are scaled by race length and marked “Est.”. Where there's no suggestion, JMD says so rather than filling one in.",
               "Practice, qualifying and Time Trial are not race strategies, so they never appear as one. Fuel use isn't recorded lap by lap, so your history doesn't show it."
             ]
           }
@@ -720,7 +720,7 @@ const GUIDES = {
           },
           {
             h: "Quand une nouvelle session commence",
-            p: ["Si le jeu passe à une nouvelle session pendant que vous êtes sur le mur des stands, JMD vous indique que la session précédente est terminée et enregistrée, puis suit la nouvelle. Touchez OK."]
+            p: ["Si le jeu passe à une nouvelle session pendant que vous êtes sur le mur des stands, JMD vous indique que la session précédente est terminée et enregistrée, puis suit la nouvelle. Le message disparaît tout seul, ou touchez OK."]
           }
         ],
         access: {
@@ -825,7 +825,7 @@ const GUIDES = {
           {
             h: "Ce que Réviser le circuit ne fait pas",
             p: [
-              "Il ne planifie ni n’optimise votre course. Une suggestion est un point de départ pour les réglages de jeu qu’elle indique, affichée seulement pour le jeu, la voiture, le circuit, les conditions et la distance exacts pour lesquels elle a été faite — une suggestion pour le sec n’est jamais affichée pour une course sous la pluie. Les suggestions s’ajoutent circuit par circuit ; quand il n’y en a pas encore, JMD le dit au lieu d’en inventer une.",
+              "Il ne planifie ni n’optimise votre course. Une suggestion est un point de départ pour les réglages de jeu qu’elle indique, affichée seulement pour le jeu, la voiture, le circuit et les conditions exacts pour lesquels elle a été faite — une suggestion pour le sec n’est jamais affichée pour une course sous la pluie. À une distance de course pour laquelle elle n’a pas été faite, les tours d’arrêt et le carburant du réglage sont ajustés à la longueur de la course et marqués « Estim. ». Quand il n’y a pas de suggestion, JMD le dit au lieu d’en inventer une.",
               "Les essais, la qualification et le contre-la-montre ne sont pas des stratégies de course : ils n’apparaissent jamais comme telles. La consommation n’est pas enregistrée tour par tour, donc votre historique ne l’affiche pas."
             ]
           }
@@ -1264,7 +1264,7 @@ const GUIDES = {
           },
           {
             h: "Cuando empieza una nueva sesión",
-            p: ["Si el juego pasa a una nueva sesión mientras estás en el muro de boxes, JMD te avisa de que la sesión anterior terminó y se guardó, y empieza a seguir la nueva. Toca OK."]
+            p: ["Si el juego pasa a una nueva sesión mientras estás en el muro de boxes, JMD te avisa de que la sesión anterior terminó y se guardó, y empieza a seguir la nueva. El mensaje desaparece solo, o toca OK."]
           }
         ],
         access: {
@@ -1369,7 +1369,7 @@ const GUIDES = {
           {
             h: "Lo que Repasar el circuito no hace",
             p: [
-              "No planifica ni optimiza tu carrera. Una sugerencia es un punto de partida para los ajustes que indica, y solo se muestra para el juego, coche, circuito, condiciones y distancia exactos para los que se hizo: una sugerencia de seco nunca se muestra para una carrera en lluvia. Las sugerencias se añaden circuito a circuito; donde aún no hay ninguna, JMD lo dice en vez de inventarla.",
+              "No planifica ni optimiza tu carrera. Una sugerencia es un punto de partida para los ajustes que indica, y solo se muestra para el juego, coche, circuito y condiciones exactos para los que se hizo: una sugerencia de seco nunca se muestra para una carrera en lluvia. A una distancia de carrera para la que no se hizo, las vueltas de parada y el combustible del reglaje se ajustan a la duración de la carrera y se marcan con «Est.». Donde no hay sugerencia, JMD lo dice en vez de inventarla.",
               "Los libres, la clasificación y la contrarreloj no son estrategias de carrera, así que nunca aparecen como tales. El consumo no se registra vuelta a vuelta, así que tu historial no lo muestra."
             ]
           }
