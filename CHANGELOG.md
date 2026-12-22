@@ -3,6 +3,12 @@
 The website has no version number of its own. Entries are dated and name the
 Jax Max Delta app release the site was checked against.
 
+## 2026-12-22 — Checked against app 1.0.19
+
+- Review Track guide (EN/FR/ES): a suggestion at a race distance it wasn't made for is scaled by race length and marked "Est.", stop laps and setup fuel alike; the old text said it was never shown.
+- Pit Wall guide (EN/FR/ES): the "New session detected" message goes away by itself.
+- Track data pack 2026-12-22.1: Imola fuel 36 kg, corner numbers at Spa and Monaco, no DRS wording for 2026 cars.
+
 ## 2026-12-15 — Jax voice choices on iPhone
 
 - The English, French and Spanish Jax guides now give paired examples of feminine and masculine voices and explain when to download Premium or Enhanced. The live guide keeps the same `#enhanced-voices` link used by JMD R1 and R2.
