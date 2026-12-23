@@ -3,6 +3,11 @@
 The website has no version number of its own. Entries are dated and name the
 Jax Max Delta app release the site was checked against.
 
+## 2026-12-23 — Checked against app 1.0.20
+
+- Dashboard guide (EN/FR/ES): a gap marked "~" is an estimate.
+- Review Track guide (EN/FR/ES): the new Practice & Qualifying section, and Straight Mode zones that are the game's own where we recorded them.
+
 ## 2026-12-22 — Checked against app 1.0.19
 
 - Review Track guide (EN/FR/ES): a suggestion at a race distance it wasn't made for is scaled by race length and marked "Est.", stop laps and setup fuel alike; the old text said it was never shown.
