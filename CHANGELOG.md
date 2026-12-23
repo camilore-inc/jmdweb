@@ -5,6 +5,7 @@ Jax Max Delta app release the site was checked against.
 
 ## 2026-12-23 — Checked against app 1.0.20
 
+- Our story page (EN/FR/ES): the app is tested against many recorded races; no number and no "before every release".
 - Dashboard guide (EN/FR/ES): a gap marked "~" is an estimate.
 - Review Track guide (EN/FR/ES): the new Practice & Qualifying section, and Straight Mode zones that are the game's own where we recorded them.
 
