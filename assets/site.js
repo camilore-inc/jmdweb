@@ -2129,7 +2129,7 @@ const BLOG_POSTS = {
         ]],
         ["Tested in real races", [
           "I race every week in a league on Xbox. We meet on Discord to have fun and race, and I'm always in the cockpit: no chase cam, no T-cam. It's the closest thing to sitting in the car.",
-          "So I test Jax the only way that counts: racing, almost every week. I record my league races, and dozens of those real recordings are replayed through a test bench before every release, so a change that would break Jax in a real race gets caught, I hope, before it ever reaches you."
+          "So I test Jax the only way that counts: racing, almost every week. I record my league races, and I replay many of those real recordings through a test bench as I build the app, so a change that would break Jax in a real race gets caught, I hope, before it ever reaches you."
         ]],
         ["Where I've been", [
           "If you follow my YouTube channel, Sparky F1 Sim, you've noticed it has been quieter these past months. That's where the time went: every hour I wasn't racing, I spent building and testing Jax Max Delta. Now Jax rides along in every race."
@@ -2185,7 +2185,7 @@ const BLOG_POSTS = {
         ]],
         ["Testé en vraies courses", [
           "Je cours chaque semaine dans une ligue sur Xbox. On se retrouve sur Discord pour avoir du plaisir et courir, et je suis toujours en cockpit : pas de vue poursuite, pas de T-cam. C'est ce qui se rapproche le plus d'être assis dans la voiture.",
-          "Alors je teste Jax de la seule façon qui compte : en course, presque chaque semaine. J'enregistre mes courses de ligue, et des dizaines de ces enregistrements réels sont rejoués sur un banc d'essai avant chaque version, pour qu'un changement qui briserait Jax en vraie course soit attrapé, je l'espère, avant de se rendre jusqu'à vous."
+          "Alors je teste Jax de la seule façon qui compte : en course, presque chaque semaine. J'enregistre mes courses de ligue, et je rejoue beaucoup de ces enregistrements réels sur un banc d'essai pendant que je développe l'app, pour qu'un changement qui briserait Jax en vraie course soit attrapé, je l'espère, avant de se rendre jusqu'à vous."
         ]],
         ["Où j'étais passé", [
           "Si vous suivez ma chaîne YouTube, Sparky F1 Sim, vous avez remarqué qu'elle a été plus tranquille ces derniers mois. Voilà où le temps est allé : chaque heure où je ne courais pas, je l'ai passée à bâtir et à tester Jax Max Delta. Maintenant, Jax m'accompagne dans chaque course."
@@ -2241,7 +2241,7 @@ const BLOG_POSTS = {
         ]],
         ["Probado en carreras reales", [
           "Corro cada semana en una liga en Xbox. Nos juntamos en Discord para divertirnos y competir, y siempre voy en vista cockpit: sin cámara de persecución, sin T-cam. Es lo más parecido a estar sentado en el coche.",
-          "Así que pruebo a Jax de la única forma que cuenta: corriendo, casi todas las semanas. Grabo mis carreras de liga, y decenas de esas grabaciones reales se reproducen en un banco de pruebas antes de cada versión, para que un cambio que rompería a Jax en una carrera real se detecte, eso espero, antes de llegar a ti."
+          "Así que pruebo a Jax de la única forma que cuenta: corriendo, casi todas las semanas. Grabo mis carreras de liga, y reproduzco muchas de esas grabaciones reales en un banco de pruebas mientras desarrollo la app, para que un cambio que rompería a Jax en una carrera real se detecte, eso espero, antes de llegar a ti."
         ]],
         ["Dónde he estado", [
           "Si sigues mi canal de YouTube, Sparky F1 Sim, habrás notado que ha estado más tranquilo estos últimos meses. Ahí se fue el tiempo: cada hora que no estaba corriendo, la dediqué a construir y probar Jax Max Delta. Ahora Jax me acompaña en cada carrera."
