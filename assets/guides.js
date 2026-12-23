@@ -54,7 +54,7 @@ const GUIDES = {
             ],
             list: [
               "<strong>Top bar</strong>: your position, the lap counter with the number of cars still running in brackets, the shift lights, and the rain forecast for 5, 15 and 30 minutes.",
-              "<strong>Second row</strong>: the gap to the car ahead and the car behind, with your battery (ERS) level and mode between them. Gaps stay masked during the opening lap so they never mislead you.",
+              "<strong>Second row</strong>: the gap to the car ahead and the car behind, with your battery (ERS) level and mode between them. A gap marked “~” is an estimate, shown until the app can time it. Gaps stay masked during the opening lap so they never mislead you.",
               "<strong>Left</strong>: brake bias, differential, the four tyres (temperature and wear, with the compound in the middle), then engine, brake, air and track temperatures.",
               "<strong>Centre</strong>: the flag, your live delta, your gear and your speed.",
               "<strong>Right</strong>: pit window and fuel, wing and damage, then NOW, LAST, BEST and OVERALL lap times and your three sectors.",
@@ -259,7 +259,7 @@ const GUIDES = {
           {
             h: "The map comes first, free",
             p: [
-              "The circuit map opens the screen, with its length and numbered corners. For F1 24 and F1 25 cars it draws the DRS zones; for 2026 cars, the Straight Mode zones and Overtake points the FIA published, never DRS. A legend names exactly what is drawn.",
+              "The circuit map opens the screen, with its length and numbered corners. For F1 24 and F1 25 cars it draws the DRS zones; for 2026 cars, the Straight Mode zones (the game's own where we recorded them, the FIA's elsewhere) and the Overtake points the FIA published, never DRS. A legend names exactly what is drawn.",
               "The zones are the published real-world layout: JMD has not confirmed each one in the game, which can differ. Where a circuit's 2026 information isn't published yet, or a zone doesn't apply, JMD says so instead of drawing one."
             ],
             shot: "prepare"
@@ -269,10 +269,11 @@ const GUIDES = {
             p: ["Tap the expand control to open the full-screen viewer. Pinch to zoom (up to 6×), drag to pan, rotate with two fingers or the rotate button, and double tap to reset. The map can't get lost off screen, whatever you do."]
           },
           {
-            h: "Four Jax Pro sections",
-            p: ["Under the map, four sections open and close independently:"],
+            h: "Five Jax Pro sections",
+            p: ["Under the map, five sections open and close independently:"],
             list: [
               "<strong>Corners</strong>: corner-by-corner notes, then what the circuit asks of the car — engineering facts, takeaways, its character and comparable circuits.",
+              "<strong>Practice &amp; Qualifying</strong>: three objectives for each, in order.",
               "<strong>Setups</strong>: the setups you used here with this game and car, each with its session, date, rating and conditions and a link to the session; a suggested starting point from the JMD team where one has been published, compared with your latest; and what the circuit asks of a setup.",
               "<strong>Fuel &amp; Tyres</strong>: choose a 25%, 35% or 50% race and dry, wet or mixed conditions. Your last comparable race — set by set, its stops, what was recorded during it and how it ended — sits beside a suggested strategy where one exists. Then pit loss, pit-lane risk and the tyre profile.",
               "<strong>My Data</strong>: every session you recorded at this circuit, labelled this game and car, game or car unknown, or other game or car. Tap one to open it."
@@ -288,7 +289,7 @@ const GUIDES = {
         ],
         access: {
           free: ["The circuit map: length, numbered corners, DRS or 2026 zones with their legend", "The full-screen map viewer, with zoom, pan and rotate"],
-          pro: ["Corners: corner-by-corner notes and circuit analysis", "Setups: yours beside a suggested starting point", "Fuel & Tyres: your last comparable race beside a suggested strategy", "My Data: every session you recorded here, one tap from its review"]
+          pro: ["Corners: corner-by-corner notes and circuit analysis", "Practice & Qualifying: three objectives for each", "Setups: yours beside a suggested starting point", "Fuel & Tyres: your last comparable race beside a suggested strategy", "My Data: every session you recorded here, one tap from its review"]
         },
         related: ["setups", "session-history", "racing-tips"]
       },
@@ -598,7 +599,7 @@ const GUIDES = {
             ],
             list: [
               "<strong>Barre du haut</strong> : votre position, le compteur de tours avec entre parenthèses le nombre de voitures encore en course, les témoins de changement de rapport et la prévision de pluie à 5, 15 et 30 minutes.",
-              "<strong>Deuxième rangée</strong> : l’écart avec la voiture devant et celle derrière, avec entre les deux le niveau et le mode de votre batterie (ERS). Les écarts restent masqués au premier tour pour ne jamais vous induire en erreur.",
+              "<strong>Deuxième rangée</strong> : l’écart avec la voiture devant et celle derrière, avec entre les deux le niveau et le mode de votre batterie (ERS). Un écart précédé de « ~ » est une estimation, affichée tant que l’application ne peut pas le chronométrer. Les écarts restent masqués au premier tour pour ne jamais vous induire en erreur.",
               "<strong>À gauche</strong> : la répartition de freinage, le différentiel, les quatre pneus (température et usure, avec le composé au centre), puis les températures moteur, freins, air et piste.",
               "<strong>Au centre</strong> : le drapeau, votre delta en direct, le rapport engagé et la vitesse.",
               "<strong>À droite</strong> : la fenêtre d’arrêt et le carburant, l’aileron et les dégâts, puis les temps NOW, LAST, BEST et OVERALL et vos trois secteurs.",
@@ -803,7 +804,7 @@ const GUIDES = {
           {
             h: "La carte d’abord, gratuite",
             p: [
-              "La carte du circuit ouvre l’écran, avec sa longueur et ses virages numérotés. Pour les voitures de F1 24 et F1 25, elle trace les zones DRS ; pour les voitures 2026, les zones du mode Ligne droite et les points du mode Dépassement publiés par la FIA, jamais le DRS. Une légende nomme exactement ce qui est tracé.",
+              "La carte du circuit ouvre l’écran, avec sa longueur et ses virages numérotés. Pour les voitures de F1 24 et F1 25, elle trace les zones DRS ; pour les voitures 2026, les zones du mode Ligne droite (celles du jeu là où nous les avons enregistrées, celles de la FIA ailleurs) et les points du mode Dépassement publiés par la FIA, jamais le DRS. Une légende nomme exactement ce qui est tracé.",
               "Les zones reprennent le tracé réel publié : JMD ne les a pas toutes vérifiées dans le jeu, qui peut différer. Quand les informations 2026 d’un circuit ne sont pas encore publiées, ou qu’une zone ne s’applique pas, JMD le dit au lieu d’en dessiner une."
             ],
             shot: "prepare"
@@ -813,10 +814,11 @@ const GUIDES = {
             p: ["Touchez le bouton d’agrandissement pour ouvrir la visionneuse plein écran. Pincez pour zoomer (jusqu’à 6×), glissez pour vous déplacer, tournez avec deux doigts ou le bouton de rotation, et touchez deux fois pour tout réinitialiser. La carte ne peut jamais se perdre hors de l’écran."]
           },
           {
-            h: "Quatre sections Jax Pro",
-            p: ["Sous la carte, quatre sections s’ouvrent et se ferment indépendamment :"],
+            h: "Cinq sections Jax Pro",
+            p: ["Sous la carte, cinq sections s’ouvrent et se ferment indépendamment :"],
             list: [
               "<strong>Virages</strong> : des notes virage par virage, puis ce que le circuit demande à la voiture — données techniques, points clés, caractère et circuits comparables.",
+              "<strong>Essais et qualifications</strong> : trois objectifs pour chaque session, dans l’ordre.",
               "<strong>Réglages</strong> : les réglages que vous avez utilisés ici avec ce jeu et cette voiture, chacun avec sa session, sa date, sa note et ses conditions, et un lien vers la session ; un point de départ suggéré par l’équipe JMD quand il a été publié, comparé à votre dernier réglage ; et ce que le circuit demande au réglage.",
               "<strong>Carburant et pneus</strong> : choisissez une course à 25 %, 35 % ou 50 % et des conditions sèches, pluvieuses ou mixtes. Votre dernière course comparable — train par train, ses arrêts, ce qui a été enregistré pendant la course et son résultat — se place à côté d’une stratégie suggérée quand elle existe. Puis la perte aux stands, le risque dans la voie des stands et le profil pneus.",
               "<strong>Mes données</strong> : chaque session enregistrée sur ce circuit, marquée ce jeu et cette voiture, jeu ou voiture inconnus, ou autre jeu ou voiture. Touchez-en une pour l’ouvrir."
@@ -832,7 +834,7 @@ const GUIDES = {
         ],
         access: {
           free: ["La carte du circuit : longueur, virages numérotés, zones DRS ou 2026 avec leur légende", "La visionneuse plein écran, avec zoom, déplacement et rotation"],
-          pro: ["Virages : notes virage par virage et analyse du circuit", "Réglages : les vôtres à côté d’un point de départ suggéré", "Carburant et pneus : votre dernière course comparable à côté d’une stratégie suggérée", "Mes données : chaque session enregistrée ici, à un toucher de son analyse"]
+          pro: ["Virages : notes virage par virage et analyse du circuit", "Essais et qualifications : trois objectifs pour chaque session", "Réglages : les vôtres à côté d’un point de départ suggéré", "Carburant et pneus : votre dernière course comparable à côté d’une stratégie suggérée", "Mes données : chaque session enregistrée ici, à un toucher de son analyse"]
         },
         related: ["setups", "session-history", "racing-tips"]
       },
@@ -1142,7 +1144,7 @@ const GUIDES = {
             ],
             list: [
               "<strong>Barra superior</strong>: tu posición, el contador de vueltas con el número de coches que siguen en carrera entre paréntesis, las luces de cambio y la previsión de lluvia a 5, 15 y 30 minutos.",
-              "<strong>Segunda fila</strong>: la diferencia con el coche de delante y el de detrás, y entre ambas el nivel y el modo de tu batería (ERS). Las diferencias se ocultan en la primera vuelta para no confundirte.",
+              "<strong>Segunda fila</strong>: la diferencia con el coche de delante y el de detrás, y entre ambas el nivel y el modo de tu batería (ERS). Una diferencia con «~» es una estimación, mientras la aplicación no puede cronometrarla. Las diferencias se ocultan en la primera vuelta para no confundirte.",
               "<strong>Izquierda</strong>: reparto de frenada, diferencial, los cuatro neumáticos (temperatura y desgaste, con el compuesto en el centro) y las temperaturas de motor, frenos, aire y pista.",
               "<strong>Centro</strong>: la bandera, tu delta en vivo, la marcha y la velocidad.",
               "<strong>Derecha</strong>: ventana de parada y combustible, alerón y daños, los tiempos NOW, LAST, BEST y OVERALL y tus tres sectores.",
@@ -1347,7 +1349,7 @@ const GUIDES = {
           {
             h: "Primero el mapa, gratis",
             p: [
-              "El mapa del circuito abre la pantalla, con su longitud y las curvas numeradas. Para los coches de F1 24 y F1 25 dibuja las zonas DRS; para los coches de 2026, las zonas del Modo Recta y los puntos del modo Adelantamiento publicados por la FIA, nunca el DRS. Una leyenda nombra exactamente lo que se dibuja.",
+              "El mapa del circuito abre la pantalla, con su longitud y las curvas numeradas. Para los coches de F1 24 y F1 25 dibuja las zonas DRS; para los coches de 2026, las zonas del Modo Recta (las del juego donde las hemos grabado, las de la FIA en los demás) y los puntos del modo Adelantamiento publicados por la FIA, nunca el DRS. Una leyenda nombra exactamente lo que se dibuja.",
               "Las zonas son el trazado real publicado: JMD no las ha comprobado todas en el juego, que puede ser distinto. Cuando la información 2026 de un circuito aún no se ha publicado, o una zona no aplica, JMD lo dice en vez de dibujarla."
             ],
             shot: "prepare"
@@ -1357,10 +1359,11 @@ const GUIDES = {
             p: ["Toca el botón de ampliar para abrir el visor a pantalla completa. Pellizca para hacer zoom (hasta 6×), arrastra para desplazarte, gira con dos dedos o con el botón de giro, y toca dos veces para restablecerlo todo. El mapa nunca se pierde fuera de la pantalla."]
           },
           {
-            h: "Cuatro secciones Jax Pro",
-            p: ["Bajo el mapa, cuatro secciones se abren y cierran por separado:"],
+            h: "Cinco secciones Jax Pro",
+            p: ["Bajo el mapa, cinco secciones se abren y cierran por separado:"],
             list: [
               "<strong>Curvas</strong>: notas curva a curva y, después, lo que el circuito pide al coche — datos técnicos, claves, su carácter y circuitos comparables.",
+              "<strong>Entrenamientos y clasificación</strong>: tres objetivos para cada sesión, en orden.",
               "<strong>Reglajes</strong>: los reglajes que usaste aquí con este juego y este coche, cada uno con su sesión, fecha, valoración y condiciones y un enlace a la sesión; un punto de partida sugerido por el equipo de JMD cuando se ha publicado, comparado con tu último reglaje; y lo que el circuito pide a un reglaje.",
               "<strong>Combustible y neumáticos</strong>: elige una carrera al 25 %, 35 % o 50 % y condiciones de seco, lluvia o mixtas. Tu última carrera comparable — juego a juego, sus paradas, lo que se registró durante ella y cómo terminó — aparece junto a una estrategia sugerida cuando existe. Después, la pérdida en boxes, el riesgo en el pit lane y el perfil de neumáticos.",
               "<strong>Mis datos</strong>: cada sesión que grabaste en este circuito, marcada este juego y este coche, juego o coche desconocido, u otro juego o coche. Toca una para abrirla."
@@ -1376,7 +1379,7 @@ const GUIDES = {
         ],
         access: {
           free: ["El mapa del circuito: longitud, curvas numeradas, zonas DRS o 2026 con su leyenda", "El visor a pantalla completa, con zoom, desplazamiento y giro"],
-          pro: ["Curvas: notas curva a curva y análisis del circuito", "Reglajes: los tuyos junto a un punto de partida sugerido", "Combustible y neumáticos: tu última carrera comparable junto a una estrategia sugerida", "Mis datos: cada sesión grabada aquí, a un toque de su análisis"]
+          pro: ["Curvas: notas curva a curva y análisis del circuito", "Entrenamientos y clasificación: tres objetivos para cada sesión", "Reglajes: los tuyos junto a un punto de partida sugerido", "Combustible y neumáticos: tu última carrera comparable junto a una estrategia sugerida", "Mis datos: cada sesión grabada aquí, a un toque de su análisis"]
         },
         related: ["setups", "session-history", "racing-tips"]
       },
