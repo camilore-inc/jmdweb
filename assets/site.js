@@ -573,7 +573,7 @@ const copy = {
         ["2020", "The cockpit", "During the pandemic, Marc buys a wheel, pedals, an Xbox and F1 2020, and drives his very first lap from the cockpit. He has raced that way ever since."],
         ["Late 2025", "The prototype", "Marc, a software developer by trade, builds a first prototype that turns the game's telemetry into information on a phone. It is rough, but it proves the idea works."],
         ["2026", "Built race after race", "Work starts for real early in the year. Jax Max Delta is designed, coded and tested in Marc's weekly league races, then opened to other drivers through a public beta on TestFlight."],
-        ["August 2026", "The test bench", "Telemetry Lab, a separate tool, starts replaying real recorded races against the app. Today, dozens of them are replayed before every release."],
+        ["August 2026", "The test bench", "Telemetry Lab, a separate tool, starts replaying real recorded races against the app. Today, the app is tested against many of them."],
         ["October 8, 2026", "Camilore Inc.", "Jax Max Delta becomes a Camilore Inc. product: the app, Telemetry Lab, the name and this website. <a class=\"text-link\" href=\"https://camilore.com/en/blog/jax-max-delta-joins-camilore.html\">Read the announcement</a>"],
         ["Next", "1.0 on the App Store", "Jax Max Delta 1.0 is coming to the App Store, in English, French and Spanish."]
       ],
@@ -1309,7 +1309,7 @@ const copy = {
         ["2020", "Le cockpit", "Pendant la pandémie, Marc achète un volant, un pédalier, une Xbox et F1 2020, et fait son tout premier tour en vue cockpit. Il n'a jamais couru autrement depuis."],
         ["Fin 2025", "Le prototype", "Développeur logiciel de métier, Marc construit un premier prototype qui transforme la télémétrie du jeu en information sur un téléphone. C'est brut, mais l'idée fonctionne."],
         ["2026", "Construit course après course", "Le vrai travail commence au début de l'année. Jax Max Delta est conçu, codé et testé dans les courses de ligue hebdomadaires de Marc, puis ouvert à d'autres pilotes par une bêta publique sur TestFlight."],
-        ["Août 2026", "Le banc d'essai", "Telemetry Lab, un outil distinct, commence à rejouer de vraies courses enregistrées contre l'app. Aujourd'hui, des dizaines de courses sont rejouées avant chaque version."],
+        ["Août 2026", "Le banc d'essai", "Telemetry Lab, un outil distinct, commence à rejouer de vraies courses enregistrées contre l'app. Aujourd'hui, l'app est testée sur un grand nombre de ces courses."],
         ["8 octobre 2026", "Camilore Inc.", "Jax Max Delta devient un produit de Camilore Inc. : l'app, Telemetry Lab, le nom et ce site. <a class=\"text-link\" href=\"https://camilore.com/blog/jax-max-delta-joins-camilore.html\">Lire l'annonce</a>"],
         ["La suite", "1.0 sur l'App Store", "Jax Max Delta 1.0 s'en vient sur l'App Store, en français, en anglais et en espagnol."]
       ],
@@ -1942,7 +1942,7 @@ const copy = {
         ["2020", "El cockpit", "Durante la pandemia, Marc se compra un volante, unos pedales, una Xbox y F1 2020, y da su primerísima vuelta en vista cockpit. Desde entonces nunca ha corrido de otra forma."],
         ["Finales de 2025", "El prototipo", "Marc, desarrollador de software de profesión, construye un primer prototipo que convierte la telemetría del juego en información en un teléfono. Es tosco, pero demuestra que la idea funciona."],
         ["2026", "Construido carrera a carrera", "El trabajo en serio empieza a principios de año. Jax Max Delta se diseña, se programa y se prueba en las carreras semanales de la liga de Marc, y luego se abre a otros pilotos con una beta pública en TestFlight."],
-        ["Agosto de 2026", "El banco de pruebas", "Telemetry Lab, una herramienta independiente, empieza a reproducir carreras reales grabadas contra la app. Hoy, decenas de ellas se reproducen antes de cada versión."],
+        ["Agosto de 2026", "El banco de pruebas", "Telemetry Lab, una herramienta independiente, empieza a reproducir carreras reales grabadas contra la app. Hoy, la app se prueba con muchas de ellas."],
         ["8 de octubre de 2026", "Camilore Inc.", "Jax Max Delta pasa a ser un producto de Camilore Inc.: la app, Telemetry Lab, el nombre y este sitio web. <a class=\"text-link\" href=\"https://camilore.com/es/blog/jax-max-delta-joins-camilore.html\">Leer el anuncio</a>"],
         ["Lo que viene", "1.0 en la App Store", "Jax Max Delta 1.0 llegará pronto a la App Store, en español, inglés y francés."]
       ],
