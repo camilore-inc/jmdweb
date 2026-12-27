@@ -549,7 +549,7 @@ const GUIDES = {
           {
             h: "Free days and plans",
             p: [
-              "From version 1.0.25, all of Jax Pro is free from the first time you open the app: 14 days, with no subscription and no payment. The number of days may change for new drivers; the home screen shows how many you have left. When they end, JMD continues as the free version and you are not charged.",
+              "From version 1.0.26, all of Jax Pro is free from the first time you open the app: 14 days, with no subscription and no payment. The number of days may change for new drivers; the home screen shows how many you have left. When they end, JMD continues as the free version and you are not charged.",
               "You can choose a plan at any time during your free days: that is not a purchase. When they end, JMD shows you the plan again and you confirm it or not; if you do nothing, you pay nothing.",
               "To keep Jax Pro after that, choose a monthly or annual App Store subscription, at any time. Apple's purchase sheet shows the price in your country before you confirm. Apple bills and renews the subscription until you cancel it in your Apple Account subscription settings."
             ],
@@ -1095,7 +1095,7 @@ const GUIDES = {
           {
             h: "Jours gratuits et forfaits",
             p: [
-              "À partir de la version 1.0.25, tout Jax Pro est gratuit dès la première ouverture de l’app : 14 jours, sans abonnement ni paiement. Le nombre de jours peut changer pour les nouveaux pilotes; l’écran d’accueil indique combien il vous en reste. Ensuite, JMD continue avec la version gratuite et rien ne vous est facturé.",
+              "À partir de la version 1.0.26, tout Jax Pro est gratuit dès la première ouverture de l’app : 14 jours, sans abonnement ni paiement. Le nombre de jours peut changer pour les nouveaux pilotes; l’écran d’accueil indique combien il vous en reste. Ensuite, JMD continue avec la version gratuite et rien ne vous est facturé.",
               "Vous pouvez choisir un forfait à tout moment pendant vos jours gratuits : ce n’est pas un achat. À la fin, JMD vous le présente de nouveau et vous le confirmez ou non; si vous ne faites rien, vous ne payez rien.",
               "Pour garder Jax Pro ensuite, choisissez un abonnement App Store mensuel ou annuel, à tout moment. La feuille d’achat Apple affiche le prix dans votre pays avant que vous confirmiez. Apple facture et renouvelle l’abonnement jusqu’à ce que vous l’annuliez dans les réglages d’abonnements de votre compte Apple."
             ],
@@ -1641,7 +1641,7 @@ const GUIDES = {
           {
             h: "Días gratis y planes",
             p: [
-              "Desde la versión 1.0.25, todo Jax Pro es gratis desde la primera vez que abres la app: 14 días, sin suscripción ni pago. El número de días puede cambiar para los pilotos nuevos; la pantalla de inicio muestra cuántos te quedan. Cuando terminan, JMD sigue con la versión gratuita y no se te cobra nada.",
+              "Desde la versión 1.0.26, todo Jax Pro es gratis desde la primera vez que abres la app: 14 días, sin suscripción ni pago. El número de días puede cambiar para los pilotos nuevos; la pantalla de inicio muestra cuántos te quedan. Cuando terminan, JMD sigue con la versión gratuita y no se te cobra nada.",
               "Puedes elegir un plan en cualquier momento durante tus días gratis: no es una compra. Cuando terminan, JMD te lo muestra de nuevo y tú lo confirmas o no; si no haces nada, no pagas nada.",
               "Para conservar Jax Pro después, elige una suscripción mensual o anual del App Store, cuando quieras. La hoja de compra de Apple muestra el precio en tu país antes de confirmar. Apple cobra y renueva la suscripción hasta que la canceles en los ajustes de suscripciones de tu cuenta de Apple."
             ],

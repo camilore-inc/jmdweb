@@ -172,7 +172,7 @@ When the app starts, and when you pull down on the Racing Tips list, it asks Git
 
 ### 4.7 Your free Jax Pro days
 
-From app version 1.0.25, the app keeps two things in **your Apple keychain**: the date
+From app version 1.0.26, the app keeps two things in **your Apple keychain**: the date
 you first opened that version or a later one, and the length of your free Jax Pro
 period. They stay there when you delete the app, so reinstalling it does not start the
 free days again. With iCloud Keychain on, Apple shares them with your other devices. We

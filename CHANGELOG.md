@@ -3,9 +3,10 @@
 The website has no version number of its own. Entries are dated and name the
 Jax Max Delta app release the site was checked against.
 
-## Held for the 1.0.25 release — choosing a plan during the free days
+## Held for the 1.0.26 release — choosing a plan during the free days
 
 - FAQ, Free & Pro guide and Terms (EN/FR/ES): a plan chosen during the free days is not a purchase; it is confirmed, or not, when they end. Sessions and setups saved in the free days are kept and open again with a subscription.
+- Every "from version 1.0.25" becomes 1.0.26, the first public version with the free days.
 - Privacy Policy 3 (EN/FR/ES): the chosen plan is one of the preferences kept on the device. Set both "last updated" dates to the publication day.
 
 ## 2026-12-26 — Free Jax Pro days from the first opening (app 1.0.25)
