@@ -3,6 +3,11 @@
 The website has no version number of its own. Entries are dated and name the
 Jax Max Delta app release the site was checked against.
 
+## 2026-12-26 — Free Jax Pro days from the first opening (app 1.0.25)
+
+- FAQ, Free & Pro guide, Session History guide and Terms (EN/FR/ES): all of Jax Pro is free from the first opening, 14 days today, with no subscription; Apple's 14-day trial on the plans is gone (removed in App Store Connect the same day).
+- Privacy Policy (EN/FR/ES): new 4.7 on the start date kept in the driver's Apple keychain; 1, 3, 4.1 and 7 follow, and 4.1 now says the app contacts RevenueCat when it starts.
+
 ## 2026-12-23 — Checked against app 1.0.20
 
 - Our story page (EN/FR/ES): the app is tested against many recorded races; no number and no "before every release".

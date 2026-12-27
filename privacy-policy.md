@@ -2,7 +2,7 @@
 
 **Original effective date:** August 17, 2026
 
-**Last updated:** December 12, 2026
+**Last updated:** December 26, 2026
 
 Jax Max Delta ("the app") is a product owned and operated by Camilore Inc.
 ("Camilore", "we", "us"). Subject to completion of the applicable transfer
@@ -23,10 +23,13 @@ not to be survived.
   subscription processing**, support messages or exports you initiate, and your own
   private iCloud container, which Camilore cannot read: a **backup of your session
   history and race history**, only if your device has iCloud available and iCloud
-  Backup is on, and, with Jax Pro, the **sessions you archive** there (see 4.3). Checking for new Racing Tips contacts GitHub but sends nothing about
-  you (see 4.6).
+  Backup is on, and, with Jax Pro, the **sessions you archive** there (see 4.3). With iCloud
+  Keychain on, Apple also shares the start date and length of your free Jax Pro days
+  with your other devices (see 4.7). Checking for new Racing Tips contacts GitHub but
+  sends nothing about you (see 4.6).
 - You can delete the data on your device at any time from inside the app, or by deleting
-  the app. iCloud backups are removed separately (see 4.3).
+  the app. iCloud backups are removed separately (see 4.3), and the start date of your
+  free days stays in your Apple keychain (see 4.7).
 
 ## 2. What the app receives from your game
 
@@ -64,7 +67,7 @@ months, or 1 week). Choosing a shorter period asks before anything is deleted. S
 results, laps and positions are not affected by that setting. You can delete individual
 sessions or all of them at any time.
 
-Without a Jax Pro subscription, lap detail (lap and sector times, events, lap traces and
+Without Jax Pro, lap detail (lap and sector times, events, lap traces and
 race history) is saved for laps 1 to 10 of each session; its result, best lap,
 positions, classification and setups are saved in full. With Jax Pro you choose which
 session types save lap detail in **Settings → SETUP → Recording & Storage**.
@@ -80,7 +83,9 @@ statistics keep counting it, until you erase it in **Settings → SETUP → Expo
 Subscriptions are sold by Apple and managed for us by RevenueCat, Inc. When you
 subscribe or restore a purchase, Apple and RevenueCat process the transaction and an
 anonymous app-installation identifier so the app knows whether your subscription is
-active. We never receive your payment details — Apple handles payment entirely.
+active. The app also contacts RevenueCat when it starts, with the same anonymous
+identifier, to check your subscription status, the plans on offer and the number of free
+days for new drivers. We never receive your payment details — Apple handles payment entirely.
 
 - Apple's privacy policy: https://www.apple.com/legal/privacy/
 - RevenueCat's privacy policy: https://www.revenuecat.com/privacy
@@ -164,6 +169,14 @@ other support message. Nothing from the app is attached automatically.
 
 When the app starts, and when you pull down on the Racing Tips list, it asks GitHub (raw.githubusercontent.com, operated by GitHub, Inc.) whether a new edition of the Racing Tips is available, and downloads it if there is one. These are plain requests for public files: the app sends no identifier, account, cookie or information about you, your device or your sessions. As with any request on the internet, GitHub receives your device's IP address in order to answer it, and handles it under its own privacy statement.
 
+### 4.7 Your free Jax Pro days
+
+From app version 1.0.25, the app keeps two things in **your Apple keychain**: the date
+you first opened that version or a later one, and the length of your free Jax Pro
+period. They stay there when you delete the app, so reinstalling it does not start the
+free days again. With iCloud Keychain on, Apple shares them with your other devices. We
+never receive them.
+
 ## 5. What we do not do
 
 - No in-app accounts, sign-up or automatic email collection.
@@ -194,17 +207,19 @@ decision-making that produces legal effects.
 - Data on your device is kept until you delete it, either by deleting sessions in the
   app, letting your retention setting prune lap traces and race history, or deleting
   the app.
-- Without a Jax Pro subscription, the app keeps your latest session: once a new session
+- Without Jax Pro, the app keeps your latest session: once a new session
   has been saved, the previous session recorded without Jax Pro is deleted from your
   device, with its laps, events, race history, lap traces and car setups. Sessions
-  recorded with Jax Pro or its trial, and sessions saved before this rule, are not
-  deleted when a subscription ends; they stay until you delete them. If the app cannot
+  recorded with Jax Pro, including during your free days or a trial, and sessions saved
+  before this rule, are not deleted when your free days or a subscription end; they stay until you delete them. If the app cannot
   confirm your subscription status, it deletes nothing.
 - iCloud backups are kept in your own container until you delete them; the app itself
   keeps the latest plus five dated copies, and removes the race history of sessions no
   longer on your device.
 - Archived sessions stay in your iCloud container until you delete them in the app or
   delete the app's data from iCloud.
+- The start date and length of your free days stay in your Apple keychain, even after you
+  delete the app.
 - Your activity history is kept until you erase it in the app, even for sessions you
   have deleted.
 - Crash reports are retained by Firebase according to Google's published Crashlytics

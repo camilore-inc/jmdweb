@@ -331,7 +331,7 @@ const GUIDES = {
         access: {
           free: ["Every session is saved; saving is never blocked", "Your latest session: its result and summary in full, and lap detail (highlights, lap histories, replay and traces) for laps 1 to 10", "Each new session replaces the previous one", "Sessions recorded with Jax Pro stay listed, with your statistics", "Your career: sessions, laps, results and activity by game, car class, track, session type and date, over every session"],
           pro: ["Every session you record is kept", "Lap detail for every lap; you choose which session types save it", "Kept as long as you choose, or archived to your own iCloud, by hand or automatically", "Career performance: average start and finish, weather, and where your sessions are"],
-          note: "Without Jax Pro, JMD keeps your latest session: once a new session is saved, the previous one is deleted, with its laps, replay, traces and setups; it keeps counting in your statistics until you erase your activity history. Sessions recorded with Jax Pro or its trial stay in your history when a subscription ends, with the Jax Pro badge, and open again when you subscribe. Sessions saved before this rule are kept."
+          note: "Without Jax Pro, JMD keeps your latest session: once a new session is saved, the previous one is deleted, with its laps, replay, traces and setups; it keeps counting in your statistics until you erase your activity history. Sessions recorded with Jax Pro, including during your free days, stay in your history when your free days or a subscription end, with the Jax Pro badge, and open again when you subscribe. Sessions saved before this rule are kept."
         },
         related: ["leagues-and-seasons", "traces", "setups"]
       },
@@ -547,10 +547,10 @@ const GUIDES = {
             ]
           },
           {
-            h: "Trial and plans",
+            h: "Free days and plans",
             p: [
-              "Jax Pro comes as monthly and annual App Store subscriptions, both with a 14-day free trial for eligible accounts. During the trial, everything above is available. Cancel before it ends and you aren't charged.",
-              "Eligibility, the price in your country and the exact offer are shown by Apple's purchase sheet before you confirm. Apple bills and renews the subscription until you cancel it in your Apple Account subscription settings."
+              "From version 1.0.25, all of Jax Pro is free from the first time you open the app: 14 days, with no subscription and no payment. The number of days may change for new drivers; the home screen shows how many you have left. When they end, JMD continues as the free version and you are not charged.",
+              "To keep Jax Pro after that, choose a monthly or annual App Store subscription, at any time. Apple's purchase sheet shows the price in your country before you confirm. Apple bills and renews the subscription until you cancel it in your Apple Account subscription settings."
             ],
             shot: "settingsSetup"
           },
@@ -562,7 +562,7 @@ const GUIDES = {
             h: "What Free keeps",
             p: [
               "Free never blocks recording: every session is saved, however many you race. Without Jax Pro, JMD keeps your latest session, with its result and summary in full and lap detail for laps 1 to 10. Once a new session has been saved, the previous one is deleted from your iPhone, with its laps, replay, traces and setups; it keeps counting in your statistics. If a session could not be saved, the previous one stays. You can delete a session at any time.",
-              "With Jax Pro (or its free trial), every session you record is kept, for as long as you choose. If a subscription ends, those sessions are not deleted: they stay in your history with the Jax Pro badge and open again when you subscribe. Sessions saved before this rule are kept the same way. If JMD cannot confirm your subscription status, nothing is deleted."
+              "With Jax Pro (including your free days), every session you record is kept, for as long as you choose. When your free days or a subscription end, those sessions are not deleted: they stay in your history with the Jax Pro badge and open again when you subscribe. Sessions saved before this rule are kept the same way. If JMD cannot confirm your subscription status, nothing is deleted."
             ]
           },
           {
@@ -876,7 +876,7 @@ const GUIDES = {
         access: {
           free: ["Chaque session est enregistrée ; l’enregistrement n’est jamais bloqué", "Votre dernière session : son résultat et son résumé en entier, et le détail des tours (faits marquants, historique des tours, replay et tracés) pour les tours 1 à 10", "Chaque nouvelle session remplace la précédente", "Les sessions enregistrées avec Jax Pro restent listées, avec vos statistiques", "Votre carrière : sessions, tours, résultats et activité par jeu, catégorie de voiture, circuit, type de session et date, sur toutes vos sessions"],
           pro: ["Chaque session que vous enregistrez est conservée", "Le détail de chaque tour; vous choisissez quels types de session l’enregistrent", "Conservée aussi longtemps que vous le souhaitez, ou archivée dans votre propre iCloud, vous-même ou automatiquement", "Les performances de carrière : départ et arrivée moyens, météo, et où se trouvent vos sessions"],
-          note: "Sans Jax Pro, JMD garde votre dernière session : une fois qu’une nouvelle session est enregistrée, la précédente est supprimée, avec ses tours, son replay, ses tracés et ses réglages; elle continue de compter dans vos statistiques jusqu’à ce que vous effaciez votre historique d’activité. Les sessions enregistrées avec Jax Pro ou son essai restent dans votre historique quand l’abonnement prend fin, avec le badge Jax Pro, et se rouvrent quand vous vous abonnez. Les sessions enregistrées avant cette règle sont conservées."
+          note: "Sans Jax Pro, JMD garde votre dernière session : une fois qu’une nouvelle session est enregistrée, la précédente est supprimée, avec ses tours, son replay, ses tracés et ses réglages; elle continue de compter dans vos statistiques jusqu’à ce que vous effaciez votre historique d’activité. Les sessions enregistrées avec Jax Pro, y compris pendant vos jours gratuits, restent dans votre historique quand vos jours gratuits ou un abonnement prennent fin, avec le badge Jax Pro, et se rouvrent quand vous vous abonnez. Les sessions enregistrées avant cette règle sont conservées."
         },
         related: ["leagues-and-seasons", "traces", "setups"]
       },
@@ -1092,10 +1092,10 @@ const GUIDES = {
             ]
           },
           {
-            h: "Essai et forfaits",
+            h: "Jours gratuits et forfaits",
             p: [
-              "Jax Pro est offert en abonnements App Store mensuel et annuel, tous deux avec un essai gratuit de 14 jours pour les comptes admissibles. Pendant l’essai, tout ce qui précède est disponible. Annulez avant la fin et vous n’êtes pas facturé.",
-              "L’admissibilité, le prix dans votre pays et l’offre exacte sont affichés par la feuille d’achat Apple avant que vous confirmiez. Apple facture et renouvelle l’abonnement jusqu’à ce que vous l’annuliez dans les réglages d’abonnements de votre compte Apple."
+              "À partir de la version 1.0.25, tout Jax Pro est gratuit dès la première ouverture de l’app : 14 jours, sans abonnement ni paiement. Le nombre de jours peut changer pour les nouveaux pilotes; l’écran d’accueil indique combien il vous en reste. Ensuite, JMD continue avec la version gratuite et rien ne vous est facturé.",
+              "Pour garder Jax Pro ensuite, choisissez un abonnement App Store mensuel ou annuel, à tout moment. La feuille d’achat Apple affiche le prix dans votre pays avant que vous confirmiez. Apple facture et renouvelle l’abonnement jusqu’à ce que vous l’annuliez dans les réglages d’abonnements de votre compte Apple."
             ],
             shot: "settingsSetup"
           },
@@ -1107,7 +1107,7 @@ const GUIDES = {
             h: "Ce que la version gratuite conserve",
             p: [
               "La version gratuite ne bloque jamais l’enregistrement : chaque session est enregistrée, quel qu’en soit le nombre. Sans Jax Pro, JMD garde votre dernière session, avec son résultat et son résumé en entier et le détail des tours 1 à 10. Une fois qu’une nouvelle session est enregistrée, la précédente est supprimée de votre iPhone, avec ses tours, son replay, ses tracés et ses réglages; elle continue de compter dans vos statistiques. Si une session n’a pas pu être enregistrée, la précédente reste. Vous pouvez supprimer une session à tout moment.",
-              "Avec Jax Pro (ou son essai gratuit), chaque session que vous enregistrez est conservée aussi longtemps que vous le souhaitez. Si un abonnement prend fin, ces sessions ne sont pas supprimées : elles restent dans votre historique avec le badge Jax Pro et se rouvrent quand vous vous abonnez. Les sessions enregistrées avant cette règle sont conservées de la même façon. Si JMD ne peut pas confirmer votre statut d’abonnement, rien n’est supprimé."
+              "Avec Jax Pro (y compris pendant vos jours gratuits), chaque session que vous enregistrez est conservée aussi longtemps que vous le souhaitez. Quand vos jours gratuits ou un abonnement prennent fin, ces sessions ne sont pas supprimées : elles restent dans votre historique avec le badge Jax Pro et se rouvrent quand vous vous abonnez. Les sessions enregistrées avant cette règle sont conservées de la même façon. Si JMD ne peut pas confirmer votre statut d’abonnement, rien n’est supprimé."
             ]
           },
           {
@@ -1421,7 +1421,7 @@ const GUIDES = {
         access: {
           free: ["Cada sesión se guarda; el guardado nunca se bloquea", "Tu última sesión: su resultado y su resumen completos, y el detalle de las vueltas (momentos clave, historial de vueltas, repetición y trazas) para las vueltas 1 a 10", "Cada sesión nueva sustituye a la anterior", "Las sesiones grabadas con Jax Pro siguen en la lista, con tus estadísticas", "Tu trayectoria: sesiones, vueltas, resultados y actividad por juego, categoría de coche, circuito, tipo de sesión y fecha, en todas tus sesiones"],
           pro: ["Cada sesión que grabas se conserva", "El detalle de cada vuelta; eliges qué tipos de sesión lo guardan", "Conservada el tiempo que quieras, o archivada en tu propio iCloud, tú mismo o automáticamente", "Rendimiento de tu trayectoria: salida y llegada medias, meteorología, y dónde están tus sesiones"],
-          note: "Sin Jax Pro, JMD guarda tu última sesión: cuando se guarda una sesión nueva, la anterior se elimina, con sus vueltas, su repetición, sus trazas y sus reglajes; sigue contando en tus estadísticas hasta que borres tu historial de actividad. Las sesiones grabadas con Jax Pro o su prueba siguen en tu historial cuando termina la suscripción, con la insignia Jax Pro, y se vuelven a abrir cuando te suscribes. Las sesiones guardadas antes de esta regla se conservan."
+          note: "Sin Jax Pro, JMD guarda tu última sesión: cuando se guarda una sesión nueva, la anterior se elimina, con sus vueltas, su repetición, sus trazas y sus reglajes; sigue contando en tus estadísticas hasta que borres tu historial de actividad. Las sesiones grabadas con Jax Pro, también durante tus días gratis, siguen en tu historial cuando terminan tus días gratis o una suscripción, con la insignia Jax Pro, y se vuelven a abrir cuando te suscribes. Las sesiones guardadas antes de esta regla se conservan."
         },
         related: ["leagues-and-seasons", "traces", "setups"]
       },
@@ -1637,10 +1637,10 @@ const GUIDES = {
             ]
           },
           {
-            h: "Prueba y planes",
+            h: "Días gratis y planes",
             p: [
-              "Jax Pro se ofrece en suscripciones mensual y anual del App Store, ambas con una prueba gratuita de 14 días para las cuentas que cumplan los requisitos. Durante la prueba, todo lo anterior está disponible. Cancela antes de que termine y no se te cobra.",
-              "Los requisitos, el precio en tu país y la oferta exacta los muestra la hoja de compra de Apple antes de confirmar. Apple cobra y renueva la suscripción hasta que la canceles en los ajustes de suscripciones de tu cuenta de Apple."
+              "Desde la versión 1.0.25, todo Jax Pro es gratis desde la primera vez que abres la app: 14 días, sin suscripción ni pago. El número de días puede cambiar para los pilotos nuevos; la pantalla de inicio muestra cuántos te quedan. Cuando terminan, JMD sigue con la versión gratuita y no se te cobra nada.",
+              "Para conservar Jax Pro después, elige una suscripción mensual o anual del App Store, cuando quieras. La hoja de compra de Apple muestra el precio en tu país antes de confirmar. Apple cobra y renueva la suscripción hasta que la canceles en los ajustes de suscripciones de tu cuenta de Apple."
             ],
             shot: "settingsSetup"
           },
@@ -1652,7 +1652,7 @@ const GUIDES = {
             h: "Qué conserva la versión gratuita",
             p: [
               "Gratis nunca bloquea la grabación: cada sesión se guarda, sean cuantas sean. Sin Jax Pro, JMD guarda tu última sesión, con su resultado y su resumen completos y el detalle de las vueltas 1 a 10. Cuando se ha guardado una sesión nueva, la anterior se elimina de tu iPhone, con sus vueltas, su repetición, sus trazas y sus reglajes; sigue contando en tus estadísticas. Si una sesión no se pudo guardar, la anterior se queda. Puedes borrar una sesión en cualquier momento.",
-              "Con Jax Pro (o su prueba gratuita), cada sesión que grabas se conserva el tiempo que quieras. Si termina una suscripción, esas sesiones no se eliminan: siguen en tu historial con la insignia Jax Pro y se vuelven a abrir cuando te suscribes. Las sesiones guardadas antes de esta regla se conservan igual. Si JMD no puede confirmar el estado de tu suscripción, no se elimina nada."
+              "Con Jax Pro (también durante tus días gratis), cada sesión que grabas se conserva el tiempo que quieras. Cuando terminan tus días gratis o una suscripción, esas sesiones no se eliminan: siguen en tu historial con la insignia Jax Pro y se vuelven a abrir cuando te suscribes. Las sesiones guardadas antes de esta regla se conservan igual. Si JMD no puede confirmar el estado de tu suscripción, no se elimina nada."
             ]
           },
           {
