@@ -59,7 +59,8 @@ The following stay in the app's private storage on your device:
   are computed;
 - your app preferences: connection host and port, game selection, language, units,
   the optional name you ask Jax to use, Jax voice and audio-guidance settings,
-  and the data-retention setting.
+  the data-retention setting, and the plan you choose during your free Jax Pro days, if
+  you choose one.
 
 You control how long the heavier data — lap traces and race history — is kept through
 **Settings → SETUP → Storage → Keep race data for** (forever, 1 year, 9, 6, 3 or 1
