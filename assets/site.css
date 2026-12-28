@@ -960,6 +960,11 @@ main:focus { outline: none; }
 }
 .timeline-item.is-current .timeline-tag { color: var(--red-2); }
 .timeline-item .tick-list { margin-top: 16px; }
+.release .post-meta { margin: 8px 0 0; }
+.release-lead { max-width: 68ch; margin: 14px 0 0; color: var(--muted); line-height: 1.65; }
+.release h3 { margin: 26px 0 0; font-size: 1.05rem; }
+.release .tick-list { max-width: 76ch; margin-top: 12px; }
+.release .tick-list strong { color: var(--text); }
 
 /* ── About page and blog stories ─────────────────────────────────────── */
 

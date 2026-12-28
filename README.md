@@ -25,6 +25,16 @@ Screenshots and preview videos (currently all from app 0.32.6): full-size origin
 loads web-sized copies made by `python3 scripts/build_web_media.py` (see
 `assets/screenshots/current/README.md` and `assets/video/README.md`).
 
+## Release notes
+
+`/<lang>/release-notes.html` lists what each App Store version brought and
+corrected, newest first. Versions and dates are in `SITE.releases`, the text in
+`RELEASE_NOTES`, both in `assets/site.js`. Only versions a driver can download
+belong there: `site.js` is public, so keep the text of the next version on its
+branch until the day it is released. Test versions that never reached the App
+Store get no entry; their changes go under the next public version. Then run
+`python3 scripts/prerender.py`.
+
 ## Racing Tips feed
 
 `_racing_tips/` holds the Racing Tips the Jax Max Delta app downloads (not

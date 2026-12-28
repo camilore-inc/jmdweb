@@ -59,7 +59,8 @@ The following stay in the app's private storage on your device:
   are computed;
 - your app preferences: connection host and port, game selection, language, units,
   the optional name you ask Jax to use, Jax voice and audio-guidance settings,
-  and the data-retention setting.
+  the data-retention setting, and the plan you choose during your free Jax Pro days, if
+  you choose one.
 
 You control how long the heavier data — lap traces and race history — is kept through
 **Settings → SETUP → Storage → Keep race data for** (forever, 1 year, 9, 6, 3 or 1
@@ -171,7 +172,7 @@ When the app starts, and when you pull down on the Racing Tips list, it asks Git
 
 ### 4.7 Your free Jax Pro days
 
-From app version 1.0.25, the app keeps two things in **your Apple keychain**: the date
+From app version 1.0.27, the app keeps two things in **your Apple keychain**: the date
 you first opened that version or a later one, and the length of your free Jax Pro
 period. They stay there when you delete the app, so reinstalling it does not start the
 free days again. With iCloud Keychain on, Apple shares them with your other devices. We

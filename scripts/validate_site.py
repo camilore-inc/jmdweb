@@ -172,6 +172,22 @@ for page in ROOT.rglob("*.html"):
     for slug in retired_posts:
         check(f"blog/{slug}.html" not in text, f"{rel}: links to retired post {slug}")
 
+# Release notes: every version in SITE.releases has its text in EN, FR and ES,
+# and no text is published for a version that is not listed (not released yet).
+released = re.findall(r'\{ version: "([\d.]+)", date: "(?:\d{4}-\d{2}-\d{2})?" \}', site_js)
+noted = re.findall(r'^      "(\d+\.\d+\.\d+)": \{$', site_js, re.M)
+check(released, "SITE.releases lists no released version")
+check(
+    released == sorted(released, key=lambda v: [int(n) for n in v.split(".")], reverse=True),
+    "SITE.releases must be newest first",
+)
+check(
+    sorted(noted) == sorted(released * 3),
+    f"release notes {sorted(set(noted))} in EN, FR and ES must match SITE.releases {released}",
+)
+for lang in ("en", "fr", "es"):
+    check(f"/{lang}/release-notes.html" in sitemap, f"sitemap missing /{lang}/release-notes.html")
+
 for raw_path in re.findall(r"<loc>https://jaxmaxdelta\.com([^<]*)</loc>", sitemap):
     url_path = urlsplit(unquote(raw_path)).path
     local = f"{url_path}index.html" if url_path.endswith("/") else url_path
