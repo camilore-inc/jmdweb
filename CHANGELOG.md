@@ -3,13 +3,14 @@
 The website has no version number of its own. Entries are dated and name the
 Jax Max Delta app release the site was checked against.
 
-## Held for the 1.0.27 release — every country, and choosing a plan during the free days
+## Held for the 1.0.28 release — every country, and choosing a plan during the free days
 
 - Home, FAQ and Our story (EN/FR/ES): the app is on the App Store, with the download button in place of the TestFlight one.
 - FAQ, Free & Pro guide and Terms (EN/FR/ES): a plan chosen during the free days is not a purchase; it is confirmed, or not, when they end. Sessions and setups saved in the free days are kept and open again with a subscription.
-- 1.0.27 is the first public version: the FAQ and the guide no longer name a version for the free days; Terms and Privacy say 1.0.27.
+- 1.0.28 is the first public version: the FAQ and the guide no longer name a version for the free days; Terms and Privacy say 1.0.28.
 - Privacy Policy 3 (EN/FR/ES): the chosen plan is one of the preferences kept on the device. Set both "last updated" dates to the publication day.
-- New page **Release notes** (EN/FR/ES, footer and sitemap): what 1.0.27 brings and what was corrected during the beta. Put the release day in `SITE.releases`.
+- New page **Release notes** (EN/FR/ES, footer and sitemap): what 1.0.28 brings and what was corrected during the beta. Put the release day in `SITE.releases`.
+- Review Track guide, How to and Features pages (EN/FR/ES): game first, then circuit, then car type, as in 1.0.28; JMD remembers the last circuit and car of each game; reverse layouts are marked (R).
 
 ## 2026-12-28 — Privacy Policy says exactly what RevenueCat and Firebase receive (app 1.0.27)
 

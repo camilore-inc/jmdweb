@@ -252,8 +252,8 @@ const GUIDES = {
           {
             h: "Choose the game, circuit and car",
             p: [
-              "Open <strong>Review Track</strong> from the Home screen and tap the circuit at the top. Pick the game first (F1 26, F1 25 or F1 24), then a circuit from that game. The list is alphabetical and searchable, and also finds other names such as “Spielberg” or “COTA”. The car selector only offers supported game and formula combinations: earlier F1 cars, 2026-regulation F1 cars and F2.",
-              "JMD remembers your choice for next time. While the game is running, JMD shows the circuit and car it is reporting instead, with one tap back to your own choice."
+              "Open <strong>Review Track</strong> from the Home screen. Pick the game first (F1 26, F1 25 or F1 24), then a circuit from that game, then the car type (F1 or F2) if the game has both. The circuit list is alphabetical and searchable, and also finds other names such as “Spielberg” or “COTA”. Reverse layouts are marked (R).",
+              "JMD remembers the circuit and car you last used in each game. While the game is running, JMD shows the circuit and car it is reporting instead, with one tap back to your own choice."
             ]
           },
           {
@@ -798,8 +798,8 @@ const GUIDES = {
           {
             h: "Choisir le jeu, le circuit et la voiture",
             p: [
-              "Ouvrez <strong>Réviser le circuit</strong> depuis l’écran d’accueil et touchez le circuit en haut. Choisissez d’abord le jeu (F1 26, F1 25 ou F1 24), puis un circuit de ce jeu. La liste est alphabétique et se recherche ; elle trouve aussi d’autres noms comme « Spielberg » ou « COTA ». Le sélecteur de voiture ne propose que les combinaisons prises en charge : les F1 précédentes, les F1 de la réglementation 2026 et la F2.",
-              "JMD retient votre choix pour la prochaine fois. Pendant que le jeu tourne, JMD affiche plutôt le circuit et la voiture qu’il signale, et un toucher vous ramène à votre choix."
+              "Ouvrez <strong>Réviser le circuit</strong> depuis l’écran d’accueil. Choisissez d’abord le jeu (F1 26, F1 25 ou F1 24), puis un circuit de ce jeu, puis le type de voiture (F1 ou F2) si le jeu propose les deux. La liste des circuits est alphabétique et se recherche ; elle trouve aussi d’autres noms comme « Spielberg » ou « COTA ». Les tracés inversés sont marqués (R).",
+              "JMD retient le dernier circuit et la dernière voiture utilisés dans chaque jeu. Pendant que le jeu tourne, JMD affiche plutôt le circuit et la voiture qu’il signale, et un toucher vous ramène à votre choix."
             ]
           },
           {
@@ -1344,8 +1344,8 @@ const GUIDES = {
           {
             h: "Elegir juego, circuito y coche",
             p: [
-              "Abre <strong>Repasar el circuito</strong> desde la pantalla de inicio y toca el circuito arriba. Elige primero el juego (F1 26, F1 25 o F1 24) y después un circuito de ese juego. La lista es alfabética y se puede buscar; también encuentra otros nombres, como «Spielberg» o «COTA». El selector de coche solo ofrece combinaciones compatibles: los F1 anteriores, los F1 del reglamento 2026 y el F2.",
-              "JMD recuerda tu elección para la próxima vez. Mientras el juego está en marcha, JMD muestra el circuito y el coche que informa el juego, y un toque te devuelve a tu elección."
+              "Abre <strong>Repasar el circuito</strong> desde la pantalla de inicio. Elige primero el juego (F1 26, F1 25 o F1 24), después un circuito de ese juego y después el tipo de coche (F1 o F2) si el juego tiene los dos. La lista de circuitos es alfabética y se puede buscar; también encuentra otros nombres, como «Spielberg» o «COTA». Los trazados inversos llevan la marca (R).",
+              "JMD recuerda el último circuito y el último coche que usaste en cada juego. Mientras el juego está en marcha, JMD muestra el circuito y el coche que informa el juego, y un toque te devuelve a tu elección."
             ]
           },
           {
