@@ -2,7 +2,7 @@
 
 **Original effective date:** August 17, 2026
 
-**Last updated:** December 26, 2026
+**Last updated:** December 28, 2026
 
 Jax Max Delta ("the app") is a product owned and operated by Camilore Inc.
 ("Camilore", "we", "us"). Subject to completion of the applicable transfer
@@ -19,14 +19,15 @@ not to be survived.
   other drivers.
 - We do not sell or rent your data, and we do not use it for advertising. Limited
   third-party processing is described below.
-- Information leaves your device only through **crash diagnostics**, **purchase and
-  subscription processing**, support messages or exports you initiate, and your own
-  private iCloud container, which Camilore cannot read: a **backup of your session
-  history and race history**, only if your device has iCloud available and iCloud
-  Backup is on, and, with Jax Pro, the **sessions you archive** there (see 4.3). With iCloud
-  Keychain on, Apple also shares the start date and length of your free Jax Pro days
-  with your other devices (see 4.7). Checking for new Racing Tips contacts GitHub but
-  sends nothing about you (see 4.6).
+- Information leaves your device only through **crash and stability diagnostics**,
+  **purchase and subscription processing**, support messages or exports you initiate,
+  and your own private iCloud container, which Camilore cannot read: a **backup of your
+  session history and race history**, only if your device has iCloud available and
+  iCloud Backup is on, and, with Jax Pro, the **sessions you archive** there (see 4.3).
+  With iCloud Keychain on, Apple also shares the start date and length of your free Jax
+  Pro days with your other devices (see 4.7). Checking for new Racing Tips and track
+  data contacts GitHub, which receives only what any website does, such as your IP
+  address (see 4.6).
 - You can delete the data on your device at any time from inside the app, or by deleting
   the app. iCloud backups are removed separately (see 4.3), and the start date of your
   free days stays in your Apple keychain (see 4.7).
@@ -82,11 +83,19 @@ statistics keep counting it, until you erase it in **Settings → SETUP → Expo
 ### 4.1 Purchases
 
 Subscriptions are sold by Apple and managed for us by RevenueCat, Inc. When you
-subscribe or restore a purchase, Apple and RevenueCat process the transaction and an
-anonymous app-installation identifier so the app knows whether your subscription is
-active. The app also contacts RevenueCat when it starts, with the same anonymous
-identifier, to check your subscription status, the plans on offer and the number of free
-days for new drivers. We never receive your payment details — Apple handles payment entirely.
+subscribe or restore a purchase, Apple and RevenueCat process the transaction, with a
+random identifier created for the app, so the app knows whether your subscription is
+active. The app also contacts RevenueCat when it starts, and at times while you use it,
+to check your subscription status, the plans on offer and the number of free days for
+new drivers. These requests carry that identifier, an identifier Apple gives your device
+for our apps (not an advertising identifier), your device model, iOS version, app
+version, preferred languages and App Store country. RevenueCat also receives your IP
+address and derives your country from it. In RevenueCat, we can see these purchase and
+subscription records beside your country and the last time you opened the app, and
+totals and trends drawn from them. None of this contains your name or email address. If
+you send us your Customer ID (**Settings → SETUP → Subscription**), we can connect all
+of this to you: we use it to help with a purchase or to give you free Jax Pro time. We
+never receive your payment details — Apple handles payment entirely.
 
 - Apple's privacy policy: https://www.apple.com/legal/privacy/
 - RevenueCat's privacy policy: https://www.revenuecat.com/privacy
@@ -95,10 +104,13 @@ days for new drivers. We never receive your payment details — Apple handles pa
 
 The app uses Google Firebase Crashlytics to report crashes and errors so we can fix
 them. A crash report contains technical information — the error, the code path, device
-model, operating-system version, app version and an anonymous installation identifier.
-It does not contain your telemetry, your session history, your setups, or anything that
-identifies you personally. We do not use this data for advertising and it is not linked
-to an identity.
+model, operating-system version, app version and random identifiers Firebase creates for
+this installation. When you open the app, or return to it after a while, Firebase may
+also record that the app was opened: the time, device model, operating-system version,
+app version and the same kind of identifier. This helps show how often the app runs
+without a crash. Neither contains your name, your telemetry, your session history or
+your setups. We do not use this data for advertising and we do not link it to your
+identity.
 
 - Firebase privacy information: https://firebase.google.com/support/privacy
 
@@ -166,9 +178,15 @@ you are comfortable sharing them.
 Feature suggestions sent to the same address are voluntary and are handled like any
 other support message. Nothing from the app is attached automatically.
 
-### 4.6 Racing Tips updates
+### 4.6 Racing Tips and track data updates
 
-When the app starts, and when you pull down on the Racing Tips list, it asks GitHub (raw.githubusercontent.com, operated by GitHub, Inc.) whether a new edition of the Racing Tips is available, and downloads it if there is one. These are plain requests for public files: the app sends no identifier, account, cookie or information about you, your device or your sessions. As with any request on the internet, GitHub receives your device's IP address in order to answer it, and handles it under its own privacy statement.
+When the app starts, and when you pull down on the Racing Tips list, it asks GitHub
+(raw.githubusercontent.com, operated by GitHub, Inc.) whether a new edition of the
+Racing Tips is available, and downloads it if there is one. It does the same for its
+track data when it starts. These are plain requests for public files: the app sends no
+identifier, account, cookie or information about you, your device or your sessions. As
+with any request on the internet, GitHub receives your device's IP address in order to
+answer it, and handles it under its own privacy statement.
 
 ### 4.7 Your free Jax Pro days
 
@@ -186,9 +204,11 @@ never receive them.
 - No advertising, no ad identifiers, no IDFA, no ad networks.
 - No cross-app or cross-site tracking, and no App Tracking Transparency prompt, because
   we do not track.
-- No product analytics or behavioural telemetry sent to us.
+- No record of the screens you open or what you tap: the only usage records are the app
+  openings and the RevenueCat requests described in 4.1 and 4.2.
 - No selling or renting your data.
-- No location collection. The app does not request location access.
+- No access to your location. The app does not request it. RevenueCat derives only your
+  country, from your IP address (see 4.1).
 - No contacts, photos, microphone or camera access.
 
 ## 6. Legal bases (EEA/UK users)
@@ -197,8 +217,9 @@ Where the GDPR applies, we rely on:
 
 - **Contract** — processing purchase and subscription status so we can give you the
   features you paid for;
-- **Legitimate interests** — crash diagnostics, to keep the app from failing on your
-  device, balanced against the fact that the data is technical and not identity-linked.
+- **Legitimate interests** — crash and stability diagnostics, to keep the app from
+  failing on your device, and subscription totals and trends, to run Jax Pro, balanced
+  against the limited, mostly technical data involved.
 
 We do not process special categories of data and we do not carry out automated
 decision-making that produces legal effects.
@@ -223,8 +244,8 @@ decision-making that produces legal effects.
   delete the app.
 - Your activity history is kept until you erase it in the app, even for sessions you
   have deleted.
-- Crash reports are retained by Firebase according to Google's published Crashlytics
-  retention periods.
+- Crash reports and records of app openings are retained by Firebase according to
+  Google's own policies and published retention periods.
 - Purchase records are retained by Apple and RevenueCat under their own policies.
 - Support emails, including feature suggestions, are kept as support records for as
   long as they are needed to answer you, follow up and improve the product.
@@ -235,9 +256,10 @@ Depending on where you live, including in Canada or Quebec, applicable privacy l
 give you rights concerning access, correction, deletion, withdrawal of consent, data
 portability or complaints to a privacy regulator. These rights are not absolute and
 depend on the information and law involved. Most JMD data is under your direct control
-in the app. For questions or requests involving support records, diagnostics or
-purchase status, contact `support@jaxmaxdelta.com`. We may need enough information to
-verify and respond to a request without creating a user account.
+in the app. For questions or requests involving support records, diagnostics or purchase
+status, contact `support@jaxmaxdelta.com`. We may need enough information to verify and
+respond to a request without creating a user account; to find your purchase records, we
+need your Customer ID (see 4.1).
 
 ## 9. Children
 

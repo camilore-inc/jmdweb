@@ -11,6 +11,10 @@ Jax Max Delta app release the site was checked against.
 - Privacy Policy 3 (EN/FR/ES): the chosen plan is one of the preferences kept on the device. Set both "last updated" dates to the publication day.
 - New page **Release notes** (EN/FR/ES, footer and sitemap): what 1.0.27 brings and what was corrected during the beta. Put the release day in `SITE.releases`.
 
+## 2026-12-28 — Privacy Policy says exactly what RevenueCat and Firebase receive (app 1.0.27)
+
+- Privacy Policy (EN/FR/ES): 4.1 names the device identifier, the country taken from the IP address and the Customer ID link to support; 4.2 adds the records of app openings; 4.6 adds the track data download; 1, 5, 6, 7 and 8 follow. Matches the App Privacy answers in App Store Connect.
+
 ## 2026-12-26 — Free Jax Pro days from the first opening (app 1.0.25)
 
 - FAQ, Free & Pro guide, Session History guide and Terms (EN/FR/ES): all of Jax Pro is free from the first opening, 14 days today, with no subscription; Apple's 14-day trial on the plans is gone (removed in App Store Connect the same day).
