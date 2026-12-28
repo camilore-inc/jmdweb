@@ -90,11 +90,11 @@ new drivers. These requests carry that identifier, an identifier Apple gives you
 for our apps (not an advertising identifier), your device model, iOS version, app
 version, preferred languages and App Store country. RevenueCat also receives your IP
 address and derives your country from it. In RevenueCat, we can see these purchase and
-subscription records, and totals and trends drawn from them. They do not contain your
-name or email address. If you send us your Customer ID (**Settings → SETUP →
-Subscription**), we can connect these records to you: we use it to help with a purchase
-or to give you free Jax Pro time. We never receive your payment details — Apple handles
-payment entirely.
+subscription records beside your country and the last time you opened the app, and
+totals and trends drawn from them. None of this contains your name or email address. If
+you send us your Customer ID (**Settings → SETUP → Subscription**), we can connect all
+of this to you: we use it to help with a purchase or to give you free Jax Pro time. We
+never receive your payment details — Apple handles payment entirely.
 
 - Apple's privacy policy: https://www.apple.com/legal/privacy/
 - RevenueCat's privacy policy: https://www.revenuecat.com/privacy
