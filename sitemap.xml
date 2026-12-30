@@ -232,6 +232,27 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://jaxmaxdelta.com/en/blog.html"/>
   </url>
   <url>
+    <loc>https://jaxmaxdelta.com/en/blog/jax-max-delta-on-the-app-store.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jaxmaxdelta.com/en/blog/jax-max-delta-on-the-app-store.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://jaxmaxdelta.com/fr/blog/jax-max-delta-on-the-app-store.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://jaxmaxdelta.com/es/blog/jax-max-delta-on-the-app-store.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jaxmaxdelta.com/en/blog/jax-max-delta-on-the-app-store.html"/>
+  </url>
+  <url>
+    <loc>https://jaxmaxdelta.com/fr/blog/jax-max-delta-on-the-app-store.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jaxmaxdelta.com/en/blog/jax-max-delta-on-the-app-store.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://jaxmaxdelta.com/fr/blog/jax-max-delta-on-the-app-store.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://jaxmaxdelta.com/es/blog/jax-max-delta-on-the-app-store.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jaxmaxdelta.com/en/blog/jax-max-delta-on-the-app-store.html"/>
+  </url>
+  <url>
+    <loc>https://jaxmaxdelta.com/es/blog/jax-max-delta-on-the-app-store.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jaxmaxdelta.com/en/blog/jax-max-delta-on-the-app-store.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://jaxmaxdelta.com/fr/blog/jax-max-delta-on-the-app-store.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://jaxmaxdelta.com/es/blog/jax-max-delta-on-the-app-store.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jaxmaxdelta.com/en/blog/jax-max-delta-on-the-app-store.html"/>
+  </url>
+  <url>
     <loc>https://jaxmaxdelta.com/en/blog/why-i-built-jax-max-delta.html</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://jaxmaxdelta.com/en/blog/why-i-built-jax-max-delta.html"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://jaxmaxdelta.com/fr/blog/why-i-built-jax-max-delta.html"/>

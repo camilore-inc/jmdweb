@@ -28,11 +28,11 @@ const SITE = {
   // newest first. Add an entry on the day its version is released, with that
   // day as date ("YYYY-MM-DD"; empty shows no date). Text: RELEASE_NOTES below.
   releases: [
-    { version: "1.0.28", date: "" }
+    { version: "1.0.28", date: "2026-12-30" }
   ],
   // The blog (/<lang>/blog.html): live posts, newest first. Their text is in
   // BLOG_POSTS below. Read docs/EDITORIAL_STANDARD.md before adding one.
-  posts: ["why-i-built-jax-max-delta"],
+  posts: ["jax-max-delta-on-the-app-store", "why-i-built-jax-max-delta"],
   // Retired starter posts (2026-11): still reachable at their old URLs, but
   // noindex, out of the sitemap and linked from nowhere.
   retiredPosts: [
@@ -737,7 +737,7 @@ const copy = {
     privacy: {
       title: "Privacy Policy",
       intro: "This policy explains how Camilore Inc. handles information for Jax Max Delta, including local telemetry, diagnostics, purchases, support and private iCloud Backup.",
-      updated: "Original effective date: August 17, 2026 · Last updated: December 28, 2026",
+      updated: "Original effective date: August 17, 2026 · Last updated: December 30, 2026",
       sections: [
         ["Who is responsible", "Jax Max Delta is a product owned and operated by <strong>Camilore Inc.</strong> Subject to completion of the applicable transfer documentation, Camilore Inc. assumed ownership and operation on October 8, 2026. In this policy, “Camilore,” “we” and “us” mean Camilore Inc. This policy explains what the app does with your information. It is written to be read, not to be survived."],
         ["1. The short version", "Jax Max Delta has <strong>no user accounts</strong>. You may optionally enter a name for Jax to call you; it is stored locally with your app preferences. Your telemetry, lap data, session history, race history and car setups are stored <strong>on your device</strong>. They are never published to leaderboards and never shared with other drivers. We do not sell or rent your data, and we do not use it for advertising; limited third-party processing is described below. Information leaves your device only through <strong>crash and stability diagnostics</strong>, <strong>purchase and subscription processing</strong>, support messages or exports you initiate, and your own private iCloud container, which Camilore cannot read: a <strong>backup of your session history and race history</strong>, only if your device has iCloud available and iCloud Backup is on, and, with Jax Pro, the <strong>sessions you archive</strong> there (see 4.3). With iCloud Keychain on, Apple also shares the start date and length of your free Jax Pro days with your other devices (see 4.7). Checking for new Racing Tips and track data contacts GitHub, which receives only what any website does, such as your IP address (see 4.6). You can delete the data on your device at any time from inside the app, or by deleting the app. iCloud backups are removed separately (see 4.3), and the start date of your free days stays in your Apple keychain (see 4.7)."],
@@ -765,7 +765,7 @@ const copy = {
     terms: {
       title: "Terms of Use",
       intro: "These terms govern your use of Jax Max Delta and its Free and Jax Pro capabilities.",
-      updated: "Last updated: December 26, 2026",
+      updated: "Last updated: December 30, 2026",
       sections: [
         ["Operator and acceptance", "Jax Max Delta is a product owned and operated by <strong>Camilore Inc.</strong> Subject to completion of the applicable transfer documentation, Camilore Inc. assumed ownership and operation on October 8, 2026. By downloading or using JMD, you agree to these terms and Apple's applicable App Store terms. Your licence to the app is governed by Apple's standard Licensed Application End User License Agreement; these terms supplement it. If you do not agree, do not use the app."],
         ["Independent product and trademarks", "Jax Max Delta is an independent telemetry companion. It is not affiliated with, sponsored by or endorsed by Formula 1, FIA, EA, Codemasters, any team, Sony, Microsoft, Xbox, PlayStation, Fanatec or another referenced rights holder. Names and marks belong to their respective owners and are used only to identify compatible games, platforms or equipment."],
@@ -2244,6 +2244,40 @@ const RELEASE_NOTES = {
 // Live blog posts, per language (slugs in SITE.posts).
 const BLOG_POSTS = {
   en: {
+    "jax-max-delta-on-the-app-store": {
+      title: "Jax Max Delta is on the App Store",
+      summary: "Your race engineer, your pit wall and your race memory, on the iPhone beside your wheel.",
+      date: "December 30, 2026",
+      byline: "Marc, creator of Jax Max Delta",
+      lead: [
+        "<a href=\"https://apps.apple.com/app/id6770316527\">Jax Max Delta is now available on the App Store</a> for iPhone, in English, French and Spanish.",
+        "It works with EA SPORTS F1 24, F1 25 and F1 26 on Xbox, PlayStation and PC. On console, you don't need a PC: the game sends its telemetry to your iPhone over your home network."
+      ],
+      sections: [
+        ["Before, during and after the race", [
+          "<strong>Before the race</strong>, Review Track shows you the circuit and its zones.",
+          "<strong>During the race</strong>, Jax talks to you like a race engineer, and the Dashboard and Pit Wall show the rest.",
+          "<strong>After the race</strong>, your session is there to review, with a replay of how it unfolded."
+        ]],
+        ["What it costs", [
+          "The download is free. All of Jax Pro is free for 14 days from the first time you open the app, with no subscription and no payment. When the days end, you decide: a monthly or yearly subscription, or the free version. If you do nothing, you pay nothing."
+        ]],
+        ["What stays free", [
+          "The Dashboard, the live classification, the circuit maps, your latest session and Jax's urgent safety calls."
+        ]],
+        ["Your racing data stays yours", [
+          "It is kept on your iPhone, and in your own iCloud if you use backup or archive. There is no account to create, and we never receive your racing data unless you choose to send us some. The <a href=\"../privacy.html\">privacy policy</a> explains what does leave your phone, such as purchases and crash reports."
+        ]],
+        ["Get started", [
+          "<a href=\"../how-to.html\">Set up your game</a>, see <a href=\"../release-notes.html\">what this version brings</a>, or read <a href=\"why-i-built-jax-max-delta.html\">why I built it</a>."
+        ]]
+      ],
+      signoff: "— Marc",
+      closing: "I built Jax because I race from the cockpit every week and wanted a real engineer on the radio. Now tell me what yours should have said.",
+      values: "Requires an iPhone and a supported game with UDP telemetry turned on.",
+      youtube: "Watch my races on YouTube",
+      about: "About Jax Max Delta"
+    },
     "why-i-built-jax-max-delta": {
       title: "Why I built Jax Max Delta",
       summary: "From Michel Vaillant comics to a league race every week in the cockpit: how a lifelong racing fan, and a developer at heart, ended up building the race engineer he could not find.",
@@ -2300,6 +2334,40 @@ const BLOG_POSTS = {
     }
   },
   fr: {
+    "jax-max-delta-on-the-app-store": {
+      title: "Jax Max Delta est sur l'App Store",
+      summary: "Votre ingénieur de course, votre mur des stands et votre mémoire de course, sur l'iPhone à côté de votre volant.",
+      date: "30 décembre 2026",
+      byline: "Marc, créateur de Jax Max Delta",
+      lead: [
+        "<a href=\"https://apps.apple.com/app/id6770316527\">Jax Max Delta est maintenant offert sur l'App Store</a> pour iPhone, en français, en anglais et en espagnol.",
+        "L'app fonctionne avec EA SPORTS F1 24, F1 25 et F1 26 sur Xbox, PlayStation et PC. Sur console, vous n'avez pas besoin d'un PC : le jeu envoie sa télémétrie à votre iPhone par votre réseau à la maison."
+      ],
+      sections: [
+        ["Avant, pendant et après la course", [
+          "<strong>Avant la course</strong>, Réviser le circuit vous montre le circuit et ses zones.",
+          "<strong>Pendant la course</strong>, Jax vous parle comme un ingénieur de course, et le tableau de bord et le mur des stands montrent le reste.",
+          "<strong>Après la course</strong>, votre session est là pour être revue, avec une relecture de son déroulement."
+        ]],
+        ["Ce que ça coûte", [
+          "Le téléchargement est gratuit. Tout Jax Pro est gratuit pendant 14 jours à partir de la première ouverture de l'app, sans abonnement ni paiement. À la fin, c'est vous qui décidez : un abonnement mensuel ou annuel, ou la version gratuite. Si vous ne faites rien, vous ne payez rien."
+        ]],
+        ["Ce qui reste gratuit", [
+          "Le tableau de bord, le classement en direct, les cartes des circuits, votre dernière session et les messages de sécurité urgents de Jax."
+        ]],
+        ["Vos données de course vous appartiennent", [
+          "Elles restent sur votre iPhone, et dans votre propre iCloud si vous utilisez la sauvegarde ou l'archivage. Il n'y a aucun compte à créer, et nous ne recevons jamais vos données de course, sauf si vous choisissez de nous en envoyer. La <a href=\"../privacy.html\">politique de confidentialité</a> explique ce qui sort de votre téléphone, comme les achats et les rapports de plantage."
+        ]],
+        ["Pour commencer", [
+          "<a href=\"../how-to.html\">Configurez votre jeu</a>, voyez <a href=\"../release-notes.html\">ce que cette version apporte</a>, ou lisez <a href=\"why-i-built-jax-max-delta.html\">pourquoi je l'ai créée</a>."
+        ]]
+      ],
+      signoff: "— Marc",
+      closing: "J'ai créé Jax parce que je cours en cockpit chaque semaine et que je voulais un vrai ingénieur à la radio. Maintenant, dites-moi ce que le vôtre aurait dû vous dire.",
+      values: "Nécessite un iPhone et un jeu pris en charge avec la télémétrie UDP activée.",
+      youtube: "Voir mes courses sur YouTube",
+      about: "À propos de Jax Max Delta"
+    },
     "why-i-built-jax-max-delta": {
       title: "Pourquoi j'ai créé Jax Max Delta",
       summary: "Des bandes dessinées Michel Vaillant à une course de ligue chaque semaine en cockpit : comment un passionné de course, développeur dans l'âme, a fini par bâtir l'ingénieur de course qu'il ne trouvait nulle part.",
@@ -2356,6 +2424,40 @@ const BLOG_POSTS = {
     }
   },
   es: {
+    "jax-max-delta-on-the-app-store": {
+      title: "Jax Max Delta está en el App Store",
+      summary: "Tu ingeniero de carrera, tu muro de boxes y tu memoria de carrera, en el iPhone junto a tu volante.",
+      date: "30 de diciembre de 2026",
+      byline: "Marc, creador de Jax Max Delta",
+      lead: [
+        "<a href=\"https://apps.apple.com/app/id6770316527\">Jax Max Delta ya está disponible en el App Store</a> para iPhone, en español, inglés y francés.",
+        "Funciona con EA SPORTS F1 24, F1 25 y F1 26 en Xbox, PlayStation y PC. En consola no necesitas un PC: el juego envía su telemetría a tu iPhone por la red de tu casa."
+      ],
+      sections: [
+        ["Antes, durante y después de la carrera", [
+          "<strong>Antes de la carrera</strong>, Repasar el circuito te muestra el circuito y sus zonas.",
+          "<strong>Durante la carrera</strong>, Jax te habla como un ingeniero de carrera, y el panel y el muro de boxes muestran el resto.",
+          "<strong>Después de la carrera</strong>, tu sesión está ahí para revisarla, con una repetición de cómo se desarrolló."
+        ]],
+        ["Lo que cuesta", [
+          "La descarga es gratis. Todo Jax Pro es gratis durante 14 días desde la primera vez que abres la app, sin suscripción ni pago. Cuando terminan, decides tú: una suscripción mensual o anual, o la versión gratuita. Si no haces nada, no pagas nada."
+        ]],
+        ["Lo que sigue siendo gratis", [
+          "El panel, la clasificación en vivo, los mapas de los circuitos, tu última sesión y los avisos de seguridad urgentes de Jax."
+        ]],
+        ["Tus datos de carrera son tuyos", [
+          "Se guardan en tu iPhone, y en tu propio iCloud si usas la copia de seguridad o el archivo. No hay que crear ninguna cuenta, y nunca recibimos tus datos de carrera, salvo que decidas enviarnos algunos. La <a href=\"../privacy.html\">política de privacidad</a> explica lo que sí sale de tu teléfono, como las compras y los informes de fallos."
+        ]],
+        ["Para empezar", [
+          "<a href=\"../how-to.html\">Configura tu juego</a>, mira <a href=\"../release-notes.html\">lo que trae esta versión</a> o lee <a href=\"why-i-built-jax-max-delta.html\">por qué la creé</a>."
+        ]]
+      ],
+      signoff: "— Marc",
+      closing: "Creé Jax porque corro desde el cockpit cada semana y quería un ingeniero de verdad por la radio. Ahora dime qué debería haberte dicho el tuyo.",
+      values: "Requiere un iPhone y un juego compatible con la telemetría UDP activada.",
+      youtube: "Ver mis carreras en YouTube",
+      about: "Acerca de Jax Max Delta"
+    },
     "why-i-built-jax-max-delta": {
       title: "Por qué creé Jax Max Delta",
       summary: "De los cómics de Michel Vaillant a una carrera de liga cada semana en vista cockpit: cómo un apasionado de las carreras, desarrollador de corazón, acabó construyendo el ingeniero de carrera que no encontraba en ninguna parte.",
@@ -2426,7 +2528,7 @@ function cloneLocalizedLegal(lang, source) {
     return {
       title: "Politique de confidentialité",
       intro: "Cette politique explique comment Camilore Inc. traite les renseignements liés à Jax Max Delta, notamment la télémétrie locale, les diagnostics, les achats, le soutien et la sauvegarde iCloud privée.",
-      updated: "Date d'entrée en vigueur initiale : 17 août 2026 · Dernière mise à jour : 28 décembre 2026",
+      updated: "Date d'entrée en vigueur initiale : 17 août 2026 · Dernière mise à jour : 30 décembre 2026",
       sections: privacySections("fr")
     };
   }
@@ -2434,7 +2536,7 @@ function cloneLocalizedLegal(lang, source) {
     return {
       title: "Política de privacidad",
       intro: "Esta política explica cómo Camilore Inc. trata la información relacionada con Jax Max Delta, incluida la telemetría local, los diagnósticos, las compras, el soporte y la copia privada en iCloud.",
-      updated: "Fecha de entrada en vigor original: 17 de agosto de 2026 · Última actualización: 28 de diciembre de 2026",
+      updated: "Fecha de entrada en vigor original: 17 de agosto de 2026 · Última actualización: 30 de diciembre de 2026",
       sections: privacySections("es")
     };
   }
@@ -2442,14 +2544,14 @@ function cloneLocalizedLegal(lang, source) {
     return {
       title: "Conditions d'utilisation",
       intro: "Ces conditions régissent votre utilisation de Jax Max Delta et de ses fonctions gratuites et Jax Pro.",
-      updated: "Dernière mise à jour : 26 décembre 2026",
+      updated: "Dernière mise à jour : 30 décembre 2026",
       sections: termsSections("fr")
     };
   }
   return {
     title: "Términos de uso",
     intro: "Estos términos rigen el uso de Jax Max Delta y sus funciones Gratis y Jax Pro.",
-    updated: "Última actualización: 26 de diciembre de 2026",
+    updated: "Última actualización: 30 de diciembre de 2026",
     sections: termsSections("es")
   };
 }
@@ -2779,6 +2881,7 @@ function footer(t, lang) {
         <div class="footer-brand">
           <a class="brand" href="${route(lang)}"><img class="brand-mark" src="${asset("brand/jmd-helmet-96.png")}" width="30" height="30" alt=""><span class="brand-name">JAX MA<span class="brand-x">X</span> DELTA</span></a>
           <p>${t.common.footerLead}</p>
+          ${SITE.store.appStoreUrl ? `<p><a class="text-link" href="${SITE.store.appStoreUrl}">${t.common.storeCta}</a></p>` : ""}
           <p class="footer-parent">${t.common.parent} <a href="${SITE.corporateUrl}/${lang === "fr" ? "" : lang + "/"}">camilore.com</a></p>
           <p class="footer-copyright">${t.common.copyright}</p>
         </div>

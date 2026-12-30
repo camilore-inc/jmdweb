@@ -2,8 +2,10 @@
 
 The public blog was retired on 2026-11-09: its four starter posts were short
 and mostly promotional. It came back on 2026-12-09 with Marc's story, "Why I
-built Jax Max Delta". The blog now holds two kinds of post:
+built Jax Max Delta". The blog now holds three kinds of post:
 
+- **News**: short release announcements. Every line matches the released app,
+  and the post goes live only once the App Store link opens.
 - **Stories**: first-person posts about why and how Jax Max Delta is built,
   by the person who built it. They must be true, personal and specific, and
   they follow the public-copy rules (privacy wording, no competitor names).

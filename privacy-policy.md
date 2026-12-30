@@ -2,7 +2,7 @@
 
 **Original effective date:** August 17, 2026
 
-**Last updated:** December 28, 2026
+**Last updated:** December 30, 2026
 
 Jax Max Delta ("the app") is a product owned and operated by Camilore Inc.
 ("Camilore", "we", "us"). Subject to completion of the applicable transfer
