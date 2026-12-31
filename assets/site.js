@@ -114,6 +114,7 @@ const copy = {
       language: "Language",
       storeSoon: "Coming soon on the App Store",
       storeCta: "Download on the App Store",
+      storeBadge: ["brand/app-store-badge-en.svg", "Download on the App Store"],
       testflightCta: "Join the TestFlight beta",
       ctaFeatures: "Explore features",
       ctaHow: "See how it works",
@@ -124,7 +125,7 @@ const copy = {
       videoPlay: "Play video",
       videoPause: "Pause video",
       available: "Available now",
-      disclaimer: "Jax Max Delta is an independent sim racing companion app and is not affiliated with or endorsed by EA, Codemasters, Formula 1, FIA, Microsoft, Sony, Fanatec, or any other referenced brand.",
+      disclaimer: "Jax Max Delta is an independent sim racing companion app and is not affiliated with or endorsed by EA, Codemasters, Formula 1, FIA, Microsoft, Sony, Fanatec, or any other referenced brand. Apple, the Apple logo and iPhone are trademarks of Apple Inc., registered in the U.S. and other countries and regions. App Store is a service mark of Apple Inc.",
       footerLead: "Your pit wall in your hand, your race engineer in your ear, and your race memory — for F1 sim racers on iPhone.",
       footerProduct: "Product",
       footerHelp: "Help & legal",
@@ -856,6 +857,7 @@ const copy = {
       language: "Langue",
       storeSoon: "Bientôt sur l'App Store",
       storeCta: "Télécharger dans l'App Store",
+      storeBadge: ["brand/app-store-badge-fr.svg", "Télécharger dans l'App Store"],
       testflightCta: "Rejoindre la bêta TestFlight",
       ctaFeatures: "Découvrir les fonctions",
       ctaHow: "Voir le fonctionnement",
@@ -866,7 +868,7 @@ const copy = {
       videoPlay: "Lire la vidéo",
       videoPause: "Mettre la vidéo en pause",
       available: "Disponible maintenant",
-      disclaimer: "Jax Max Delta est une application compagnon de sim racing indépendante. Elle n'est pas affiliée à EA, Codemasters, Formula 1, la FIA, Microsoft, Sony, Fanatec ni à toute autre marque mentionnée, et n'est pas approuvée par celles-ci.",
+      disclaimer: "Jax Max Delta est une application compagnon de sim racing indépendante. Elle n'est pas affiliée à EA, Codemasters, Formula 1, la FIA, Microsoft, Sony, Fanatec ni à toute autre marque mentionnée, et n'est pas approuvée par celles-ci. Apple, le logo Apple et iPhone sont des marques de commerce d'Apple Inc., déposées aux États-Unis et dans d'autres pays et régions. App Store est une marque de service d'Apple Inc.",
       footerLead: "Votre mur des stands dans votre main, votre ingénieur de course à votre oreille et votre mémoire de course — pour les pilotes F1 virtuels sur iPhone.",
       footerProduct: "Produit",
       footerHelp: "Aide et mentions légales",
@@ -1490,6 +1492,7 @@ const copy = {
       language: "Idioma",
       storeSoon: "Próximamente en el App Store",
       storeCta: "Descargar en el App Store",
+      storeBadge: ["brand/app-store-badge-es.svg", "Consíguelo en el App Store"],
       testflightCta: "Unirse a la beta de TestFlight",
       ctaFeatures: "Ver funciones",
       ctaHow: "Ver cómo funciona",
@@ -1500,7 +1503,7 @@ const copy = {
       videoPlay: "Reproducir vídeo",
       videoPause: "Pausar vídeo",
       available: "Disponible ahora",
-      disclaimer: "Jax Max Delta es una app independiente de sim racing y no está afiliada ni respaldada por EA, Codemasters, Formula 1, FIA, Microsoft, Sony, Fanatec ni ninguna otra marca mencionada.",
+      disclaimer: "Jax Max Delta es una app independiente de sim racing y no está afiliada ni respaldada por EA, Codemasters, Formula 1, FIA, Microsoft, Sony, Fanatec ni ninguna otra marca mencionada. Apple, el logotipo de Apple y iPhone son marcas comerciales de Apple Inc., registradas en EE. UU. y en otros países y regiones. App Store es una marca de servicio de Apple Inc.",
       footerLead: "Tu muro de boxes en tu mano, tu ingeniero de carrera en tu oído y tu memoria de carrera — para pilotos de F1 virtual en iPhone.",
       footerProduct: "Producto",
       footerHelp: "Ayuda y legal",
@@ -2263,7 +2266,7 @@ const BLOG_POSTS = {
           "The download is free. All of Jax Pro is free for 14 days from the first time you open the app, with no subscription and no payment. When the days end, you decide: a monthly or yearly subscription, or the free version. If you do nothing, you pay nothing."
         ]],
         ["What stays free", [
-          "The Dashboard, the live classification, the circuit maps, your latest session and Jax's urgent safety calls."
+          "The Dashboard, the classification, the circuit maps, your latest session and Jax's urgent safety calls."
         ]],
         ["Your racing data stays yours", [
           "It is kept on your iPhone, and in your own iCloud if you use backup or archive. There is no account to create, and we never receive your racing data unless you choose to send us some. The <a href=\"../privacy.html\">privacy policy</a> explains what does leave your phone, such as purchases and crash reports."
@@ -2353,7 +2356,7 @@ const BLOG_POSTS = {
           "Le téléchargement est gratuit. Tout Jax Pro est gratuit pendant 14 jours à partir de la première ouverture de l'app, sans abonnement ni paiement. À la fin, c'est vous qui décidez : un abonnement mensuel ou annuel, ou la version gratuite. Si vous ne faites rien, vous ne payez rien."
         ]],
         ["Ce qui reste gratuit", [
-          "Le tableau de bord, le classement en direct, les cartes des circuits, votre dernière session et les messages de sécurité urgents de Jax."
+          "Le tableau de bord, le classement, les cartes des circuits, votre dernière session et les messages de sécurité urgents de Jax."
         ]],
         ["Vos données de course vous appartiennent", [
           "Elles restent sur votre iPhone, et dans votre propre iCloud si vous utilisez la sauvegarde ou l'archivage. Il n'y a aucun compte à créer, et nous ne recevons jamais vos données de course, sauf si vous choisissez de nous en envoyer. La <a href=\"../privacy.html\">politique de confidentialité</a> explique ce qui sort de votre téléphone, comme les achats et les rapports de plantage."
@@ -2443,7 +2446,7 @@ const BLOG_POSTS = {
           "La descarga es gratis. Todo Jax Pro es gratis durante 14 días desde la primera vez que abres la app, sin suscripción ni pago. Cuando terminan, decides tú: una suscripción mensual o anual, o la versión gratuita. Si no haces nada, no pagas nada."
         ]],
         ["Lo que sigue siendo gratis", [
-          "El panel, la clasificación en vivo, los mapas de los circuitos, tu última sesión y los avisos de seguridad urgentes de Jax."
+          "El panel, la clasificación, los mapas de los circuitos, tu última sesión y los avisos de seguridad urgentes de Jax."
         ]],
         ["Tus datos de carrera son tuyos", [
           "Se guardan en tu iPhone, y en tu propio iCloud si usas la copia de seguridad o el archivo. No hay que crear ninguna cuenta, y nunca recibimos tus datos de carrera, salvo que decidas enviarnos algunos. La <a href=\"../privacy.html\">política de privacidad</a> explica lo que sí sale de tu teléfono, como las compras y los informes de fallos."
@@ -2894,8 +2897,11 @@ function footer(t, lang) {
 
 /* ── Shared pieces ─────────────────────────────────────────────────────── */
 
+// Apple's own badge artwork, unaltered: black, at least 40 px high, with clear
+// space of a quarter of its height, once per page.
+// https://developer.apple.com/app-store/marketing/guidelines/
 function storeCta(t) {
-  if (SITE.store.appStoreUrl) return `<a class="btn btn-primary" href="${SITE.store.appStoreUrl}">${t.common.storeCta}</a>`;
+  if (SITE.store.appStoreUrl) return `<a class="store-badge" href="${SITE.store.appStoreUrl}"><img src="${asset(t.common.storeBadge[0])}" height="48" alt="${t.common.storeBadge[1]}"></a>`;
   if (SITE.store.testFlightUrl) return `<a class="btn btn-primary" href="${SITE.store.testFlightUrl}">${t.common.testflightCta}</a>`;
   return `<span class="btn btn-status"><span class="status-dot" aria-hidden="true"></span>${t.common.storeSoon}</span>`;
 }
@@ -3283,7 +3289,7 @@ function home(t, lang) {
           <h2>${SITE.store.appStoreUrl ? h.availability.liveTitle : h.availability.soonTitle}</h2>
           <p class="lead">${h.availability.body}</p>
           <div class="cta-row">
-            ${SITE.store.appStoreUrl || SITE.store.testFlightUrl ? storeCta(t) : ""}
+            ${SITE.store.appStoreUrl ? `<a class="btn btn-secondary" href="${SITE.store.appStoreUrl}">${t.common.storeCta}</a>` : ""}
             <a class="btn btn-secondary" href="${route(lang, "how-to.html")}">${t.common.ctaHow}</a>
             <a class="btn btn-secondary" href="mailto:${SITE.contact}">${t.common.ctaSupport}</a>
           </div>

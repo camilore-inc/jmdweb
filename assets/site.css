@@ -263,6 +263,8 @@ main:focus { outline: none; }
 }
 .btn-primary { color: #fff; background: var(--red-strong); }
 .btn-primary:hover { background: #b8231b; }
+.store-badge { display: inline-flex; align-self: flex-start; margin: 0 4px 4px 0; }
+.store-badge img { display: block; width: auto; height: 48px; }
 .btn-secondary { color: var(--text); border-color: var(--line-strong); }
 .btn-secondary:hover { border-color: rgba(255, 255, 255, 0.4); background: var(--panel); }
 .btn-status {
