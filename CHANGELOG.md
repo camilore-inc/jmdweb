@@ -6,6 +6,7 @@ Jax Max Delta app release the site was checked against.
 ## 2026-12-30 — Apple's App Store badge
 
 - Apple's official "Download on the App Store" badge (EN/FR/ES artwork, unaltered) replaces the red download button; the second link on Home is a plain outlined button, because Apple allows one badge per page. The footer credits Apple.
+- Blog posts (EN/FR/ES): an email link to support@jaxmaxdelta.com, subject filled in, beside "tell me what yours should have said".
 - Launch post (EN/FR/ES): "classification", not "live classification". In the app, CLASSIFICATION is free and LIVE is Jax Pro.
 
 ## 2026-12-30 — App 1.0.28 is on the App Store

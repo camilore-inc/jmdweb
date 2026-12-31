@@ -789,6 +789,8 @@ const copy = {
       title: "Jax Max Delta Blog",
       intro: "Stories from the cockpit and the pit wall: how Jax Max Delta is built, tested and raced.",
       back: "All posts",
+      feedbackCta: "Tell me by email",
+      feedbackSubject: "What my race engineer should have said",
       posts: {
         "second-screen-dashboard": {
           title: "Why Your Sim Racing Cockpit Needs a Virtual Pit Wall",
@@ -2564,6 +2566,8 @@ function cloneLocalizedBlog(lang, source) {
     title: "Blogue Jax Max Delta",
     intro: "Des histoires du cockpit et du muret des puits : comment Jax Max Delta est construit, testé et utilisé en course.",
     back: "Tous les articles",
+    feedbackCta: "Dites-le-moi par courriel",
+    feedbackSubject: "Ce que mon ingénieur de course aurait dû me dire",
     posts: {
       "second-screen-dashboard": {
         title: "Pourquoi votre cockpit de sim racing a besoin d'un muret des puits virtuel",
@@ -2611,6 +2615,8 @@ function cloneLocalizedBlog(lang, source) {
     title: "Blog de Jax Max Delta",
     intro: "Historias desde el cockpit y el muro de boxes: cómo se construye, se prueba y se corre con Jax Max Delta.",
     back: "Todos los artículos",
+    feedbackCta: "Cuéntamelo por correo",
+    feedbackSubject: "Lo que mi ingeniero de carrera debería haberme dicho",
     posts: {
       "second-screen-dashboard": {
         title: "Por que tu cockpit de sim racing necesita un muro de pits virtual",
@@ -3523,7 +3529,7 @@ function post(t, lang, slug) {
           <div class="story-lead">${paras(p.lead)}</div>
           ${body}
           <p class="story-signoff">${p.signoff}</p>
-          <p>${p.closing}</p>
+          <p>${p.closing} <a href="mailto:${SITE.contact}?subject=${encodeURIComponent(t.blog.feedbackSubject)}">${t.blog.feedbackCta}</a>.</p>
           <p class="story-values">${p.values}</p>
           <div class="cta-row cta-row--tight">${storeCta(t)}<a class="btn btn-secondary" href="${SITE.youtubeUrl}" rel="me">${p.youtube}</a></div>
         </article>
